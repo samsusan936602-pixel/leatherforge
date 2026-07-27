@@ -229,6 +229,32 @@ if not (BASE / "public/og-image.jpg").exists():
 else:
     print("OK: Open Graph image exists")
 
+# 19. Footer trust signals
+footer = (BASE / "src/components/layout/Footer.tsx").read_text(encoding="utf-8")
+payment_icons = (BASE / "src/components/layout/PaymentIcons.tsx").read_text(encoding="utf-8")
+
+for forbidden in ("Instagram", "Youtube", "Facebook", 'href="#"'):
+    if forbidden in footer:
+        issues.append(f"Footer still contains placeholder social media UI: {forbidden}")
+
+if "<svg" in payment_icons or "<text" in payment_icons:
+    issues.append("PaymentIcons still contains hand-drawn payment brand approximations")
+for required in ("next/image", "/images/payment/", "Accepted payment methods"):
+    if required not in payment_icons:
+        issues.append(f"PaymentIcons missing {required}")
+
+for asset in (
+    "visa.svg",
+    "mastercard.svg",
+    "american-express.svg",
+    "discover.svg",
+    "paypal.svg",
+    "apple-pay.svg",
+    "google-pay.svg",
+):
+    if not (BASE / "public/images/payment" / asset).exists():
+        issues.append(f"Missing payment brand asset: {asset}")
+
 # Summary
 print("\n" + "=" * 60)
 if issues:
