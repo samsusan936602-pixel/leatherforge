@@ -24,7 +24,7 @@ export default function AboutPage() {
               We believe everyone has the potential to create something beautiful with their hands. LeatherForge exists to equip makers — from curious beginners to seasoned artisans — with professional-grade tools and materials that make leather crafting accessible, enjoyable, and rewarding.
             </p>
             <p className="text-warm-gray leading-relaxed">
-              Based in Colorado, USA, we carefully curate our selection of cutting tools, punching irons, stitching equipment, edge finishing tools, and starter kits. Every product we offer has been selected to meet the standards of the making community.
+              Based in Utah, USA, we carefully curate our selection of cutting tools, punching irons, stitching equipment, edge finishing tools, and starter kits. Every product we offer has been selected to meet the standards of the making community.
             </p>
           </div>
           <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-dark-brown shadow-xl">

@@ -16,10 +16,10 @@ export default function PaymentIcons() {
   return (
     <div
       className="flex flex-col items-center gap-2 md:items-end"
-      aria-label="Accepted payment methods"
+      aria-label="Payment methods"
     >
       <span className="text-[10px] font-medium uppercase tracking-[0.16em] text-cream/45">
-        Accepted payments
+        Payment methods
       </span>
       <div className="flex max-w-sm flex-wrap justify-center gap-1.5 md:justify-end">
         {PAYMENT_METHODS.map((method) => (

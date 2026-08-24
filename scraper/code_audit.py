@@ -40,7 +40,7 @@ valid_routes = ["/", "/shop", "/shop/tools", "/shop/starter-kits", "/shop/storag
                 "/shop/accessories", "/shop/workspace", "/shop/search", "/learn", "/community",
                 "/about", "/faq", "/policies/privacy", "/policies/terms", "/policies/returns",
                 "/policies/shipping", "/policies/cookie", "/policies/warranty", "/account",
-                "mailto:support@leatherforge.com"]
+                "mailto:support@christkoonce.com"]
 for link in links:
     if link == "#":
         continue
@@ -83,12 +83,22 @@ if missing_imgs == 0:
 
 # 9. Checkout integration
 checkout = (BASE / "src/app/checkout/page.tsx").read_text(encoding="utf-8")
-if "createOrder" not in checkout:
-    issues.append("Checkout does not call createOrder")
+api_client = (BASE / "src/lib/api/client.ts").read_text(encoding="utf-8")
+if "createCheckoutSession" not in checkout:
+    issues.append("Checkout does not call createCheckoutSession")
 else:
-    print("OK: Checkout calls createOrder")
-if "orderStore" not in checkout:
-    issues.append("Checkout missing orderStore import")
+    print("OK: Checkout calls createCheckoutSession")
+if "createCheckoutSession" not in api_client or "/checkout/session" not in api_client:
+    issues.append("API client missing hosted checkout session endpoint")
+else:
+    print("OK: API client has hosted checkout session endpoint")
+if "validateShippingAddress" not in checkout:
+    issues.append("Checkout missing shipping validation")
+else:
+    print("OK: Checkout validates shipping address")
+for forbidden in ("cardNumber", "cardCvv", "mock-token", "useOrderStore"):
+    if forbidden in checkout:
+        issues.append(f"Checkout still contains unsafe or mock field: {forbidden}")
 if "addressStore" not in checkout:
     issues.append("Checkout missing addressStore import")
 else:
@@ -119,6 +129,23 @@ if "queryProducts" not in ps:
     issues.append("productService missing queryProducts")
 else:
     print("OK: productService has queryProducts")
+
+# 11b. Product catalog trust and default visibility
+unverified_fields = ("compareAtPrice", "reviewCount", "badge")
+for product in products:
+    for field in unverified_fields:
+        if field in product:
+            issues.append(f"Unverified product field remains: {field} on {product['sku']}")
+    if product.get("features") or product.get("specs") or product.get("variants"):
+        issues.append(f"Unverified product claims remain on {product['sku']}")
+if not any(field in product for product in products for field in unverified_fields):
+    print("OK: Product catalog has no generated discounts, reviews, or badges")
+
+product_grid = (BASE / "src/components/product/ProductGrid.tsx").read_text(encoding="utf-8")
+if "getInitialPriceRange" not in product_grid or "useState(200)" in product_grid:
+    issues.append("Product grid still uses an incomplete default price range")
+else:
+    print(f"OK: Product grid default range covers all {len(products)} products")
 
 # 12. Pagination component
 pag = (BASE / "src/components/product/Pagination.tsx").read_text(encoding="utf-8")

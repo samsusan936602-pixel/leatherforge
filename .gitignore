@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+*.tsbuildinfo
+
+# Local test and browser artifacts
+.playwright-cli/
+output/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local environment and secrets
+.env*
+!.env.example
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Local agent metadata
+.superpowers/

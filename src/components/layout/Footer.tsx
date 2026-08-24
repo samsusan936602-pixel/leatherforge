@@ -1,8 +1,10 @@
 'use client';
 
 import Link from 'next/link';
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import PaymentIcons from '@/components/layout/PaymentIcons';
+import { apiClient } from '@/lib/api/client';
 
 const FOOTER_LINKS = {
   Shop: [
@@ -21,7 +23,7 @@ const FOOTER_LINKS = {
   Support: [
     { label: 'FAQ', href: '/faq' },
     { label: 'About Us', href: '/about' },
-    { label: 'Contact Support', href: 'mailto:support@leatherforge.com' },
+    { label: 'Contact Support', href: 'mailto:support@christkoonce.com' },
   ],
   Legal: [
     { label: 'Privacy Policy', href: '/policies/privacy' },
@@ -34,6 +36,28 @@ const FOOTER_LINKS = {
 };
 
 export default function Footer() {
+  const [newsletterEmail, setNewsletterEmail] = useState('');
+  const [newsletterStatus, setNewsletterStatus] = useState<
+    'idle' | 'submitting' | 'success' | 'error'
+  >('idle');
+  const [newsletterMessage, setNewsletterMessage] = useState('');
+
+  const handleNewsletterSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    setNewsletterStatus('submitting');
+    setNewsletterMessage('');
+
+    try {
+      const result = await apiClient.subscribeNewsletter(newsletterEmail);
+      setNewsletterStatus('success');
+      setNewsletterMessage(result.message || 'You are subscribed. Welcome to the maker community!');
+      setNewsletterEmail('');
+    } catch {
+      setNewsletterStatus('error');
+      setNewsletterMessage('Subscription is unavailable right now. Please try again later.');
+    }
+  };
+
   return (
     <footer className="bg-dark-brown text-cream relative overflow-hidden">
       {/* Top texture bar */}
@@ -54,16 +78,43 @@ export default function Footer() {
             <p className="text-cream/60 text-sm mb-6">
               Get crafting tips, new tool alerts, and exclusive maker offers.
             </p>
-            <form className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
-              <input
-                type="email"
-                placeholder="your@email.com"
-                className="flex-1 bg-cream/10 border border-saddle-brown/30 rounded-lg px-4 py-3 text-cream placeholder:text-cream/40 focus:outline-none focus:border-brass-gold text-sm"
-                required
-              />
-              <button type="submit" className="btn-brass px-6 py-3 rounded-lg text-sm whitespace-nowrap">
-                Subscribe
-              </button>
+            <form onSubmit={handleNewsletterSubmit} className="max-w-md mx-auto">
+              <div className="flex flex-col sm:flex-row gap-3">
+                <label htmlFor="newsletter-email" className="sr-only">Email address</label>
+                <input
+                  id="newsletter-email"
+                  type="email"
+                  value={newsletterEmail}
+                  onChange={(event) => {
+                    setNewsletterEmail(event.target.value);
+                    if (newsletterStatus !== 'idle') {
+                      setNewsletterStatus('idle');
+                      setNewsletterMessage('');
+                    }
+                  }}
+                  placeholder="your@email.com"
+                  autoComplete="email"
+                  aria-describedby="newsletter-status"
+                  className="flex-1 bg-cream/10 border border-saddle-brown/30 rounded-lg px-4 py-3 text-cream placeholder:text-cream/40 focus:outline-none focus:border-brass-gold text-sm"
+                  required
+                />
+                <button
+                  type="submit"
+                  disabled={newsletterStatus === 'submitting'}
+                  className="btn-brass px-6 py-3 rounded-lg text-sm whitespace-nowrap disabled:cursor-wait disabled:opacity-60"
+                >
+                  {newsletterStatus === 'submitting' ? 'Subscribing…' : 'Subscribe'}
+                </button>
+              </div>
+              <p
+                id="newsletter-status"
+                aria-live="polite"
+                className={`mt-3 min-h-5 text-sm ${
+                  newsletterStatus === 'error' ? 'text-red-300' : 'text-cream/70'
+                }`}
+              >
+                {newsletterMessage}
+              </p>
             </form>
           </motion.div>
         </div>
@@ -71,9 +122,9 @@ export default function Footer() {
 
       {/* Main Footer */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8">
+        <div className="grid grid-cols-2 gap-x-8 gap-y-10 md:grid-cols-4 lg:grid-cols-[minmax(0,1.45fr)_repeat(4,minmax(0,1fr))] lg:gap-x-10">
           {/* Brand */}
-          <div className="col-span-2">
+          <div className="col-span-2 lg:col-span-1 lg:pr-8">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-10 h-10 rounded-full bg-gradient-to-br from-brass-gold to-saddle-brown flex items-center justify-center">
                 <span className="font-serif font-bold text-dark-brown text-lg">LF</span>
@@ -110,12 +161,19 @@ export default function Footer() {
         </div>
 
         {/* Payment + Legal */}
-        <div className="mt-12 pt-8 border-t border-saddle-brown/20 flex flex-col md:flex-row items-center justify-between gap-4">
-          <div className="flex flex-col sm:flex-row items-center gap-4">
-            <p className="text-cream/50 text-xs">
-              © {new Date().getFullYear()} LeatherForge LLC. Colorado, USA. All rights reserved.
-            </p>
-            <div className="flex gap-3 text-xs text-cream/50 flex-wrap justify-center">
+        <div className="mt-10 border-t border-saddle-brown/20 pt-6">
+          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+            <div className="max-w-2xl text-center text-xs leading-relaxed text-cream/55 sm:text-left">
+      <p className="text-cream/70">
+        © {new Date().getFullYear()} CHRISTKOONCE LLC, doing business as LeatherForge. All rights reserved.
+      </p>
+              <p className="mt-1">
+                <span className="font-medium text-cream/85">Operated by CHRISTKOONCE LLC</span>
+                {' · '}5152 N Edgewood Dr Ste 1000, Provo, UT 84604 ·{' '}
+                <a href="mailto:support@christkoonce.com" className="underline decoration-cream/30 underline-offset-2 hover:text-cream">support@christkoonce.com</a>
+              </p>
+            </div>
+            <div className="flex flex-wrap justify-center gap-x-4 gap-y-2 text-xs text-cream/55 sm:justify-start lg:justify-end">
               <Link href="/policies/privacy" className="hover:text-cream">Privacy</Link>
               <Link href="/policies/cookie" className="hover:text-cream">Cookies</Link>
               <Link href="/policies/terms" className="hover:text-cream">Terms</Link>
@@ -124,8 +182,10 @@ export default function Footer() {
               <Link href="/policies/warranty" className="hover:text-cream">Warranty</Link>
               <Link href="/faq" className="hover:text-cream">FAQ</Link>
             </div>
+            </div>
+          <div className="mt-5 flex justify-center border-t border-saddle-brown/15 pt-5 sm:justify-end">
+            <PaymentIcons />
           </div>
-          <PaymentIcons />
         </div>
       </div>
     </footer>
