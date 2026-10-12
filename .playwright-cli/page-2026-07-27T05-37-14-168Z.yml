@@ -1,0 +1,76 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - heading [level=1] [ref=e3]:
+      - link "Superpowers Brainstorming" [ref=e4] [cursor=pointer]:
+        - /url: https://github.com/obra/superpowers
+    - generic [ref=e5]: Connected
+  - generic [ref=e7]:
+    - heading "完整场景化 · 页面视觉架构" [level=2] [ref=e8]
+    - paragraph [ref=e9]: 目标：宣传主视觉全部由真实摄影承担；SVG 只保留为导航、按钮、状态和支付标志等功能性小图标。
+    - generic [ref=e10]:
+      - generic [ref=e11]: Homepage · 主页
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - img "真实皮革制作场景" [ref=e14]
+          - generic [ref=e16]:
+            - generic [ref=e17]: TOOLS FOR MAKERS
+            - heading "Create Handmade Leather Goods" [level=3] [ref=e18]
+            - paragraph [ref=e19]: 文案位于画面留白侧，真实制作动作保持清晰可见。
+            - button "START CRAFTING" [ref=e20]
+        - generic [ref=e21]:
+          - generic [ref=e22]: 4 个分类入口 · 每张对应真实场景
+          - generic [ref=e23]:
+            - generic [ref=e24]:
+              - img "Starter Kits" [ref=e25]
+              - strong [ref=e27]: Starter Kits
+            - generic [ref=e28]:
+              - img "Precision Tools" [ref=e29]
+              - strong [ref=e31]: Precision Tools
+            - generic [ref=e32]:
+              - img "Workspace" [ref=e33]
+              - strong [ref=e35]: Workspace
+            - generic [ref=e36]:
+              - img "Storage" [ref=e37]
+              - strong [ref=e39]: Storage
+          - generic [ref=e40]: 制作流程 · 5 个真实操作特写
+          - generic [ref=e41]:
+            - generic [ref=e42]:
+              - img "Cut" [ref=e43]
+              - strong [ref=e45]: 01 · Cut
+            - generic [ref=e46]:
+              - img "Punch" [ref=e47]
+              - strong [ref=e49]: 02 · Punch
+            - generic [ref=e50]:
+              - img "Stitch" [ref=e51]
+              - strong [ref=e53]: 03 · Stitch
+            - generic [ref=e54]:
+              - img "Finish" [ref=e55]
+              - strong [ref=e57]: 04 · Finish
+            - generic [ref=e58]:
+              - img "Create" [ref=e59]
+              - strong [ref=e61]: 05 · Create
+    - generic [ref=e62]:
+      - generic [ref=e64] [cursor=pointer]:
+        - generic [ref=e65]: About
+        - heading "人物故事 + 工作台细节" [level=3] [ref=e66]
+        - paragraph [ref=e67]: 头图使用自然工作状态的人物侧面；使命段落增加手部与皮革特写。价值卡片可保留小图标，但不再承担主视觉。
+      - generic [ref=e69] [cursor=pointer]:
+        - generic [ref=e70]: Learn
+        - heading "教学型工艺场景" [level=3] [ref=e71]
+        - paragraph [ref=e72]: 头图使用清晰工作台和教学动作；文章卡片继续使用真实照片，并统一下载为本地 WebP。
+      - generic [ref=e74] [cursor=pointer]:
+        - generic [ref=e75]: Community
+        - heading "自然人物 + 成品作品" [level=3] [ref=e76]
+        - paragraph [ref=e77]: 头图采用自然工坊交流场景；图库保留照片瀑布流，图片全部本地化。虚构“真实会员投稿”文案将改为诚实的灵感展示。
+    - generic [ref=e78]:
+      - generic [ref=e79] [cursor=pointer]:
+        - generic [ref=e80]: ✓
+        - generic [ref=e81]:
+          - heading "视觉架构符合预期" [level=3] [ref=e82]
+          - paragraph [ref=e83]: 继续确认图片规范、交互与性能方案。
+      - generic [ref=e84] [cursor=pointer]:
+        - generic [ref=e85]: ↺
+        - generic [ref=e86]:
+          - heading "需要调整" [level=3] [ref=e87]
+          - paragraph [ref=e88]: 返回终端说明希望修改的页面或区块。
+  - generic [ref=e89]: Click an option above, then return to the terminal

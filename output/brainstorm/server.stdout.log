@@ -1,0 +1,8 @@
+{"type":"owner-pid-invalid","pid":1,"reason":"dead at startup"}
+{"type":"server-started","port":52661,"host":"127.0.0.1","url_host":"localhost","url":"http://localhost:52661","screen_dir":"E:\\web\\web25\\.superpowers\\brainstorm\\303-1785130175\\content","state_dir":"E:\\web\\web25\\.superpowers\\brainstorm\\303-1785130175\\state"}
+{"type":"screen-added","file":"E:\\web\\web25\\.superpowers\\brainstorm\\303-1785130175\\content\\visual-style.html"}
+{"type":"screen-added","file":"E:\\web\\web25\\.superpowers\\brainstorm\\303-1785130175\\content\\waiting.html"}
+{"type":"screen-added","file":"E:\\web\\web25\\.superpowers\\brainstorm\\303-1785130175\\content\\scene-architecture.html"}
+{"source":"user-event","type":"click","text":"✓\n    视觉架构符合预期继续确认图片规范、交互与性能方案。","choice":"architecture-approved","id":null,"timestamp":1785130680737}
+{"type":"screen-added","file":"E:\\web\\web25\\.superpowers\\brainstorm\\303-1785130175\\content\\waiting-2.html"}
+{"type":"server-stopped","reason":"idle timeout"}

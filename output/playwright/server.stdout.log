@@ -1,0 +1,16 @@
+  ▲ Next.js 14.2.5
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 6.6s
+ ○ Compiling / ...
+ ✓ Compiled / in 6.8s (1223 modules)
+ GET / 200 in 7150ms
+ GET / 200 in 240ms
+ GET / 200 in 69ms
+ ✓ Compiled in 453ms (614 modules)
+ ✓ Compiled in 709ms (1223 modules)
+ ✓ Compiled in 1051ms (1230 modules)
+ ✓ Compiled in 539ms (1230 modules)
+ ✓ Compiled in 1286ms (1230 modules)
+ ✓ Compiled in 2.2s (1216 modules)

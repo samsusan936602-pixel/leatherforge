@@ -1,0 +1,111 @@
+- generic [ref=f15e16]:
+  - generic [ref=f15e19]:
+    - heading "云服务器 ECS search" [level=2] [ref=f15e21]:
+      - generic [ref=f15e23]:
+        - generic [ref=f15e24]: 云服务器 ECS
+        - button "search"
+    - list [ref=f15e27]:
+      - link [ref=f15e28] [cursor=pointer]:
+        - /url: /home
+        - menuitem "概览" [ref=f15e29]
+      - link [ref=f15e33] [cursor=pointer]:
+        - /url: /events/scheduledMaintenanceEvent/server
+        - menuitem "事件" [ref=f15e34]
+      - link [ref=f15e40] [cursor=pointer]:
+        - /url: /tags
+        - menuitem "标签" [ref=f15e41]
+      - link [ref=f15e45] [cursor=pointer]:
+        - /url: /troubleshooting
+        - menuitem "诊断" [ref=f15e46]
+        - separator [ref=f15e50]
+      - link:
+        - /url: /agent
+      - generic [ref=f15e51]:
+        - menuitem "我的常用" [ref=f15e52] [cursor=pointer]
+        - separator [ref=f15e56]
+      - generic [ref=f15e57]:
+        - menuitem "实例与镜像" [ref=f15e58] [cursor=pointer]
+        - list [ref=f15e61]:
+          - link [ref=f15e62] [cursor=pointer]:
+            - /url: /server/region
+            - menuitem "实例" [ref=f15e63]
+          - link [ref=f15e67] [cursor=pointer]:
+            - /url: /image/region
+            - menuitem "镜像" [ref=f15e68]
+        - separator [ref=f15e72]
+      - generic [ref=f15e73]:
+        - menuitem "网络与安全" [ref=f15e74] [cursor=pointer]
+        - list [ref=f15e77]:
+          - link [ref=f15e78] [cursor=pointer]:
+            - /url: /securityGroup/region
+            - menuitem "安全组" [ref=f15e79]
+          - link [ref=f15e83] [cursor=pointer]:
+            - /url: /networkInterfaces/region
+            - menuitem "弹性网卡" [ref=f15e84]
+          - link [ref=f15e88] [cursor=pointer]:
+            - /url: /keyPair/region
+            - menuitem "密钥对" [ref=f15e89]
+        - separator [ref=f15e93]
+      - generic [ref=f15e94]:
+        - menuitem "存储与快照" [ref=f15e95] [cursor=pointer]
+        - list [ref=f15e98]:
+          - link [ref=f15e99] [cursor=pointer]:
+            - /url: /disk
+            - menuitem "块存储" [ref=f15e100]
+          - link [ref=f15e104] [cursor=pointer]:
+            - /url: /snapshot
+            - menuitem "快照" [ref=f15e105]
+          - link [ref=f15e109] [cursor=pointer]:
+            - /url: /fileBackup
+            - menuitem "文件备份" [ref=f15e110]
+        - separator [ref=f15e114]
+      - generic [ref=f15e115]:
+        - menuitem "部署与弹性" [ref=f15e116] [cursor=pointer]
+        - list [ref=f15e119]:
+          - link "弹性伸缩" [ref=f15e120] [cursor=pointer]:
+            - /url: https://ess.console.alibabacloud.com
+            - menuitem "弹性伸缩" [ref=f15e121]:
+              - generic [ref=f15e122]:
+                - generic [ref=f15e123]: 弹性伸缩
+                - generic:
+                  - img "external-link"
+          - link [ref=f15e125] [cursor=pointer]:
+            - /url: /savingPlan
+            - menuitem "节省计划" [ref=f15e126]
+          - link:
+            - /url: /spotAdvisor
+        - separator [ref=f15e130]
+      - generic [ref=f15e131]:
+        - menuitem "运维与监控" [ref=f15e132] [cursor=pointer]
+        - list [ref=f15e135]:
+          - link [ref=f15e136] [cursor=pointer]:
+            - /url: /cloud-assistant
+            - menuitem "云助手" [ref=f15e137]
+          - link [ref=f15e141] [cursor=pointer]:
+            - /url: /app
+            - menuitem "应用管理" [ref=f15e142]
+          - link "系统运维管理 OOS" [ref=f15e146] [cursor=pointer]:
+            - /url: https://oos.console.alibabacloud.com
+            - menuitem "系统运维管理 OOS" [ref=f15e147]:
+              - generic [ref=f15e148]:
+                - generic [ref=f15e149]: 系统运维管理 OOS
+                - generic:
+                  - img "external-link"
+          - link [ref=f15e151] [cursor=pointer]:
+            - /url: /troubleshooting
+            - menuitem "诊断" [ref=f15e152]
+        - separator [ref=f15e156]
+      - link:
+        - /url: /product/recommend
+    - button [ref=f15e161] [cursor=pointer]:
+      - generic [ref=f15e163]:
+        - img "comment-dots"
+  - generic [ref=f15e165] [cursor=pointer]:
+    - img "angle-left"
+  - generic [ref=f15e167]:
+    - banner [ref=f15e168]:
+      - heading [level=2] [ref=f15e169]:
+        - heading [level=3] [ref=f15e174]
+    - list [ref=f15e178]:
+      - listitem [ref=f15e179]
+      - listitem [ref=f15e180]

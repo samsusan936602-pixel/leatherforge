@@ -1,0 +1,190 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "LF LeatherForge" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: LF
+        - generic [ref=e8]: LeatherForge
+      - navigation [ref=e9]:
+        - link "Home" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - link "Shop" [ref=e13] [cursor=pointer]:
+          - /url: /shop/
+        - link "Learn" [ref=e15] [cursor=pointer]:
+          - /url: /learn/
+        - link "Community" [ref=e17] [cursor=pointer]:
+          - /url: /community/
+        - link "About" [ref=e19] [cursor=pointer]:
+          - /url: /about/
+      - generic [ref=e20]:
+        - button "Search" [ref=e21] [cursor=pointer]
+        - link "Account" [ref=e25] [cursor=pointer]:
+          - /url: /account/
+        - button "Cart" [ref=e29] [cursor=pointer]
+  - main [ref=e33]:
+    - generic [ref=e351]:
+      - generic [ref=e353]:
+        - link "Home" [ref=e354] [cursor=pointer]:
+          - /url: /
+        - link "Shop" [ref=e357] [cursor=pointer]:
+          - /url: /shop/
+        - generic [ref=e360]: TLKKUE Leather Tooling Kit Leather Craft Tools Leatherworking Kit with Custom Handbag Cutting Mats Engraving Punching Se
+      - generic [ref=e361]:
+        - generic [ref=e362]:
+          - img "TLKKUE Leather Tooling Kit Leather Craft Tools Leatherworking Kit with Custom Handbag Cutting Mats Engraving Punching Se" [ref=e365]
+          - generic [ref=e366]:
+            - heading "TLKKUE Leather Tooling Kit Leather Craft Tools Leatherworking Kit with Custom Handbag Cutting Mats Engraving Punching Se" [level=1] [ref=e367]
+            - generic [ref=e368]: $609.68
+            - paragraph [ref=e370]: TLKKUE Leather Tooling Kit Leather Craft Tools Leatherworking Kit with Custom Handbag Cutting Mats Engraving Punching Se
+            - generic [ref=e371]:
+              - generic [ref=e372]:
+                - button [ref=e373] [cursor=pointer]
+                - generic [ref=e375]: "1"
+                - button [ref=e376] [cursor=pointer]
+              - button "Add to Cart" [ref=e378] [cursor=pointer]
+            - generic [ref=e382]:
+              - paragraph [ref=e389]: Free shipping over $150
+              - paragraph [ref=e396]: 7-day returns
+              - paragraph [ref=e400]: No card data stored
+        - generic [ref=e401]:
+          - heading "Related Products" [level=2] [ref=e402]
+          - generic [ref=e403]:
+            - link [ref=e404] [cursor=pointer]:
+              - /url: /product/tlkkue-leather-working-tools-leather-cra-1002/
+              - generic [ref=e405]:
+                - img "TLKKUE Leather Working Tools Leather Craft Tools for Carving Stamping Sewing Punching Cutting with Custom Storage Bag Pr" [ref=e407]
+                - generic [ref=e408]:
+                  - heading "TLKKUE Leather Working Tools Leather Craft Tools for Carving Stamping Sewing Punching Cutting with Custom Storage Bag Pr" [level=3] [ref=e409]
+                  - paragraph [ref=e410]: $334.62
+            - link [ref=e411] [cursor=pointer]:
+              - /url: /product/butuze-leather-working-tools-practical-l-1003/
+              - generic [ref=e412]:
+                - img "BUTUZE Leather Working Tools, Practical Leather Craft Kit with Waxed Thread Groover Awl Stitching Punch Hole for Leather" [ref=e414]
+                - generic [ref=e415]:
+                  - heading "BUTUZE Leather Working Tools, Practical Leather Craft Kit with Waxed Thread Groover Awl Stitching Punch Hole for Leather" [level=3] [ref=e416]
+                  - paragraph [ref=e417]: $175.95
+            - link [ref=e418] [cursor=pointer]:
+              - /url: /product/sakerneo-leather-working-tools-kit-max-v-1004/
+              - generic [ref=e419]:
+                - img "SAKERNEO Leather Working Tools kit Max Version with Custom Handbag Cutting Mats Engraving Punching Sewing Stamping Sandi" [ref=e421]
+                - generic [ref=e422]:
+                  - heading "SAKERNEO Leather Working Tools kit Max Version with Custom Handbag Cutting Mats Engraving Punching Sewing Stamping Sandi" [level=3] [ref=e423]
+                  - paragraph [ref=e424]: $873.91
+            - link [ref=e425] [cursor=pointer]:
+              - /url: /product/artskills-leather-working-kit-leather-cr-1005/
+              - generic [ref=e426]:
+                - img "ArtSkills Leather Working Kit - Leather Crafting Kit for Teens and Adults | 80 Piece Premium Leather Kit, Arts & Crafts" [ref=e428]
+                - generic [ref=e429]:
+                  - heading "ArtSkills Leather Working Kit - Leather Crafting Kit for Teens and Adults | 80 Piece Premium Leather Kit, Arts & Crafts" [level=3] [ref=e430]
+                  - paragraph [ref=e431]: $230.28
+  - contentinfo [ref=e258]:
+    - generic [ref=e262]:
+      - heading "Join the Maker Community" [level=3] [ref=e263]
+      - paragraph [ref=e264]: Get crafting tips, new tool alerts, and exclusive maker offers.
+      - generic [ref=e265]:
+        - generic [ref=e266]:
+          - generic [ref=e267]: Email address
+          - textbox "Email address" [ref=e268]:
+            - /placeholder: your@email.com
+          - button "Subscribe" [ref=e269] [cursor=pointer]
+        - paragraph [ref=e270]: Subscription confirmed for maker@example.com
+    - generic [ref=e271]:
+      - generic [ref=e272]:
+        - generic [ref=e273]:
+          - generic [ref=e274]:
+            - generic [ref=e275]: LF
+            - generic [ref=e277]: LeatherForge
+          - paragraph [ref=e278]: Professional tools, kits & accessories for leather craft enthusiasts. Craft with your hands.
+        - generic [ref=e279]:
+          - heading "Shop" [level=4] [ref=e280]
+          - list [ref=e281]:
+            - listitem [ref=e282]:
+              - link "Tools" [ref=e283] [cursor=pointer]:
+                - /url: /shop/tools/
+            - listitem [ref=e284]:
+              - link "Starter Kits" [ref=e285] [cursor=pointer]:
+                - /url: /shop/starter-kits/
+            - listitem [ref=e286]:
+              - link "Storage" [ref=e287] [cursor=pointer]:
+                - /url: /shop/storage/
+            - listitem [ref=e288]:
+              - link "Accessories" [ref=e289] [cursor=pointer]:
+                - /url: /shop/accessories/
+            - listitem [ref=e290]:
+              - link "Workspace" [ref=e291] [cursor=pointer]:
+                - /url: /shop/workspace/
+        - generic [ref=e292]:
+          - heading "Learn" [level=4] [ref=e293]
+          - list [ref=e294]:
+            - listitem [ref=e295]:
+              - link "Beginner Guide" [ref=e296] [cursor=pointer]:
+                - /url: /learn/
+            - listitem [ref=e297]:
+              - link "Tutorials" [ref=e298] [cursor=pointer]:
+                - /url: /learn/
+            - listitem [ref=e299]:
+              - link "Projects" [ref=e300] [cursor=pointer]:
+                - /url: /learn/
+            - listitem [ref=e301]:
+              - link "Maker Gallery" [ref=e302] [cursor=pointer]:
+                - /url: /community/
+        - generic [ref=e303]:
+          - heading "Support" [level=4] [ref=e304]
+          - list [ref=e305]:
+            - listitem [ref=e306]:
+              - link "FAQ" [ref=e307] [cursor=pointer]:
+                - /url: /faq/
+            - listitem [ref=e308]:
+              - link "About Us" [ref=e309] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=e310]:
+              - link "Contact Support" [ref=e311] [cursor=pointer]:
+                - /url: mailto:support@leatherforge.com
+        - generic [ref=e312]:
+          - heading "Legal" [level=4] [ref=e313]
+          - list [ref=e314]:
+            - listitem [ref=e315]:
+              - link "Privacy Policy" [ref=e316] [cursor=pointer]:
+                - /url: /policies/privacy/
+            - listitem [ref=e317]:
+              - link "Cookie Policy" [ref=e318] [cursor=pointer]:
+                - /url: /policies/cookie/
+            - listitem [ref=e319]:
+              - link "Terms of Service" [ref=e320] [cursor=pointer]:
+                - /url: /policies/terms/
+            - listitem [ref=e321]:
+              - link "Return Policy" [ref=e322] [cursor=pointer]:
+                - /url: /policies/returns/
+            - listitem [ref=e323]:
+              - link "Shipping Info" [ref=e324] [cursor=pointer]:
+                - /url: /policies/shipping/
+            - listitem [ref=e325]:
+              - link "Warranty" [ref=e326] [cursor=pointer]:
+                - /url: /policies/warranty/
+      - generic [ref=e328]:
+        - paragraph [ref=e329]: © 2026 LeatherForge LLC. Colorado, USA. All rights reserved.
+        - generic [ref=e330]:
+          - link "Privacy" [ref=e331] [cursor=pointer]:
+            - /url: /policies/privacy/
+          - link "Cookies" [ref=e332] [cursor=pointer]:
+            - /url: /policies/cookie/
+          - link "Terms" [ref=e333] [cursor=pointer]:
+            - /url: /policies/terms/
+          - link "Returns" [ref=e334] [cursor=pointer]:
+            - /url: /policies/returns/
+          - link "Shipping" [ref=e335] [cursor=pointer]:
+            - /url: /policies/shipping/
+          - link "Warranty" [ref=e336] [cursor=pointer]:
+            - /url: /policies/warranty/
+          - link "FAQ" [ref=e337] [cursor=pointer]:
+            - /url: /faq/
+  - alert [ref=e338]: TLKKUE Leather Tooling Kit Leather Craft Tools Leatherworking Kit with Custom Handbag Cutting Mats Engraving Punching Se | LeatherForge
+  - generic [ref=e340]:
+    - paragraph [ref=e341]:
+      - text: We use cookies to improve your experience. By continuing to browse, you agree to our
+      - link "Privacy Policy" [ref=e342] [cursor=pointer]:
+        - /url: /policies/privacy/
+      - text: .
+    - generic [ref=e343]:
+      - button "Decline" [ref=e344] [cursor=pointer]
+      - button "Accept" [ref=e345] [cursor=pointer]

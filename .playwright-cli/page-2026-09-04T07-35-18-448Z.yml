@@ -1,0 +1,16 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic:
+      - generic [ref=e3]: 发送远程命令
+      - button "复制命令输入" [ref=e7] [cursor=pointer]
+      - button "重置VNC密码" [disabled] [ref=e8]
+      - button "重置实例密码" [disabled] [ref=e9]
+      - button "问题排查" [ref=e10] [cursor=pointer]
+      - generic [ref=e11]: 成功连接到实例i-0xi29wx20p8zij9zug5q.
+      - generic [ref=e12]:
+        - generic "VNC 无需单独设置密码" [ref=e13]
+        - generic [ref=e14]:
+          - generic [ref=e15]: 
+          - link "远程链接FAQ" [ref=e16] [cursor=pointer]:
+            - /url: https://www.alibabacloud.com/help/doc-detail/170928.html
+  - generic [ref=e17]: 当前浏览器不支持。

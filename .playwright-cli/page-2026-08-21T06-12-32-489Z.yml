@@ -1,0 +1,46 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - iframe [ref=e5]:
+      - generic [ref=f1e3]:
+        - generic [ref=f1e4]: 登录账号
+        - generic [ref=f1e5]:
+          - generic [ref=f1e6]:
+            - term [ref=f1e7]:
+              - generic [ref=f1e8]: 账号名 .
+            - definition [ref=f1e9]:
+              - textbox "账号名" [ref=f1e11]:
+                - /placeholder: 请输入邮箱
+          - generic [ref=f1e12]:
+            - term [ref=f1e13]:
+              - generic [ref=f1e14]: 请输入密码 .
+            - definition [ref=f1e15]:
+              - generic [ref=f1e16]:
+                - textbox "请输入密码" [ref=f1e17]
+                - generic [ref=f1e18] [cursor=pointer]
+          - generic:
+            - definition
+          - text: .
+        - generic [ref=f1e19]:
+          - button "登录" [ref=f1e20] [cursor=pointer]
+          - generic [ref=f1e21] [cursor=pointer]: RAM用户登录
+        - text: .
+    - generic [ref=e7]:
+      - text: 没有账号?
+      - link "立即注册" [ref=e8] [cursor=pointer]:
+        - /url: https://account.alibabacloud.com/register/intl_register.htm?oauth_callback=
+      - link "忘记密码" [ref=e9] [cursor=pointer]:
+        - /url: https://account.alibabacloud.com/reset_password/reset_password.htm?fromSite=6&lang=zh_CN&returnUrl=https%3A%2F%2Faccount.alibabacloud.com%2Flogin%2Flogin.htm
+      - text: 或者
+      - link "登录遇到困难" [ref=e10] [cursor=pointer]:
+        - /url: https://account.alibabacloud.com/account_appeal_intl/appealIntl.html
+  - generic [ref=e11]:
+    - generic [ref=e12]: © 2009-2026 Alibaba Cloud 版权所有
+    - generic [ref=e13]:
+      - link "隐私政策" [ref=e14] [cursor=pointer]:
+        - /url: https://www.alibabacloud.com/help/doc-detail/42425.htm
+      - link "网站使用条款" [ref=e15] [cursor=pointer]:
+        - /url: https://www.alibabacloud.com/help/doc-detail/42417.htm
+      - link "会员服务协议" [ref=e16] [cursor=pointer]:
+        - /url: https://www.alibabacloud.com/help/doc-detail/42427.htm
+      - link "产品条款" [ref=e17] [cursor=pointer]:
+        - /url: https://www.alibabacloud.com/help/doc-detail/42416.htm

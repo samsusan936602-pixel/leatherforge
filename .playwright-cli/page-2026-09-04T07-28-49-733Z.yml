@@ -1,0 +1,127 @@
+- generic [active] [ref=f9e3]:
+  - link "跳转至主内容" [ref=f9e4] [cursor=pointer]:
+    - /url: "#theia-app-shell"
+  - generic [ref=f9e5]:
+    - generic [ref=f9e6]:
+      - generic [ref=f9e7]:
+        - generic [ref=f9e8]:
+          - generic [ref=f9e9]:
+            - generic:
+              - generic "logo"
+            - generic [ref=f9e10] [cursor=pointer]: 
+          - tablist [ref=f9e15] [cursor=pointer]:
+            - listitem [ref=f9e16]:
+              - generic [ref=f9e17]: 
+            - listitem [ref=f9e19]:
+              - generic [ref=f9e20]: 
+            - listitem [ref=f9e22]:
+              - generic [ref=f9e23]: 
+            - listitem [ref=f9e25]:
+              - generic [ref=f9e26]: 
+          - generic [ref=f9e29]:
+            - generic "切换主题" [ref=f9e31] [cursor=pointer]: 
+            - generic [ref=f9e32]: 
+            - generic [ref=f9e34]: 
+          - generic: 
+        - generic [ref=f9e36]:
+          - generic [ref=f9e37]:
+            - generic "当前连接" [ref=f9e38]
+            - generic [ref=f9e39]:
+              - generic [ref=f9e40] [cursor=pointer]: 
+              - generic [ref=f9e41] [cursor=pointer]: 
+          - generic [ref=f9e42]:
+            - text:    
+            - tabpanel " 当前连接" [ref=f9e43]:
+              - generic [ref=f9e48]:
+                - generic [ref=f9e49]: 你尚未连接实例
+                - button "新建连接" [ref=f9e50] [cursor=pointer]
+            - text:                  
+      - generic [ref=f9e54]:
+        - generic [ref=f9e56]:
+          - tablist [ref=f9e58] [cursor=pointer]: 
+          - generic [ref=f9e59]: 返回旧版
+        - tabpanel [ref=f9e63]:
+          - generic [ref=f9e67]:
+            - generic [ref=f9e68]: 
+            - generic [ref=f9e71] [cursor=pointer]:
+              - generic [ref=f9e72]: 
+              - generic [ref=f9e73]: 新建连接
+            - generic [ref=f9e76] [cursor=pointer]:
+              - generic [ref=f9e77]: 
+              - generic [ref=f9e78]: 最近访问
+            - generic [ref=f9e79] [cursor=pointer]:
+              - generic [ref=f9e81]:
+                - generic [ref=f9e82]: 
+                - generic [ref=f9e83]: 设置
+              - generic [ref=f9e84]:
+                - generic [ref=f9e85]: Ctrl
+                - generic [ref=f9e87]: ","
+            - generic [ref=f9e91] [cursor=pointer]:
+              - generic [ref=f9e92]: 
+              - generic [ref=f9e93]: 终端助手
+    - generic "没有通知" [ref=f9e97]: 
+  - generic:  
+  - generic [ref=f9e120]:
+    - generic [ref=f9e121]:
+      - generic [ref=f9e122]:
+        - generic [ref=f9e123]: 新建连接
+        - generic [ref=f9e124] [cursor=pointer]: 
+      - generic [ref=f9e127]:
+        - text:  
+        - generic [ref=f9e129]:
+          - generic "实例" [ref=f9e131]
+          - generic [ref=f9e135] [cursor=pointer]:
+            - generic [ref=f9e136]:
+              - combobox [ref=f9e138]
+              - generic [ref=f9e140]:
+                - generic [ref=f9e141]:
+                  - generic [ref=f9e142]:
+                    - generic [ref=f9e143]: orenvamercantile.comandchristkoonce.comandnelgunnar.com
+                    - generic [ref=f9e144]: /
+                    - generic [ref=f9e145]: i-0xi29wx20p8zij9zug5q
+                  - generic [ref=f9e151]:
+                    - generic [ref=f9e152]: 
+                    - generic [ref=f9e155]: 运行中
+                - generic [ref=f9e157]:
+                  - generic [ref=f9e158]:
+                    - text: 公网 8.221.104.147
+                    - generic [ref=f9e159]: /
+                    - text: 私网 172.23.138.101
+                  - generic [ref=f9e160]: 美国(弗吉尼亚)
+            - generic [aria-hidden]:
+              - img: 
+        - generic [ref=f9e163]:
+          - generic "连接方式" [ref=f9e165]
+          - generic [ref=f9e172]:
+            - generic [ref=f9e173] [cursor=pointer]:
+              - radio "免密连接" [checked]
+              - generic [ref=f9e174]: 免密连接
+            - generic [ref=f9e176] [cursor=pointer]:
+              - radio "终端连接"
+              - generic [ref=f9e177]: 终端连接
+        - alert [ref=f9e185]:
+          - generic [ref=f9e186]: 
+          - generic [ref=f9e189]:
+            - text: 当前Workbench免密连接开关已启用
+            - generic [ref=f9e190] [cursor=pointer]: 禁用免密连接
+        - generic [ref=f9e192]:
+          - generic "用户名" [ref=f9e194]
+          - generic [ref=f9e198]:
+            - textbox "请输入用户名，例如 root、ecs-user" [ref=f9e199]: root
+            - generic [ref=f9e200]:
+              - button "close-circle" [ref=f9e201] [cursor=pointer]:
+                - img "close-circle": 
+              - generic [ref=f9e202]: 
+        - text:   
+      - generic [ref=f9e203]:
+        - button "完整选项 " [ref=f9e204] [cursor=pointer]:
+          - generic [ref=f9e205]:
+            - text: 完整选项
+            - generic [ref=f9e206]: 
+        - generic [ref=f9e207]: 如无法正常登录，通过VNC连接实例
+        - button "登录" [disabled] [ref=f9e208]
+        - button "取消" [ref=f9e209] [cursor=pointer]
+    - generic [ref=f9e213]:
+      - generic [ref=f9e214]: 
+      - generic [ref=f9e216]: 加载中...
+  - iframe [ref=f9e211]

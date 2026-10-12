@@ -1,0 +1,301 @@
+[   16258ms] [WARNING] Could not find translation key for default value: "Create New Terminal And Toggle Agent Mode On Connected" @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:2
+[   19795ms] [WARNING] 2026-08-21T06:17:34.969Z root WARN Frontend commands.onStart took longer than the expected maximum 100 milliseconds: 159.6 ms [Finished 24.044 s after frontend start] @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   20669ms] [INFO] 2026-08-21T06:17:35.842Z root INFO Detected keyboard layout from browser API: US (PC) @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   20669ms] [WARNING] 2026-08-21T06:17:35.843Z root WARN Could not register keybinding:
+  {"command":"open.ai.chat","keybinding":"ctrlcmd+ipppppppp"}
+Error: Unrecognized key ipppppppp in ctrlcmd+ipppppppp @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   20670ms] [WARNING] 2026-08-21T06:17:35.845Z root WARN Frontend keybindings.onStart took longer than the expected maximum 100 milliseconds: 781.7 ms [Finished 24.826 s after frontend start] @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   20672ms] [WARNING] 2026-08-21T06:17:35.847Z root WARN Frontend menus.onStart took longer than the expected maximum 100 milliseconds: 102.2 ms [Finished 24.928 s after frontend start] @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   20974ms] [WARNING] 2026-08-21T06:17:36.149Z root WARN Frontend u.onStart took longer than the expected maximum 100 milliseconds: 264.2 ms [Finished 25.213 s after frontend start] @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   20981ms] [ERROR] 2026-08-21T06:17:36.155Z root ERROR Could not start contribution TypeError: t.registerToolbarItems is not a function
+    at m.onStart (https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:3:208581)
+    at https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/bundle.js:714:133464
+    at s.startAsync (https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:1:3975413)
+    at y.measure (https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:3:175000)
+    at y.startContributions (https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/bundle.js:714:133420)
+    at async s.startAsync (https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:1:3975407)
+    at async y.start (https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:3:170864)
+    at async y.start (https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/bundle.js:714:132571)
+    at async https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/bundle.js:1118:873807 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   21288ms] [WARNING] 2026-08-21T06:17:36.463Z root WARN 'cpp' language is remapped from 'source.cpp.embedded.macro' to 'source.cpp' scope @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   21433ms] [WARNING] 2026-08-21T06:17:36.607Z root WARN 'php' language is remapped from 'source.php' to 'text.html.php' scope @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   24623ms] [WARNING] 2026-08-21T06:17:39.798Z root WARN Linked preference "workbench.colorCustomizations" not found. @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   38636ms] [LOG] Fri Aug 21 2026 14:17:53 GMT+0800 (中国标准时间) @ https://g.alicdn.com/AWSC/et/1.83.41/et_f.js:1
+[   40802ms] [WARNING] 2026-08-21T06:17:55.976Z root WARN Frontend M.onStart took longer than the expected maximum 100 milliseconds: 19721.5 ms [Finished 45.052 s after frontend start] @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   41122ms] [INFO] 2026-08-21T06:17:56.296Z root INFO Start frontend contributions: 21639.9 ms [Finished 45.125 s after frontend start] @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   41122ms] [INFO] 2026-08-21T06:17:56.297Z root INFO Changed application state from 'init' to 'started_contributions'. @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   41503ms] [INFO] 2026-08-21T06:17:56.677Z root INFO Changed application state from 'started_contributions' to 'attached_shell'. @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   41507ms] [INFO] 2026-08-21T06:17:56.682Z root INFO >>> Restoring the layout state... @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   41514ms] [INFO] 2026-08-21T06:17:56.688Z root INFO <<< Nothing to restore. @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   41672ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/90ba46e39922de2adb25.woff2?t=1764063344429 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:2
+[   42415ms] [WARNING] 2026-08-21T06:17:57.590Z root WARN Frontend A.initializeLayout took longer than the expected maximum 100 milliseconds: 875.7 ms [Finished 46.672 s after frontend start] @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   42838ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/resources/iconfont/iconfont.woff2?t=1761802094246 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/vendors.js:120
+[   49049ms] [WARNING] 2026-08-21T06:18:04.223Z root WARN Frontend p.initializeLayout took longer than the expected maximum 100 milliseconds: 6630.7 ms [Finished 53.304 s after frontend start] @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   49556ms] [WARNING] 2026-08-21T06:18:04.731Z root WARN Frontend u.initializeLayout took longer than the expected maximum 100 milliseconds: 483.1 ms [Finished 53.809 s after frontend start] @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   49603ms] [INFO] 2026-08-21T06:18:04.777Z root INFO Initialize the workbench layout: 8100.3 ms [Finished 53.859 s after frontend start] @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   49604ms] [INFO] 2026-08-21T06:18:04.779Z root INFO Changed application state from 'attached_shell' to 'initialized_layout'. @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   49850ms] [WARNING] 2026-08-21T06:18:05.024Z root WARN Frontend E.onDidInitializeLayout took longer than the expected maximum 100 milliseconds: 167.6 ms [Finished 54.032 s after frontend start] @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   51730ms] [INFO] 2026-08-21T06:18:06.904Z root INFO [Terminal] 初始化 Agent 会话... @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   51733ms] [WARNING] 2026-08-21T06:18:06.908Z root WARN Frontend v.onDidInitializeLayout took longer than the expected maximum 100 milliseconds: 1550.6 ms [Finished 55.947 s after frontend start] @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   51735ms] [ERROR] Failed to load resource: net::ERR_TIMED_OUT @ https://gm.mmstat.com/aisc-widgets.use.init?version=3.1.24&theme=dark&t=1787293056348&host=ecs-workbench.alibabacloud.com&chartinit=&uamobile=false&totalChart=0:0
+[   52676ms] [WARNING] 2026-08-21T06:18:07.851Z root WARN [getLinesContent perf] 1.90ms, scanned=1, end=0 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   55084ms] [INFO] 2026-08-21T06:18:10.259Z root INFO Replace loading indicator with ready workbench UI (animation): 3349.3 ms [Finished 59.343 s after frontend start] @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   55087ms] [INFO] 2026-08-21T06:18:10.261Z root INFO Changed application state from 'initialized_layout' to 'ready'. @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   63688ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://at.alicdn.com/t/a/font_1256165_39hyv7290ha.woff2 @ https://g.alicdn.com/aliyun/console-base/4.30.11/index.js:1
+[   64851ms] [INFO] 2026-08-21T06:18:20.025Z root INFO [Terminal] ✓ Agent 会话初始化成功, sessionId: 128e85fc-d8c1-4b7c-84d8-40dab49c8e40 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   69375ms] [WARNING] 2026-08-21T06:18:24.550Z root WARN [getLinesContent perf] 7.40ms, scanned=5, end=4 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   69460ms] [WARNING] 2026-08-21T06:18:24.635Z root WARN [getLinesContent perf] 6.50ms, scanned=5, end=4 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   69470ms] [WARNING] 2026-08-21T06:18:24.644Z root WARN [getLinesContent perf] 3.80ms, scanned=5, end=4 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   69505ms] [INFO] 2026-08-21T06:18:24.680Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   69506ms] [WARNING] 2026-08-21T06:18:24.680Z root WARN [getLinesContent perf] 2.00ms, scanned=1, end=4 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   69506ms] [WARNING] 2026-08-21T06:18:24.681Z root WARN [getLinesContent perf] 3.50ms, scanned=4, end=3 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   69547ms] [INFO] 2026-08-21T06:18:24.721Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   69548ms] [WARNING] 2026-08-21T06:18:24.722Z root WARN [getLinesContent perf] 1.80ms, scanned=1, end=4 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   69548ms] [WARNING] 2026-08-21T06:18:24.723Z root WARN [getLinesContent perf] 5.70ms, scanned=4, end=3 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   69943ms] [INFO] 2026-08-21T06:18:25.117Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   69945ms] [WARNING] 2026-08-21T06:18:25.119Z root WARN [getLinesContent perf] 2.90ms, scanned=1, end=4 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   69946ms] [WARNING] 2026-08-21T06:18:25.120Z root WARN [getLinesContent perf] 15.50ms, scanned=4, end=3 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   70131ms] [INFO] 2026-08-21T06:18:25.306Z root INFO Dynamic prompt pattern set: [/^\(.+?\)\s+\[[a-z][a-z0-9_-]{0,30}@iZ0xi29wx20p8zij9zug5qZ\s+[^\]]+\]\s*(#|\$)\s*/, /^\(.+?\)\s+[a-z][a-z0-9_-]{0,30}@iZ0xi29wx20p8zij9zug5qZ:[~\/][\w\/.-]*\s*(#|\$)\s*/, /^\[([a-z][a-z0-9_-]{0,30})@iZ0xi29wx20p8zij9zug5qZ\s+([^\]]+)\]\s*(#|\$)\s*/, /^([a-z][a-z0-9_-]{0,30})@iZ0xi29wx20p8zij9zug5qZ:([~\/][\w\/.-]*)\s*(#|\$)\s*/, /^(\[)?([a-z][a-z0-9_-]{2,30})@iZ0xi29wx20p8zij9zug5qZ(\s{0,1}|:\w+)(\w+)?\s(#|\$|~|>|\/)/] @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[   74482ms] [WARNING] 2026-08-21T06:18:29.656Z root WARN [getLinesContent perf] 0.90ms, scanned=1, end=4 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  145342ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/62bac4fc6794f79e300d.woff2 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/vendors.js:120
+[  273263ms] [WARNING] 2026-08-21T06:21:48.437Z root WARN [getLinesContent perf] 2.30ms, scanned=1, end=4 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  273263ms] [WARNING] 2026-08-21T06:21:48.438Z root WARN [getLinesContent perf] 4.70ms, scanned=4, end=3 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  294604ms] [WARNING] 2026-08-21T06:22:09.779Z root WARN [getLinesContent perf] 73.30ms, scanned=2, end=5 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  307483ms] [WARNING] 2026-08-21T06:22:22.658Z root WARN [getLinesContent perf] 49.10ms, scanned=2, end=5 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  307484ms] [WARNING] 2026-08-21T06:22:22.658Z root WARN [getLinesContent perf] 87.30ms, scanned=2, end=5 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  312818ms] [WARNING] 2026-08-21T06:22:27.992Z root WARN [getLinesContent perf] 34.30ms, scanned=3, end=6 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  313218ms] [INFO] 2026-08-21T06:22:28.392Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  313218ms] [WARNING] 2026-08-21T06:22:28.393Z root WARN [getLinesContent perf] 8.10ms, scanned=1, end=14 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  313218ms] [WARNING] 2026-08-21T06:22:28.393Z root WARN [getLinesContent perf] 155.10ms, scanned=10, end=13 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  317978ms] [WARNING] 2026-08-21T06:22:33.152Z root WARN [getLinesContent perf] 5.30ms, scanned=1, end=14 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  472213ms] [WARNING] 2026-08-21T06:25:07.387Z root WARN [getLinesContent perf] 51.50ms, scanned=3, end=16 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  479147ms] [WARNING] 2026-08-21T06:25:14.321Z root WARN [getLinesContent perf] 7.30ms, scanned=3, end=16 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  479148ms] [WARNING] 2026-08-21T06:25:14.322Z root WARN [getLinesContent perf] 6.80ms, scanned=3, end=16 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  480006ms] [WARNING] 2026-08-21T06:25:15.180Z root WARN [getLinesContent perf] 21.60ms, scanned=4, end=17 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  480104ms] [INFO] 2026-08-21T06:25:15.278Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  480104ms] [WARNING] 2026-08-21T06:25:15.279Z root WARN [getLinesContent perf] 2.50ms, scanned=1, end=38 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  480105ms] [WARNING] 2026-08-21T06:25:15.279Z root WARN [getLinesContent perf] 56.70ms, scanned=24, end=37 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  485040ms] [WARNING] 2026-08-21T06:25:20.214Z root WARN [getLinesContent perf] 8.20ms, scanned=1, end=38 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  516907ms] [WARNING] 2026-08-21T06:25:52.081Z root WARN [getLinesContent perf] 1.30ms, scanned=1, end=38 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  523882ms] [WARNING] 2026-08-21T06:25:59.057Z root WARN [getLinesContent perf] 1.90ms, scanned=1, end=38 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  523882ms] [WARNING] 2026-08-21T06:25:59.057Z root WARN [getLinesContent perf] 2.00ms, scanned=1, end=38 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  524688ms] [WARNING] 2026-08-21T06:25:59.862Z root WARN [getLinesContent perf] 0.80ms, scanned=2, end=39 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  524699ms] [INFO] 2026-08-21T06:25:59.873Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  524699ms] [WARNING] 2026-08-21T06:25:59.873Z root WARN [getLinesContent perf] 1.00ms, scanned=1, end=39 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  524699ms] [WARNING] 2026-08-21T06:25:59.873Z root WARN [getLinesContent perf] 0.70ms, scanned=1, end=38 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  529716ms] [WARNING] 2026-08-21T06:26:04.889Z root WARN [getLinesContent perf] 1.20ms, scanned=1, end=39 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  560232ms] [WARNING] 2026-08-21T06:26:35.406Z root WARN [getLinesContent perf] 7.60ms, scanned=6, end=44 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  565541ms] [WARNING] 2026-08-21T06:26:40.715Z root WARN [getLinesContent perf] 7.30ms, scanned=6, end=44 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  565541ms] [WARNING] 2026-08-21T06:26:40.716Z root WARN [getLinesContent perf] 8.30ms, scanned=6, end=44 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  566346ms] [WARNING] 2026-08-21T06:26:41.520Z root WARN [getLinesContent perf] 7.30ms, scanned=7, end=45 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  566776ms] [INFO] 2026-08-21T06:26:41.951Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  566777ms] [WARNING] 2026-08-21T06:26:41.951Z root WARN [getLinesContent perf] 1.20ms, scanned=1, end=189 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  566777ms] [WARNING] 2026-08-21T06:26:41.951Z root WARN [getLinesContent perf] 178.10ms, scanned=150, end=188 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  571400ms] [WARNING] 2026-08-21T06:26:46.574Z root WARN [getLinesContent perf] 2.70ms, scanned=1, end=189 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  616047ms] [WARNING] 2026-08-21T06:27:31.221Z root WARN Could not find translation key for default value: "File Detail" @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  627432ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/2f64b833219dc8433424.woff2 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/react.js:319
+[  654935ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://intl-us-east-1-fileuploaddownload.oss-us-east-1.aliyuncs.com/:0
+[  692106ms] [WARNING] 2026-08-21T06:28:47.280Z root WARN It's recommended to set 'refreshSTSToken' and 'refreshSTSTokenInterval' to refresh stsToken、accessKeyId、accessKeySecret automatically when sts token has expired @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  909316ms] [WARNING] 2026-08-21T06:32:24.491Z root WARN [getLinesContent perf] 2.30ms, scanned=1, end=189 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  909316ms] [WARNING] 2026-08-21T06:32:24.491Z root WARN [getLinesContent perf] 2.50ms, scanned=4, end=3 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  909317ms] [WARNING] 2026-08-21T06:32:24.491Z root WARN [getLinesContent perf] 11.50ms, scanned=10, end=13 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  909317ms] [WARNING] 2026-08-21T06:32:24.491Z root WARN [getLinesContent perf] 24.10ms, scanned=24, end=37 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  909317ms] [WARNING] 2026-08-21T06:32:24.491Z root WARN [getLinesContent perf] 168.70ms, scanned=150, end=188 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  932134ms] [WARNING] 2026-08-21T06:32:47.308Z root WARN [getLinesContent perf] 4.70ms, scanned=4, end=192 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  937070ms] [WARNING] 2026-08-21T06:32:52.244Z root WARN [getLinesContent perf] 3.00ms, scanned=4, end=192 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  937070ms] [WARNING] 2026-08-21T06:32:52.245Z root WARN [getLinesContent perf] 4.60ms, scanned=4, end=192 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  937863ms] [WARNING] 2026-08-21T06:32:53.038Z root WARN [getLinesContent perf] 3.00ms, scanned=5, end=193 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  937955ms] [INFO] 2026-08-21T06:32:53.129Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  937955ms] [WARNING] 2026-08-21T06:32:53.130Z root WARN [getLinesContent perf] 0.60ms, scanned=1, end=208 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  937955ms] [WARNING] 2026-08-21T06:32:53.130Z root WARN [getLinesContent perf] 13.60ms, scanned=19, end=207 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  942928ms] [WARNING] 2026-08-21T06:32:58.103Z root WARN [getLinesContent perf] 0.70ms, scanned=1, end=208 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  968759ms] [WARNING] 2026-08-21T06:33:23.934Z root WARN [getLinesContent perf] 5.10ms, scanned=4, end=211 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  976627ms] [WARNING] 2026-08-21T06:33:31.801Z root WARN [getLinesContent perf] 13.40ms, scanned=4, end=211 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  976627ms] [WARNING] 2026-08-21T06:33:31.802Z root WARN [getLinesContent perf] 7.60ms, scanned=4, end=211 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[  978517ms] [WARNING] 2026-08-21T06:33:33.691Z root WARN [getLinesContent perf] 33.00ms, scanned=5, end=212 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1012878ms] [WARNING] 2026-08-21T06:34:08.052Z root WARN [getLinesContent perf] 27.80ms, scanned=24, end=231 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1018023ms] [WARNING] 2026-08-21T06:34:13.197Z root WARN [getLinesContent perf] 18.70ms, scanned=24, end=231 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1018796ms] [WARNING] 2026-08-21T06:34:13.970Z root WARN [getLinesContent perf] 20.60ms, scanned=25, end=232 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1166727ms] [WARNING] 2026-08-21T06:36:41.902Z root WARN [getLinesContent perf] 26.70ms, scanned=29, end=236 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1171017ms] [WARNING] 2026-08-21T06:36:46.191Z root WARN [getLinesContent perf] 20.10ms, scanned=29, end=236 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1171886ms] [WARNING] 2026-08-21T06:36:47.061Z root WARN [getLinesContent perf] 60.20ms, scanned=30, end=237 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1198318ms] [WARNING] 2026-08-21T06:37:13.492Z root WARN [getLinesContent perf] 87.40ms, scanned=32, end=239 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1203851ms] [WARNING] 2026-08-21T06:37:19.026Z root WARN [getLinesContent perf] 27.30ms, scanned=32, end=239 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1203963ms] [WARNING] 2026-08-21T06:37:19.138Z root WARN [getLinesContent perf] 22.20ms, scanned=32, end=239 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1204826ms] [WARNING] 2026-08-21T06:37:20.001Z root WARN [getLinesContent perf] 28.40ms, scanned=34, end=241 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1234983ms] [WARNING] 2026-08-21T06:37:50.157Z root WARN [getLinesContent perf] 72.40ms, scanned=34, end=241 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1241424ms] [WARNING] 2026-08-21T06:37:56.599Z root WARN [getLinesContent perf] 29.70ms, scanned=34, end=241 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1242217ms] [WARNING] 2026-08-21T06:37:57.392Z root WARN [getLinesContent perf] 32.20ms, scanned=36, end=243 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1373079ms] [WARNING] 2026-08-21T06:40:08.254Z root WARN [getLinesContent perf] 85.20ms, scanned=36, end=243 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1373165ms] [INFO] 2026-08-21T06:40:08.339Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1373165ms] [WARNING] 2026-08-21T06:40:08.339Z root WARN [getLinesContent perf] 0.90ms, scanned=1, end=244 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1373165ms] [WARNING] 2026-08-21T06:40:08.339Z root WARN [getLinesContent perf] 42.20ms, scanned=36, end=243 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1378095ms] [WARNING] 2026-08-21T06:40:13.269Z root WARN [getLinesContent perf] 0.80ms, scanned=1, end=244 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1379054ms] [WARNING] 2026-08-21T06:40:14.228Z root WARN [getLinesContent perf] 0.90ms, scanned=1, end=244 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1384560ms] [WARNING] 2026-08-21T06:40:19.735Z root WARN [getLinesContent perf] 5.30ms, scanned=2, end=245 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1385901ms] [WARNING] 2026-08-21T06:40:21.075Z root WARN [getLinesContent perf] 2.00ms, scanned=2, end=245 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1385901ms] [WARNING] 2026-08-21T06:40:21.075Z root WARN [getLinesContent perf] 2.40ms, scanned=2, end=245 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1386706ms] [WARNING] 2026-08-21T06:40:21.881Z root WARN [getLinesContent perf] 1.80ms, scanned=3, end=246 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1386741ms] [INFO] 2026-08-21T06:40:21.915Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1386741ms] [WARNING] 2026-08-21T06:40:21.916Z root WARN [getLinesContent perf] 1.00ms, scanned=1, end=250 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1386741ms] [WARNING] 2026-08-21T06:40:21.916Z root WARN [getLinesContent perf] 9.80ms, scanned=6, end=249 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1391725ms] [WARNING] 2026-08-21T06:40:26.900Z root WARN [getLinesContent perf] 1.20ms, scanned=1, end=250 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1532619ms] [WARNING] File chooser dialog can only be shown with a user activation. @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/bundle.js:822
+[ 1577682ms] [WARNING] 2026-08-21T06:43:32.857Z root WARN It's recommended to set 'refreshSTSToken' and 'refreshSTSTokenInterval' to refresh stsToken、accessKeyId、accessKeySecret automatically when sts token has expired @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1638584ms] [WARNING] 2026-08-21T06:44:33.759Z root WARN It's recommended to set 'refreshSTSToken' and 'refreshSTSTokenInterval' to refresh stsToken、accessKeyId、accessKeySecret automatically when sts token has expired @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1672685ms] [WARNING] 2026-08-21T06:45:07.860Z root WARN [getLinesContent perf] 0.90ms, scanned=1, end=250 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1672686ms] [WARNING] 2026-08-21T06:45:07.860Z root WARN [getLinesContent perf] 2.90ms, scanned=4, end=3 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1672686ms] [WARNING] 2026-08-21T06:45:07.861Z root WARN [getLinesContent perf] 9.40ms, scanned=10, end=13 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1672686ms] [WARNING] 2026-08-21T06:45:07.861Z root WARN [getLinesContent perf] 28.10ms, scanned=24, end=37 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1672686ms] [WARNING] 2026-08-21T06:45:07.861Z root WARN [getLinesContent perf] 156.30ms, scanned=150, end=188 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1672686ms] [WARNING] 2026-08-21T06:45:07.861Z root WARN [getLinesContent perf] 28.10ms, scanned=19, end=207 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1672686ms] [WARNING] 2026-08-21T06:45:07.861Z root WARN [getLinesContent perf] 427.50ms, scanned=36, end=243 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1672686ms] [WARNING] 2026-08-21T06:45:07.861Z root WARN [getLinesContent perf] 6.40ms, scanned=6, end=249 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1708807ms] [WARNING] 2026-08-21T06:45:43.982Z root WARN [getLinesContent perf] 0.90ms, scanned=1, end=250 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1713820ms] [WARNING] 2026-08-21T06:45:48.995Z root WARN [getLinesContent perf] 1.10ms, scanned=1, end=250 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1713821ms] [WARNING] 2026-08-21T06:45:48.995Z root WARN [getLinesContent perf] 0.80ms, scanned=1, end=250 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1714045ms] [WARNING] 2026-08-21T06:45:49.219Z root WARN [getLinesContent perf] 0.80ms, scanned=1, end=250 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1714619ms] [WARNING] 2026-08-21T06:45:49.793Z root WARN [getLinesContent perf] 1.00ms, scanned=2, end=251 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1717493ms] [INFO] 2026-08-21T06:45:52.667Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1717493ms] [WARNING] 2026-08-21T06:45:52.667Z root WARN [getLinesContent perf] 1.90ms, scanned=1, end=304 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1717493ms] [WARNING] 2026-08-21T06:45:52.668Z root WARN [getLinesContent perf] 50.30ms, scanned=54, end=303 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 1722400ms] [WARNING] 2026-08-21T06:45:57.575Z root WARN [getLinesContent perf] 0.80ms, scanned=1, end=304 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2071257ms] [WARNING] 2026-08-21T06:51:46.431Z root WARN It's recommended to set 'refreshSTSToken' and 'refreshSTSTokenInterval' to refresh stsToken、accessKeyId、accessKeySecret automatically when sts token has expired @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2125016ms] [WARNING] 2026-08-21T06:52:40.190Z root WARN [getLinesContent perf] 1.10ms, scanned=1, end=304 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2125016ms] [WARNING] 2026-08-21T06:52:40.190Z root WARN [getLinesContent perf] 1.60ms, scanned=4, end=3 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2125016ms] [WARNING] 2026-08-21T06:52:40.191Z root WARN [getLinesContent perf] 7.90ms, scanned=10, end=13 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2125016ms] [WARNING] 2026-08-21T06:52:40.191Z root WARN [getLinesContent perf] 20.00ms, scanned=24, end=37 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2125016ms] [WARNING] 2026-08-21T06:52:40.191Z root WARN [getLinesContent perf] 87.60ms, scanned=150, end=188 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2125016ms] [WARNING] 2026-08-21T06:52:40.191Z root WARN [getLinesContent perf] 10.40ms, scanned=19, end=207 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2125016ms] [WARNING] 2026-08-21T06:52:40.191Z root WARN [getLinesContent perf] 19.80ms, scanned=36, end=243 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2125016ms] [WARNING] 2026-08-21T06:52:40.191Z root WARN [getLinesContent perf] 4.60ms, scanned=6, end=249 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2125016ms] [WARNING] 2026-08-21T06:52:40.191Z root WARN [getLinesContent perf] 27.60ms, scanned=54, end=303 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2140074ms] [WARNING] 2026-08-21T06:52:55.248Z root WARN [getLinesContent perf] 0.60ms, scanned=1, end=304 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2144161ms] [WARNING] 2026-08-21T06:52:59.335Z root WARN [getLinesContent perf] 4.50ms, scanned=5, end=308 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2144161ms] [WARNING] 2026-08-21T06:52:59.335Z root WARN [getLinesContent perf] 4.00ms, scanned=5, end=308 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2145616ms] [WARNING] 2026-08-21T06:53:00.790Z root WARN [getLinesContent perf] 14.60ms, scanned=18, end=321 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2147578ms] [WARNING] 2026-08-21T06:53:02.753Z root WARN [getLinesContent perf] 1.00ms, scanned=1, end=329 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2147578ms] [INFO] 2026-08-21T06:53:02.753Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2147578ms] [WARNING] 2026-08-21T06:53:02.753Z root WARN [getLinesContent perf] 1.10ms, scanned=1, end=329 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2147578ms] [WARNING] 2026-08-21T06:53:02.753Z root WARN [getLinesContent perf] 18.60ms, scanned=25, end=328 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2217486ms] [WARNING] 2026-08-21T06:54:12.661Z root WARN [getLinesContent perf] 0.70ms, scanned=1, end=329 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2221674ms] [WARNING] 2026-08-21T06:54:16.849Z root WARN [getLinesContent perf] 6.00ms, scanned=4, end=332 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2221674ms] [WARNING] 2026-08-21T06:54:16.849Z root WARN [getLinesContent perf] 1.50ms, scanned=4, end=332 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2222964ms] [INFO] 2026-08-21T06:54:18.139Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2222964ms] [WARNING] 2026-08-21T06:54:18.139Z root WARN [getLinesContent perf] 1.10ms, scanned=1, end=478 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2222964ms] [WARNING] 2026-08-21T06:54:18.139Z root WARN [getLinesContent perf] 121.10ms, scanned=149, end=477 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2277253ms] [WARNING] 2026-08-21T06:55:12.427Z root WARN [getLinesContent perf] 1.10ms, scanned=1, end=478 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2277253ms] [WARNING] 2026-08-21T06:55:12.427Z root WARN [getLinesContent perf] 0.90ms, scanned=1, end=478 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2278044ms] [WARNING] 2026-08-21T06:55:13.218Z root WARN [getLinesContent perf] 1.00ms, scanned=2, end=479 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2278056ms] [INFO] 2026-08-21T06:55:13.230Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2278056ms] [WARNING] 2026-08-21T06:55:13.231Z root WARN [getLinesContent perf] 1.30ms, scanned=1, end=479 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2278056ms] [WARNING] 2026-08-21T06:55:13.231Z root WARN [getLinesContent perf] 0.70ms, scanned=1, end=478 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2283060ms] [WARNING] 2026-08-21T06:55:18.235Z root WARN [getLinesContent perf] 0.80ms, scanned=1, end=479 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2321223ms] [WARNING] 2026-08-21T06:55:56.398Z root WARN [getLinesContent perf] 0.80ms, scanned=1, end=479 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2325671ms] [WARNING] 2026-08-21T06:56:00.845Z root WARN [getLinesContent perf] 14.10ms, scanned=15, end=493 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2325671ms] [WARNING] 2026-08-21T06:56:00.846Z root WARN [getLinesContent perf] 12.90ms, scanned=15, end=493 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2329679ms] [INFO] 2026-08-21T06:56:04.853Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2329679ms] [WARNING] 2026-08-21T06:56:04.853Z root WARN [getLinesContent perf] 0.70ms, scanned=1, end=502 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2329679ms] [WARNING] 2026-08-21T06:56:04.853Z root WARN [getLinesContent perf] 20.00ms, scanned=23, end=501 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2334649ms] [WARNING] 2026-08-21T06:56:09.824Z root WARN [getLinesContent perf] 0.70ms, scanned=1, end=502 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2544699ms] [WARNING] 2026-08-21T06:59:39.874Z root WARN [getLinesContent perf] 0.90ms, scanned=1, end=502 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2549197ms] [WARNING] 2026-08-21T06:59:44.371Z root WARN [getLinesContent perf] 2.30ms, scanned=2, end=503 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2549197ms] [WARNING] 2026-08-21T06:59:44.371Z root WARN [getLinesContent perf] 1.90ms, scanned=2, end=503 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2549939ms] [WARNING] 2026-08-21T06:59:45.113Z root WARN [getLinesContent perf] 1.70ms, scanned=2, end=503 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2550021ms] [WARNING] 2026-08-21T06:59:45.195Z root WARN [getLinesContent perf] 1.00ms, scanned=3, end=504 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2550234ms] [INFO] 2026-08-21T06:59:45.408Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2550234ms] [WARNING] 2026-08-21T06:59:45.408Z root WARN [getLinesContent perf] 1.10ms, scanned=1, end=643 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2550234ms] [WARNING] 2026-08-21T06:59:45.408Z root WARN [getLinesContent perf] 126.00ms, scanned=141, end=642 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2555038ms] [WARNING] 2026-08-21T06:59:50.212Z root WARN [getLinesContent perf] 0.80ms, scanned=1, end=643 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2610596ms] [INFO] 2026-08-21T07:00:45.770Z root INFO 2026-08-21 15:00:45 socket closed code: 1006, reason:  @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2610650ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/20fd1704ea223900efa9.woff2 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/antd.js:21
+[ 2612322ms] [WARNING] 2026-08-21T07:00:47.497Z root WARN [getLinesContent perf] 1.00ms, scanned=1, end=643 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2612323ms] [WARNING] 2026-08-21T07:00:47.497Z root WARN [getLinesContent perf] 2.90ms, scanned=4, end=3 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2612323ms] [WARNING] 2026-08-21T07:00:47.497Z root WARN [getLinesContent perf] 10.40ms, scanned=10, end=13 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2612323ms] [WARNING] 2026-08-21T07:00:47.497Z root WARN [getLinesContent perf] 20.30ms, scanned=24, end=37 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2612323ms] [WARNING] 2026-08-21T07:00:47.497Z root WARN [getLinesContent perf] 147.30ms, scanned=150, end=188 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2612323ms] [WARNING] 2026-08-21T07:00:47.498Z root WARN [getLinesContent perf] 18.90ms, scanned=19, end=207 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2612323ms] [WARNING] 2026-08-21T07:00:47.498Z root WARN [getLinesContent perf] 35.50ms, scanned=36, end=243 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2612323ms] [WARNING] 2026-08-21T07:00:47.498Z root WARN [getLinesContent perf] 5.30ms, scanned=6, end=249 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2612323ms] [WARNING] 2026-08-21T07:00:47.498Z root WARN [getLinesContent perf] 49.70ms, scanned=54, end=303 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2612323ms] [WARNING] 2026-08-21T07:00:47.498Z root WARN [getLinesContent perf] 22.90ms, scanned=25, end=328 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2612323ms] [WARNING] 2026-08-21T07:00:47.498Z root WARN [getLinesContent perf] 131.20ms, scanned=149, end=477 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2612323ms] [WARNING] 2026-08-21T07:00:47.498Z root WARN [getLinesContent perf] 21.20ms, scanned=23, end=501 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2612323ms] [WARNING] 2026-08-21T07:00:47.498Z root WARN [getLinesContent perf] 126.20ms, scanned=141, end=642 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2616743ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://arms-retcode.aliyuncs.com/r.png?t=custom&times=1&page=%5Bindex%5D&tag=&release=v2&environment=prod&begin=1787295645770&c1=&c2=&x-key=__ACTION__&x-params=%7B%22c1%22%3A%22abnormal_close%22%2C%22c2%22%3A1006%2C%22c3%22%3A%22%E8%BF%9C%E7%A8%8B%E8%BF%9E%E6%8E%A5%E5%B7%B2%E7%BB%8F%E6%96%AD%E5%BC%80%22%2C%22c4%22%3A%22ssh%22%2C%22c5%22%3A%22i-0xi29wx20p8zij9zug5q%22%2C%22c6%22%3A%225uilonbv73%22%2C%22c10%22%3A%22v2%22%2C%22__actionId__%22%3A%22TERMINAL_WEBSOCKET_DISCONNECT%22%2C%22__actionType__%22%3A%22OTHER%22%7D&x-time=1787295645743&sr=1280x800&vp=1036x638&ct=3g&uid=q2mwqte123vka34a4pX949b48Oe0&sid=56mswt0421nkga4CFpqm4tg768L2&pid=ad45dhvr9m%4038996b4abc7cb95&_v=1.8.31&pv_id=pmm2gtRO2jRkzh4g0opv1Ipdz38e&sampling=1&z=mt2k4o5p:0
+[ 2617226ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://gj.mmstat.com/aes.1.1:0
+[ 2617450ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/20fd1704ea223900efa9.woff2:0
+[ 2617453ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/20fd1704ea223900efa9.woff2?v=4.7.0 @ https://ecs-workbench.alibabacloud.com/?from=ecs&instanceType=ecs&regionId=us-east-1&instanceId=i-0xi29wx20p8zij9zug5q&resourceGroupId=&language=zh-CN:0
+[ 2623518ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/f691f37e57f04c152e23.woff?v=4.7.0 @ https://ecs-workbench.alibabacloud.com/?from=ecs&instanceType=ecs&regionId=us-east-1&instanceId=i-0xi29wx20p8zij9zug5q&resourceGroupId=&language=zh-CN:0
+[ 2623518ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/20fd1704ea223900efa9.woff2?v=4.7.0:0
+[ 2629891ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/1e59d2330b4c6deb84b3.ttf?v=4.7.0 @ https://ecs-workbench.alibabacloud.com/?from=ecs&instanceType=ecs&regionId=us-east-1&instanceId=i-0xi29wx20p8zij9zug5q&resourceGroupId=&language=zh-CN:0
+[ 2629892ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/f691f37e57f04c152e23.woff?v=4.7.0:0
+[ 2636992ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/1e59d2330b4c6deb84b3.ttf?v=4.7.0:0
+[ 2991527ms] [WARNING] 2026-08-21T07:07:06.702Z root WARN [getLinesContent perf] 47.80ms, scanned=112, end=613 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2991527ms] [INFO] 2026-08-21T07:07:06.702Z root INFO 检测到清屏序列 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2991527ms] [INFO] 2026-08-21T07:07:06.702Z root INFO 执行完整清屏 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2991630ms] [INFO] 2026-08-21T07:07:06.804Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2991630ms] [WARNING] 2026-08-21T07:07:06.804Z root WARN [getLinesContent perf] 0.80ms, scanned=1, end=12 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2991630ms] [WARNING] 2026-08-21T07:07:06.804Z root WARN [getLinesContent perf] 4.80ms, scanned=12, end=11 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2991642ms] [INFO] 2026-08-21T07:07:06.816Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2991642ms] [WARNING] 2026-08-21T07:07:06.816Z root WARN [getLinesContent perf] 4.10ms, scanned=12, end=11 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2992035ms] [INFO] 2026-08-21T07:07:07.210Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2992036ms] [WARNING] 2026-08-21T07:07:07.210Z root WARN [getLinesContent perf] 4.30ms, scanned=12, end=11 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2992093ms] [INFO] 2026-08-21T07:07:07.267Z root INFO Dynamic prompt pattern set: [/^\(.+?\)\s+\[[a-z][a-z0-9_-]{0,30}@iZ0xi29wx20p8zij9zug5qZ\s+[^\]]+\]\s*(#|\$)\s*/, /^\(.+?\)\s+[a-z][a-z0-9_-]{0,30}@iZ0xi29wx20p8zij9zug5qZ:[~\/][\w\/.-]*\s*(#|\$)\s*/, /^\[([a-z][a-z0-9_-]{0,30})@iZ0xi29wx20p8zij9zug5qZ\s+([^\]]+)\]\s*(#|\$)\s*/, /^([a-z][a-z0-9_-]{0,30})@iZ0xi29wx20p8zij9zug5qZ:([~\/][\w\/.-]*)\s*(#|\$)\s*/, /^(\[)?([a-z][a-z0-9_-]{2,30})@iZ0xi29wx20p8zij9zug5qZ(\s{0,1}|:\w+)(\w+)?\s(#|\$|~|>|\/)/] @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 2996633ms] [WARNING] 2026-08-21T07:07:11.808Z root WARN [getLinesContent perf] 1.00ms, scanned=1, end=12 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3009079ms] [WARNING] 2026-08-21T07:07:24.254Z root WARN [getLinesContent perf] 1.30ms, scanned=1, end=12 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3013906ms] [WARNING] 2026-08-21T07:07:29.081Z root WARN [getLinesContent perf] 1.80ms, scanned=2, end=13 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3013907ms] [WARNING] 2026-08-21T07:07:29.081Z root WARN [getLinesContent perf] 2.20ms, scanned=2, end=13 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3014661ms] [WARNING] 2026-08-21T07:07:29.835Z root WARN [getLinesContent perf] 3.30ms, scanned=2, end=13 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3014730ms] [WARNING] 2026-08-21T07:07:29.905Z root WARN [getLinesContent perf] 2.70ms, scanned=3, end=14 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3014776ms] [INFO] 2026-08-21T07:07:29.950Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3014776ms] [WARNING] 2026-08-21T07:07:29.950Z root WARN [getLinesContent perf] 1.00ms, scanned=1, end=24 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3014776ms] [WARNING] 2026-08-21T07:07:29.951Z root WARN [getLinesContent perf] 16.90ms, scanned=12, end=23 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3019753ms] [WARNING] 2026-08-21T07:07:34.928Z root WARN [getLinesContent perf] 0.90ms, scanned=1, end=24 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3091476ms] [WARNING] 2026-08-21T07:08:46.651Z root WARN It's recommended to set 'refreshSTSToken' and 'refreshSTSTokenInterval' to refresh stsToken、accessKeyId、accessKeySecret automatically when sts token has expired @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3129247ms] [WARNING] 2026-08-21T07:09:24.421Z root WARN [getLinesContent perf] 6.90ms, scanned=12, end=11 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3129247ms] [WARNING] 2026-08-21T07:09:24.421Z root WARN [getLinesContent perf] 5.90ms, scanned=12, end=23 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3135965ms] [WARNING] 2026-08-21T07:09:31.139Z root WARN [getLinesContent perf] 0.80ms, scanned=1, end=24 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3140242ms] [WARNING] 2026-08-21T07:09:35.416Z root WARN [getLinesContent perf] 5.00ms, scanned=5, end=28 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3140242ms] [WARNING] 2026-08-21T07:09:35.416Z root WARN [getLinesContent perf] 4.00ms, scanned=5, end=28 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3146090ms] [WARNING] 2026-08-21T07:09:41.264Z root WARN [getLinesContent perf] 9.40ms, scanned=6, end=29 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3182414ms] [WARNING] 2026-08-21T07:10:17.588Z root WARN [getLinesContent perf] 5.90ms, scanned=6, end=29 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3186621ms] [WARNING] 2026-08-21T07:10:21.796Z root WARN [getLinesContent perf] 5.10ms, scanned=6, end=29 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3190427ms] [INFO] 2026-08-21T07:10:25.601Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3190427ms] [WARNING] 2026-08-21T07:10:25.601Z root WARN [getLinesContent perf] 0.90ms, scanned=1, end=34 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3190427ms] [WARNING] 2026-08-21T07:10:25.601Z root WARN [getLinesContent perf] 8.80ms, scanned=10, end=33 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3195408ms] [WARNING] 2026-08-21T07:10:30.582Z root WARN [getLinesContent perf] 1.30ms, scanned=1, end=34 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3996503ms] [INFO] 2026-08-21T07:23:51.677Z root INFO 2026-08-21 15:23:51 socket closed code: 1006, reason:  @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3996688ms] [WARNING] 2026-08-21T07:23:51.862Z root WARN [getLinesContent perf] 1.10ms, scanned=1, end=34 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3996688ms] [WARNING] 2026-08-21T07:23:51.863Z root WARN [getLinesContent perf] 10.60ms, scanned=12, end=11 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3996688ms] [WARNING] 2026-08-21T07:23:51.863Z root WARN [getLinesContent perf] 12.30ms, scanned=12, end=23 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 3996688ms] [WARNING] 2026-08-21T07:23:51.863Z root WARN [getLinesContent perf] 9.90ms, scanned=10, end=33 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 4003146ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://gj.mmstat.com/aes.1.1:0
+[ 4003344ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://arms-retcode.aliyuncs.com/r.png?t=custom&times=1&page=%5Bindex%5D&tag=&release=v2&environment=prod&begin=1787297031678&c1=&c2=&x-key=__ACTION__&x-params=%7B%22c1%22%3A%22abnormal_close%22%2C%22c2%22%3A1006%2C%22c3%22%3A%22%E8%BF%9C%E7%A8%8B%E8%BF%9E%E6%8E%A5%E5%B7%B2%E7%BB%8F%E6%96%AD%E5%BC%80%22%2C%22c4%22%3A%22ssh%22%2C%22c5%22%3A%22i-0xi29wx20p8zij9zug5q%22%2C%22c6%22%3A%22nfqqcdq415%22%2C%22c10%22%3A%22v2%22%2C%22__actionId__%22%3A%22TERMINAL_WEBSOCKET_DISCONNECT%22%2C%22__actionType__%22%3A%22OTHER%22%7D&x-time=1787297031652&sr=1280x800&vp=1036x638&ct=3g&uid=q2mwqte123vka34a4pX949b48Oe0&sid=56mswt0421nkga4CFpqm4tg768L2&pid=ad45dhvr9m%4038996b4abc7cb95&_v=1.8.31&pv_id=pmm2gtRO2jRkzh4g0opv1Ipdz38e&sampling=1&z=mt2k4o64:0
+[ 7630898ms] [WARNING] 2026-08-21T08:24:26.072Z root WARN [getLinesContent perf] 0.80ms, scanned=5, end=4 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 7630898ms] [INFO] 2026-08-21T08:24:26.072Z root INFO 检测到清屏序列 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 7630898ms] [INFO] 2026-08-21T08:24:26.072Z root INFO 执行完整清屏 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 7631039ms] [INFO] 2026-08-21T08:24:26.213Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 7631039ms] [WARNING] 2026-08-21T08:24:26.213Z root WARN [getLinesContent perf] 4.50ms, scanned=12, end=11 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 7631051ms] [INFO] 2026-08-21T08:24:26.225Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 7631051ms] [WARNING] 2026-08-21T08:24:26.225Z root WARN [getLinesContent perf] 4.90ms, scanned=12, end=11 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 7631434ms] [INFO] 2026-08-21T08:24:26.609Z root INFO [PromptDetection] No pending update, skipping prompt update @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 7631434ms] [WARNING] 2026-08-21T08:24:26.609Z root WARN [getLinesContent perf] 3.90ms, scanned=12, end=11 @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 7633848ms] [INFO] 2026-08-21T08:24:29.023Z root INFO Dynamic prompt pattern set: [/^\(.+?\)\s+\[[a-z][a-z0-9_-]{0,30}@iZ0xi29wx20p8zij9zug5qZ\s+[^\]]+\]\s*(#|\$)\s*/, /^\(.+?\)\s+[a-z][a-z0-9_-]{0,30}@iZ0xi29wx20p8zij9zug5qZ:[~\/][\w\/.-]*\s*(#|\$)\s*/, /^\[([a-z][a-z0-9_-]{0,30})@iZ0xi29wx20p8zij9zug5qZ\s+([^\]]+)\]\s*(#|\$)\s*/, /^([a-z][a-z0-9_-]{0,30})@iZ0xi29wx20p8zij9zug5qZ:([~\/][\w\/.-]*)\s*(#|\$)\s*/, /^(\[)?([a-z][a-z0-9_-]{2,30})@iZ0xi29wx20p8zij9zug5qZ(\s{0,1}|:\w+)(\w+)?\s(#|\$|~|>|\/)/] @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 7635718ms] [INFO] 2026-08-21T08:24:30.893Z root INFO Changed application state from 'ready' to 'closing_window'. @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 7635718ms] [INFO] 2026-08-21T08:24:30.893Z root INFO >>> Storing the layout... @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 7635718ms] [ERROR] 2026-08-21T08:24:30.893Z root ERROR Error during serialization of layout data TypeError: Converting circular structure to JSON
+    --> starting at object with constructor 'o'
+    --- property 'root' closes the circle
+    at JSON.stringify (<anonymous>)
+    at s.deflate (https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:1:2205554)
+    at s.convertToDescription (https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:1:2205932)
+    at Object.<anonymous> (https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:1:2205615)
+    at JSON.stringify (<anonymous>)
+    at s.deflate (https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:1:2205554)
+    at s.storeLayout (https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:1:2204859)
+    at https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:3:171971
+    at https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:3:3469115
+    at s.invoke (https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:3:3469204) @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 7635718ms] [INFO] 2026-08-21T08:24:30.893Z root INFO >>> Stopping frontend contributions... @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0
+[ 7635718ms] [INFO] 2026-08-21T08:24:30.893Z root INFO <<< All frontend contributions have been stopped. @ https://g.alicdn.com/ecs-workbench/ecs-workbench-frontend/2.1.5/theia.js:0

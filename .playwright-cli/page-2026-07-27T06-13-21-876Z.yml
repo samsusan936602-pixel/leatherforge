@@ -1,0 +1,259 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - generic [ref=f1e4]:
+      - link "LF LeatherForge" [ref=f1e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f1e6]: LF
+        - generic [ref=f1e8]: LeatherForge
+      - generic [ref=f1e9]:
+        - button "Search" [ref=f1e10] [cursor=pointer]
+        - button "Cart" [ref=f1e14] [cursor=pointer]
+        - button "Menu" [ref=f1e18] [cursor=pointer]
+  - main [ref=f1e20]:
+    - generic [ref=f1e21]:
+      - img "Leatherworker punching a brown leather strap on a workshop cutting mat" [ref=f1e22]
+      - generic [ref=f1e37]:
+        - paragraph [ref=f1e38]: Tools For Makers
+        - heading "Create Handmade Leather Goods" [level=1] [ref=f1e39]: Create HandmadeLeather Goods
+        - paragraph [ref=f1e40]: Professional Tools, Kits & AccessoriesFor Leather Craft Enthusiasts
+        - generic [ref=f1e41]:
+          - link "Start Crafting" [ref=f1e42] [cursor=pointer]:
+            - /url: /shop/
+          - link "Learn More" [ref=f1e45] [cursor=pointer]:
+            - /url: /learn/
+      - generic [ref=f1e46]: Scroll
+    - generic [ref=f1e53]:
+      - generic [ref=f1e54]:
+        - paragraph [ref=f1e55]: Explore
+        - heading "Find Your Crafting Path" [level=2] [ref=f1e56]
+      - generic [ref=f1e57]:
+        - link "Leathercraft starter tools and materials arranged on a workshop table Starter Kits Everything you need to begin your leathercraft journey Shop Now →" [ref=f1e59] [cursor=pointer]:
+          - /url: /shop/starter-kits/
+          - generic [ref=f1e60]:
+            - img "Leathercraft starter tools and materials arranged on a workshop table" [ref=f1e61]
+            - generic [ref=f1e63]:
+              - heading "Starter Kits" [level=3] [ref=f1e64]
+              - paragraph [ref=f1e65]: Everything you need to begin your leathercraft journey
+              - generic [ref=f1e66]:
+                - text: Shop Now
+                - generic [ref=f1e67]: →
+        - link "Leather knives, awls, thread, and hand tools on a cutting mat Precision Tools Professional-grade cutting, punching & stitching tools Shop Now →" [ref=f1e70] [cursor=pointer]:
+          - /url: /shop/tools/
+          - generic [ref=f1e71]:
+            - img "Leather knives, awls, thread, and hand tools on a cutting mat" [ref=f1e72]
+            - generic [ref=f1e74]:
+              - heading "Precision Tools" [level=3] [ref=f1e75]
+              - paragraph [ref=f1e76]: Professional-grade cutting, punching & stitching tools
+              - generic [ref=f1e77]:
+                - text: Shop Now
+                - generic [ref=f1e78]: →
+        - link "Organized leathercraft workbench with tools and leather pieces Workspace Build your ultimate leather crafting workstation Shop Now →" [ref=f1e81] [cursor=pointer]:
+          - /url: /shop/workspace/
+          - generic [ref=f1e82]:
+            - img "Organized leathercraft workbench with tools and leather pieces" [ref=f1e83]
+            - generic [ref=f1e85]:
+              - heading "Workspace" [level=3] [ref=f1e86]
+              - paragraph [ref=f1e87]: Build your ultimate leather crafting workstation
+              - generic [ref=f1e88]:
+                - text: Shop Now
+                - generic [ref=f1e89]: →
+        - link "Organized leather workshop with shelves, patterns, and materials Storage Keep your tools organized with premium tool rolls & organizers Shop Now →" [ref=f1e92] [cursor=pointer]:
+          - /url: /shop/storage/
+          - generic [ref=f1e93]:
+            - img "Organized leather workshop with shelves, patterns, and materials" [ref=f1e94]
+            - generic [ref=f1e96]:
+              - heading "Storage" [level=3] [ref=f1e97]
+              - paragraph [ref=f1e98]: Keep your tools organized with premium tool rolls & organizers
+              - generic [ref=f1e99]:
+                - text: Shop Now
+                - generic [ref=f1e100]: →
+    - paragraph [ref=f1e104]: Loading products...
+    - generic [ref=f1e107]:
+      - generic [ref=f1e108]:
+        - paragraph [ref=f1e109]: The Process
+        - heading "From Raw Leather to Masterpiece" [level=2] [ref=f1e110]
+      - generic [ref=f1e111]:
+        - generic [ref=f1e112]:
+          - img "Hands cutting brown leather precisely along a ruler" [ref=f1e114]
+          - generic [ref=f1e115]:
+            - text: "01"
+            - heading "Cut" [level=3] [ref=f1e116]
+            - paragraph [ref=f1e117]: Precision cut your leather with professional knives and mats
+        - generic [ref=f1e118]:
+          - img "Hands punching stitching holes into a leather strap" [ref=f1e120]
+          - generic [ref=f1e121]:
+            - text: "02"
+            - heading "Punch" [level=3] [ref=f1e122]
+            - paragraph [ref=f1e123]: Create perfect stitching holes with pricking irons and punches
+        - generic [ref=f1e124]:
+          - img "Artisan hand-stitching leather with needle and thread" [ref=f1e126]
+          - generic [ref=f1e127]:
+            - text: "03"
+            - heading "Stitch" [level=3] [ref=f1e128]
+            - paragraph [ref=f1e129]: Hand-stitch with quality thread, needles, and stitching ponies
+        - generic [ref=f1e130]:
+          - img "Finished leather wallet beside precision craft tools" [ref=f1e132]
+          - generic [ref=f1e133]:
+            - text: "04"
+            - heading "Finish" [level=3] [ref=f1e134]
+            - paragraph [ref=f1e135]: Bevel and burnish edges for a polished, professional look
+        - generic [ref=f1e136]:
+          - img "Handcrafted leather wallets displayed on a cutting mat" [ref=f1e138]
+          - generic [ref=f1e139]:
+            - text: "05"
+            - heading "Create" [level=3] [ref=f1e140]
+            - paragraph [ref=f1e141]: Complete your handmade leather masterpiece
+    - generic [ref=f1e143]:
+      - generic [ref=f1e144]:
+        - paragraph [ref=f1e145]: Community
+        - heading "Maker Gallery" [level=2] [ref=f1e146]
+        - paragraph [ref=f1e147]: Leathercraft details, workspaces, and finished pieces selected to inspire your next project.
+      - generic [ref=f1e148]:
+        - generic [ref=f1e149]:
+          - img "Collection of handcrafted brown leather wallets" [ref=f1e150]
+          - paragraph [ref=f1e153]: Wallet construction
+        - generic [ref=f1e154]:
+          - img "Leather wallet and craft tools on a green cutting mat" [ref=f1e155]
+          - paragraph [ref=f1e158]: Workbench details
+        - generic [ref=f1e159]:
+          - img "Hands presenting a decorated handmade leather wallet" [ref=f1e160]
+          - paragraph [ref=f1e163]: Hand-finished leather
+        - generic [ref=f1e164]:
+          - img "Hand holding a rugged brown leather wallet outdoors" [ref=f1e165]
+          - paragraph [ref=f1e168]: Everyday carry
+        - generic [ref=f1e169]:
+          - img "Close view of a stitched red leather card holder" [ref=f1e170]
+          - paragraph [ref=f1e173]: Card holder details
+        - generic [ref=f1e174]:
+          - img "Leather tools and materials prepared for a workshop project" [ref=f1e175]
+          - paragraph [ref=f1e178]: Tool selection
+        - generic [ref=f1e179]:
+          - img "Refined leathercraft workspace with rolls, tools, and finished goods" [ref=f1e180]
+          - paragraph [ref=f1e183]: Workshop organization
+        - generic [ref=f1e184]:
+          - img "Leather pieces and tools spread across a working studio desk" [ref=f1e185]
+          - paragraph [ref=f1e188]: Precision handwork
+      - link "Explore Maker Inspiration" [ref=f1e190] [cursor=pointer]:
+        - /url: /community/
+  - contentinfo [ref=f1e191]:
+    - generic [ref=f1e195]:
+      - heading "Join the Maker Community" [level=3] [ref=f1e196]
+      - paragraph [ref=f1e197]: Get crafting tips, new tool alerts, and exclusive maker offers.
+      - generic [ref=f1e198]:
+        - textbox "your@email.com" [ref=f1e199]
+        - button "Subscribe" [ref=f1e200] [cursor=pointer]
+    - generic [ref=f1e201]:
+      - generic [ref=f1e202]:
+        - generic [ref=f1e203]:
+          - generic [ref=f1e204]:
+            - generic [ref=f1e205]: LF
+            - generic [ref=f1e207]: LeatherForge
+          - paragraph [ref=f1e208]: Professional tools, kits & accessories for leather craft enthusiasts. Craft with your hands.
+          - generic [ref=f1e209]:
+            - link "Instagram" [ref=f1e210] [cursor=pointer]:
+              - /url: "#"
+            - link "YouTube" [ref=f1e214] [cursor=pointer]:
+              - /url: "#"
+            - link "Pinterest" [ref=f1e218] [cursor=pointer]:
+              - /url: "#"
+            - link "Facebook" [ref=f1e222] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=f1e225]:
+          - heading "Shop" [level=4] [ref=f1e226]
+          - list [ref=f1e227]:
+            - listitem [ref=f1e228]:
+              - link "Tools" [ref=f1e229] [cursor=pointer]:
+                - /url: /shop/tools/
+            - listitem [ref=f1e230]:
+              - link "Starter Kits" [ref=f1e231] [cursor=pointer]:
+                - /url: /shop/starter-kits/
+            - listitem [ref=f1e232]:
+              - link "Storage" [ref=f1e233] [cursor=pointer]:
+                - /url: /shop/storage/
+            - listitem [ref=f1e234]:
+              - link "Accessories" [ref=f1e235] [cursor=pointer]:
+                - /url: /shop/accessories/
+            - listitem [ref=f1e236]:
+              - link "Workspace" [ref=f1e237] [cursor=pointer]:
+                - /url: /shop/workspace/
+        - generic [ref=f1e238]:
+          - heading "Learn" [level=4] [ref=f1e239]
+          - list [ref=f1e240]:
+            - listitem [ref=f1e241]:
+              - link "Beginner Guide" [ref=f1e242] [cursor=pointer]:
+                - /url: /learn/
+            - listitem [ref=f1e243]:
+              - link "Tutorials" [ref=f1e244] [cursor=pointer]:
+                - /url: /learn/
+            - listitem [ref=f1e245]:
+              - link "Projects" [ref=f1e246] [cursor=pointer]:
+                - /url: /learn/
+            - listitem [ref=f1e247]:
+              - link "Maker Gallery" [ref=f1e248] [cursor=pointer]:
+                - /url: /community/
+        - generic [ref=f1e249]:
+          - heading "Support" [level=4] [ref=f1e250]
+          - list [ref=f1e251]:
+            - listitem [ref=f1e252]:
+              - link "FAQ" [ref=f1e253] [cursor=pointer]:
+                - /url: /faq/
+            - listitem [ref=f1e254]:
+              - link "About Us" [ref=f1e255] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=f1e256]:
+              - link "Contact Support" [ref=f1e257] [cursor=pointer]:
+                - /url: mailto:support@leatherforge.com
+        - generic [ref=f1e258]:
+          - heading "Legal" [level=4] [ref=f1e259]
+          - list [ref=f1e260]:
+            - listitem [ref=f1e261]:
+              - link "Privacy Policy" [ref=f1e262] [cursor=pointer]:
+                - /url: /policies/privacy/
+            - listitem [ref=f1e263]:
+              - link "Cookie Policy" [ref=f1e264] [cursor=pointer]:
+                - /url: /policies/cookie/
+            - listitem [ref=f1e265]:
+              - link "Terms of Service" [ref=f1e266] [cursor=pointer]:
+                - /url: /policies/terms/
+            - listitem [ref=f1e267]:
+              - link "Return Policy" [ref=f1e268] [cursor=pointer]:
+                - /url: /policies/returns/
+            - listitem [ref=f1e269]:
+              - link "Shipping Info" [ref=f1e270] [cursor=pointer]:
+                - /url: /policies/shipping/
+            - listitem [ref=f1e271]:
+              - link "Warranty" [ref=f1e272] [cursor=pointer]:
+                - /url: /policies/warranty/
+      - generic [ref=f1e273]:
+        - generic [ref=f1e274]:
+          - paragraph [ref=f1e275]: © 2026 LeatherForge LLC. Colorado, USA. All rights reserved.
+          - generic [ref=f1e276]:
+            - link "Privacy" [ref=f1e277] [cursor=pointer]:
+              - /url: /policies/privacy/
+            - link "Cookies" [ref=f1e278] [cursor=pointer]:
+              - /url: /policies/cookie/
+            - link "Terms" [ref=f1e279] [cursor=pointer]:
+              - /url: /policies/terms/
+            - link "Returns" [ref=f1e280] [cursor=pointer]:
+              - /url: /policies/returns/
+            - link "Shipping" [ref=f1e281] [cursor=pointer]:
+              - /url: /policies/shipping/
+            - link "Warranty" [ref=f1e282] [cursor=pointer]:
+              - /url: /policies/warranty/
+            - link "FAQ" [ref=f1e283] [cursor=pointer]:
+              - /url: /faq/
+        - generic [ref=f1e284]:
+          - img "Visa" [ref=f1e285]
+          - img "Mastercard" [ref=f1e292]
+          - img "American Express" [ref=f1e296]:
+            - generic [ref=f1e298]: AMEX
+          - img "Discover" [ref=f1e299]:
+            - generic [ref=f1e302]: DISCOVER
+          - img "PayPal" [ref=f1e303]:
+            - generic [ref=f1e305]: Pay
+            - generic [ref=f1e306]: Pal
+          - img "Apple Pay" [ref=f1e307]:
+            - generic [ref=f1e311]: Pay
+          - img "Google Pay" [ref=f1e312]:
+            - generic [ref=f1e314]: G Pay
+          - img "Shop Pay" [ref=f1e315]

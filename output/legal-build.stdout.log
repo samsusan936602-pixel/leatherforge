@@ -1,0 +1,58 @@
+  ▲ Next.js 14.2.5
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/194) ...
+   Generating static pages (48/194) 
+   Generating static pages (96/194) 
+   Generating static pages (145/194) 
+ ✓ Generating static pages (194/194)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                                   Size     First Load JS
+┌ ○ /                                                         7.35 kB         145 kB
+├ ○ /_not-found                                               876 B          88.2 kB
+├ ○ /about                                                    2.64 kB         134 kB
+├ ○ /account                                                  6.98 kB         140 kB
+├ ○ /cart                                                     2.34 kB         135 kB
+├ ○ /checkout                                                 8.33 kB         141 kB
+├ ○ /community                                                1.23 kB         132 kB
+├ ○ /faq                                                      2.17 kB         132 kB
+├ ○ /icon.svg                                                 0 B                0 B
+├ ○ /learn                                                    1.52 kB         140 kB
+├ ○ /login                                                    2.16 kB         135 kB
+├ ● /order/[id]                                               3.01 kB         136 kB
+├   └ /order/placeholder
+├ ○ /policies/cookie                                          1.98 kB         125 kB
+├ ○ /policies/privacy                                         3.35 kB         133 kB
+├ ○ /policies/returns                                         2.81 kB         125 kB
+├ ○ /policies/shipping                                        2.82 kB         125 kB
+├ ○ /policies/terms                                           4.05 kB         127 kB
+├ ○ /policies/warranty                                        2.08 kB         125 kB
+├ ● /product/[slug]                                           3.45 kB         136 kB
+├   ├ /product/tlkkue-leather-tooling-kit-leather-craft-1001
+├   ├ /product/tlkkue-leather-working-tools-leather-cra-1002
+├   ├ /product/butuze-leather-working-tools-practical-l-1003
+├   └ [+161 more paths]
+├ ○ /register                                                 2.42 kB         135 kB
+├ ○ /robots.txt                                               0 B                0 B
+├ ○ /shop                                                     207 B           152 kB
+├ ○ /shop/accessories                                         207 B           152 kB
+├ ○ /shop/search                                              545 B           152 kB
+├ ○ /shop/starter-kits                                        207 B           152 kB
+├ ○ /shop/storage                                             207 B           152 kB
+├ ○ /shop/tools                                               207 B           152 kB
+├ ○ /shop/workspace                                           207 B           152 kB
+└ ○ /sitemap.xml                                              0 B                0 B
++ First Load JS shared by all                                 87.3 kB
+  ├ chunks/7023-8f8c626fbcbcf4eb.js                           31.7 kB
+  ├ chunks/fd9d1056-e2c83f42840f0e9c.js                       53.6 kB
+  └ other shared chunks (total)                               1.99 kB
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses getStaticProps)
+

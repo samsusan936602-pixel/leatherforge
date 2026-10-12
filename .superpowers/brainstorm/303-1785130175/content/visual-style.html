@@ -1,0 +1,70 @@
+<h2>LeatherForge 应该采用哪种真实摄影方向？</h2>
+<p class="subtitle">范围：主页 + About / Learn / Community 宣传区。点击你偏好的方向；最终会使用内容匹配、许可明确并下载到本地的真实摄影素材。</p>
+
+<div class="cards">
+  <div class="card" data-choice="warm-artisan" onclick="toggleSelect(this)">
+    <div class="card-image" style="height:260px;overflow:hidden;background:#2c1c12">
+      <img
+        src="https://images.pexels.com/photos/37443512/pexels-photo-37443512.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"
+        alt="暖色灯光下的皮革工匠双手与工具"
+        style="width:100%;height:100%;object-fit:cover"
+      />
+    </div>
+    <div class="card-body">
+      <div class="label">A · 推荐</div>
+      <h3>暖调工匠纪实</h3>
+      <p>聚焦真实双手、皮革纹理和使用中的工具。琥珀色自然光，与现有棕金品牌色最协调，质感专业但不摆拍。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="clean-workshop" onclick="toggleSelect(this)">
+    <div class="card-image" style="height:260px;overflow:hidden;background:#d7c4aa">
+      <img
+        src="https://images.pexels.com/photos/37076982/pexels-photo-37076982.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"
+        alt="整洁工作台上的皮革工具与材料"
+        style="width:100%;height:100%;object-fit:cover"
+      />
+    </div>
+    <div class="card-body">
+      <div class="label">B</div>
+      <h3>明亮现代工坊</h3>
+      <p>强调工作台秩序、工具陈列和清晰细节。更像高端电商目录，产品识别度高，但故事感和手工温度稍弱。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="maker-story" onclick="toggleSelect(this)">
+    <div class="card-image" style="height:260px;overflow:hidden;background:#584535">
+      <img
+        src="https://images.pexels.com/photos/4452606/pexels-photo-4452606.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"
+        alt="工匠在真实皮革工作室中制作"
+        style="width:100%;height:100%;object-fit:cover"
+      />
+    </div>
+    <div class="card-body">
+      <div class="label">C</div>
+      <h3>人物品牌故事</h3>
+      <p>更多呈现工匠、围裙和完整工坊环境。About 与 Community 的叙事力最强，但首页文字排版需要避开人物主体。</p>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="pros-cons">
+    <div class="pros">
+      <h4>共同原则</h4>
+      <ul>
+        <li>不再以 SVG 图标承担宣传主视觉</li>
+        <li>图片全部下载到 public/images/marketing</li>
+        <li>统一裁切、转 WebP、提供响应式尺寸</li>
+      </ul>
+    </div>
+    <div class="cons">
+      <h4>仍会保留</h4>
+      <ul>
+        <li>导航、按钮、评分等功能性小图标</li>
+        <li>支付品牌 SVG 标志</li>
+        <li>必要的文字可读性渐变遮罩</li>
+      </ul>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,21 @@
+[    3160ms] [ERROR] Executing inline script violates the following Content Security Policy directive 'script-src 'self' 'unsafe-inline' 'unsafe-eval' 'report-sample' https: http:  'nonce-7ab57879ea824ab593ddf09e1cb63a9c' 'Strict-Dynamic' 'unsafe-hashes''. Note that 'unsafe-inline' is ignored if either a hash or nonce value is present in the source list. The action has been blocked. @ https://ecs.console.alibabacloud.com/vnc/index.htm?instanceId=i-0xi29wx20p8zij9zug5q&regionId=us-east-1:342
+[    3192ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://g.alicdn.com/aliyun/console/1.5.29/styles/fonts/aliyun-console-font.ttf?bzv7jo @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/scripts/vnc/ecsVncConsole.js:49
+[    3249ms] [WARNING] New state 'loaded', was 'disconnected'. Msg: 准备连接服务器: 等待中 @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/util.js:63
+[    4852ms] [LOG] Fri Sep 04 2026 15:30:08 GMT+0800 (中国标准时间) @ https://uaction.alicdn.com/AWSC/uab/1.140.0/collina.js:4
+[    4855ms] [WARNING] New state 'disconnect', was 'loaded'. Msg: Disconnecting @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/util.js:63
+[    4909ms] [WARNING] New state 'connect', was 'disconnect'. @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/util.js:63
+[    5607ms] [ERROR] WebSocket connection to 'wss://localhost:17523/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/websock.js:186
+[    6816ms] [WARNING] New state 'ProtocolVersion', was 'connect'. Msg: 开始远程连接服务器。 @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/util.js:63
+[    7357ms] [WARNING] New state 'Security', was 'ProtocolVersion'. Msg: Sent ProtocolVersion: 003.008 @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/util.js:63
+[    7659ms] [ERROR] WebSocket connection to 'wss://localhost:17523/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/websock.js:186
+[    7689ms] [WARNING] New state 'Authentication', was 'Security'. Msg: Authenticating using scheme: 1 @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/util.js:63
+[    7690ms] [WARNING] New state 'SecurityResult', was 'Authentication'. @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/util.js:63
+[    8247ms] [WARNING] New state 'ClientInitialisation', was 'SecurityResult'. Msg: Authentication OK @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/util.js:63
+[    8247ms] [WARNING] New state 'ServerInitialisation', was 'ClientInitialisation'. Msg: Authentication OK @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/util.js:63
+[    8589ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/display.js:216
+[    8592ms] [WARNING] New state 'normal', was 'ServerInitialisation'. Msg: 成功连接到: QEMU (i-0xi29wx20p8zij9zug5q.230440739.8751954) @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/util.js:63
+[    9711ms] [ERROR] WebSocket connection to 'wss://localhost:17523/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/websock.js:186
+[  527020ms] [WARNING] The ScriptProcessorNode is deprecated. Use AudioWorkletNode instead. (https://bit.ly/audio-worklet) @ https://uaction.alicdn.com/AWSC/uab/1.140.0/collina.js:8
+[ 1171547ms] [WARNING] New state 'disconnect', was 'normal'. Msg: Disconnecting @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/util.js:63
+[ 1171859ms] [WARNING] WebSocket on-close event @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/util.js:63
+[ 1171859ms] [WARNING] New state 'disconnected', was 'disconnect'. Msg: VNC断开 @ https://g.alicdn.com/aliyun-ecs/ecs2/4.3.15/vnc/include/util.js:63

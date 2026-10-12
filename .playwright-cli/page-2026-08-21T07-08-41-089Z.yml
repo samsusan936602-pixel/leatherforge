@@ -1,0 +1,473 @@
+- generic [ref=e1]:
+  - link "跳转至主内容" [ref=e2] [cursor=pointer]:
+    - /url: "#theia-app-shell"
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - generic [ref=e7]:
+            - generic:
+              - generic "logo"
+            - generic [ref=e8] [cursor=pointer]: 
+          - tablist [ref=e13] [cursor=pointer]:
+            - listitem [ref=e14]:
+              - generic [ref=e15]: 
+            - listitem [ref=e17]:
+              - generic [ref=e18]: 
+            - listitem [ref=e20]:
+              - generic [ref=e21]: 
+            - listitem [ref=e23]:
+              - generic [ref=e24]: 
+          - generic [ref=e27]:
+            - generic "切换主题" [ref=e29] [cursor=pointer]: 
+            - generic [ref=e30]: 
+            - generic [ref=e32]: 
+          - generic: 
+        - generic [ref=e34]:
+          - generic "文件管理" [ref=e235]
+          - generic [ref=e40]:
+            - text:                   
+            - tabpanel " 文件管理" [ref=e236]:
+              - generic [ref=e240]:
+                - generic [ref=e242]:
+                  - generic [ref=e243]: 
+                  - generic [ref=e245]:
+                    - generic [ref=e246]:
+                      - generic [ref=e247]: root@
+                      - text: i-0xi29wx20p8zij9zug5q
+                    - generic [ref=e248]:
+                      - text: orenvamercantile.comandchristkoonce.comandnelgunnar.com
+                      - generic [ref=e249]: (ssh)
+                - generic [ref=e263]:
+                  - generic [ref=e264]: 
+                  - generic [ref=e265]: 
+                  - generic [ref=e266]: boot
+                - generic [ref=e269]:
+                  - generic [ref=e270]: 
+                  - generic [ref=e271]: 
+                  - generic [ref=e272]: dev
+                - generic [ref=e275]:
+                  - generic [ref=e276]: 
+                  - generic [ref=e277]: 
+                  - generic [ref=e278]: etc
+                - generic [ref=e281]:
+                  - generic [ref=e282]: 
+                  - generic [ref=e283]: 
+                  - generic [ref=e284]: home
+                - generic [ref=e287]:
+                  - generic [ref=e288]: 
+                  - generic [ref=e289]: 
+                  - generic [ref=e290]: lost+found
+                - generic [ref=e293]:
+                  - generic [ref=e294]: 
+                  - generic [ref=e295]: 
+                  - generic [ref=e296]: media
+                - generic [ref=e299]:
+                  - generic [ref=e300]: 
+                  - generic [ref=e301]: 
+                  - generic [ref=e302]: mnt
+                - generic [ref=e305]:
+                  - generic [ref=e306]: 
+                  - generic [ref=e307]: 
+                  - generic [ref=e308]: opt
+                - generic [ref=e311]:
+                  - generic [ref=e312]: 
+                  - generic [ref=e313]: 
+                  - generic [ref=e314]: proc
+                - generic [ref=e317]:
+                  - generic [ref=e318]: 
+                  - generic [ref=e319]: 
+                  - generic [ref=e320]: root
+                - generic [ref=e323]:
+                  - generic [ref=e324]: 
+                  - generic [ref=e325]: 
+                  - generic [ref=e326]: .npm
+                - generic [ref=e329]:
+                  - generic [ref=e330]: 
+                  - generic [ref=e331]: 
+                  - generic [ref=e332]: .pip
+                - generic [ref=e335]:
+                  - generic [ref=e336]: 
+                  - generic [ref=e337]: 
+                  - generic [ref=e338]: .ssh
+                - generic [ref=e341]:
+                  - generic [ref=e343]: 
+                  - generic [ref=e344]: .bash_history
+                - generic [ref=e347]:
+                  - generic [ref=e349]: 
+                  - generic [ref=e350]: .bash_logout
+                - generic [ref=e353]:
+                  - generic [ref=e355]: 
+                  - generic [ref=e356]: .bash_profile
+                - generic [ref=e359]:
+                  - generic [ref=e360]: 
+                  - generic [ref=e363]: .bashrc
+                - generic [ref=e366]:
+                  - generic [ref=e367]: 
+                  - generic [ref=e370]: .cshrc
+                - generic [ref=e373]:
+                  - generic [ref=e374]: 
+                  - generic [ref=e377]: .pydistutils.cfg
+                - generic [ref=e380]:
+                  - generic [ref=e381]: 
+                  - generic [ref=e384]: .tcshrc
+                - generic [ref=e387]:
+                  - generic [ref=e388]: 
+                  - generic [ref=e391]: christkoonce-next.env
+                - generic [ref=e694]:
+                  - generic [ref=e696]: 
+                  - generic [ref=e697]: christkoonce-standalone-20260821140835.tar.gz
+                  - generic [ref=e1786]: 大文件
+                - generic [ref=e700]:
+                  - generic [ref=e702]: 
+                  - generic [ref=e703]: christkoonce-standalone-20260821144847.tar.gz
+                  - generic [ref=e2044]: 大文件
+                - generic [ref=e706]:
+                  - generic [ref=e708]: 
+                  - generic [ref=e709]: deploy-christkoonce.sh
+                - generic [ref=e712]:
+                  - generic [ref=e713]: 
+                  - generic [ref=e714]: 
+                  - generic [ref=e715]: run
+                - generic [ref=e718]:
+                  - generic [ref=e719]: 
+                  - generic [ref=e720]: 
+                  - generic [ref=e721]: srv
+                - generic [ref=e724]:
+                  - generic [ref=e1006]: 
+                  - generic [ref=e725]: 
+                  - generic [ref=e728]: sys
+                - generic [ref=e731]:
+                  - generic [ref=e1787]: 
+                  - generic [ref=e732]: 
+                  - generic [ref=e735]: tmp
+                - generic [ref=e738]:
+                  - generic [ref=e1852]: 
+                  - generic [ref=e739]: 
+                  - generic [ref=e742]: usr
+                - generic [ref=e745]:
+                  - generic [ref=e2047]: 
+                  - generic [ref=e746]: 
+                  - generic [ref=e749]: var
+                - generic [ref=e752]:
+                  - generic [ref=e753]: 
+                  - generic [ref=e756]: .autorelabel
+                - generic [ref=e1012]:
+                  - generic [ref=e1013]: 
+                  - generic [ref=e1016]: bin
+                - generic [ref=e1793]:
+                  - generic [ref=e1794]: 
+                  - generic [ref=e1797]: lib
+                - generic [ref=e1858]:
+                  - generic [ref=e1859]: 
+                  - generic [ref=e1862]: lib64
+                - generic [ref=e2053]:
+                  - generic [ref=e2054]: 
+                  - generic [ref=e2057]: sbin
+                - generic [ref=e2059]:
+                  - generic [ref=e2060]: 
+                  - generic [ref=e2062]:
+                    - generic [ref=e2063]:
+                      - generic [ref=e2064]: root@
+                      - text: i-0xi8wsm1jkb1zrj1pd2d
+                    - generic [ref=e2065]:
+                      - text: adronlaveno.comandbilenatrading.comandperevamercantile.com
+                      - generic [ref=e2066]: (ssh)
+      - generic [ref=e95]:
+        - generic [ref=e96]:
+          - generic [ref=e98]:
+            - tablist [ref=e100] [cursor=pointer]:
+              - listitem "root@orenvamercantile.comandchristkoonce.comandnelgunnar.com" [ref=e101]:
+                - generic [ref=e102]:
+                  - generic [ref=e103]: 
+                  - generic [ref=e104]: root@orenvamercantile.comandchristkoonce.comandnelgunnar.com
+                - generic "关闭" [ref=e105]
+              - listitem "root (5azyztaq5j)" [ref=e631]:
+                - generic [ref=e632]:
+                  - generic [ref=e633]: 
+                  - generic [ref=e634]: root@ i-0xi29wx20p8zij9zug5q:root
+                - generic "关闭" [ref=e635]: 
+            - generic [ref=e106]: 返回旧版
+          - text:                   
+          - tabpanel [ref=e638]:
+            - generic [ref=e640]:
+              - generic [ref=e642]:
+                - generic [ref=e643]:
+                  - button "上传文件" [active] [ref=e645] [cursor=pointer]
+                  - button "新建 " [ref=e649] [cursor=pointer]:
+                    - generic [ref=e650]: 新建
+                    - generic [ref=e651]: 
+                  - textbox "输入关键字搜索" [ref=e1762]
+                - generic [ref=e654]:
+                  - button "" [ref=e656] [cursor=pointer]
+                  - button "" [ref=e659] [cursor=pointer]
+              - generic [ref=e662]:
+                - navigation [ref=e663]:
+                  - list [ref=e664]:
+                    - listitem [ref=e665]:
+                      - generic [ref=e666]: "-"
+                      - text: /
+                    - listitem [ref=e667]: root
+                - generic [ref=e668] [cursor=pointer]: 
+              - generic [ref=e768]:
+                - table [ref=e770]:
+                  - rowgroup [ref=e779]:
+                    - row [ref=e780]:
+                      - columnheader "文件名":
+                        - generic:
+                          - generic:
+                            - generic: 文件名
+                            - generic [ref=e782] [cursor=pointer]:
+                              - generic "caret-up" [ref=e783]
+                              - generic "caret-down" [ref=e786]
+                      - columnheader "拥有者" [ref=e789]
+                      - columnheader "用户组" [ref=e790]
+                      - columnheader "修改时间" [ref=e791] [cursor=pointer]:
+                        - generic [ref=e792]:
+                          - generic [ref=e793]: 修改时间
+                          - generic [ref=e795]:
+                            - generic "caret-up" [ref=e796]
+                            - generic "caret-down" [ref=e799]
+                      - columnheader "文件权限" [ref=e802]
+                      - columnheader "文件大小" [ref=e803] [cursor=pointer]:
+                        - generic [ref=e804]:
+                          - generic [ref=e805]: 文件大小
+                          - generic [ref=e807]:
+                            - generic "caret-up" [ref=e808]
+                            - generic "caret-down" [ref=e811]
+                      - columnheader "操作" [ref=e814]
+                      - columnheader [ref=e815]
+                - table [ref=e817]:
+                  - rowgroup [ref=e825]:
+                    - row " .." [ref=e826]:
+                      - cell " ..":
+                        - generic:
+                          - generic:
+                            - generic [ref=e827] [cursor=pointer]: 
+                            - generic [ref=e828] [cursor=pointer]: ..
+                      - cell [ref=e829]
+                      - cell [ref=e830]
+                      - cell [ref=e831]
+                      - cell [ref=e832]
+                      - cell [ref=e833]
+                      - cell [ref=e834]
+                    - row " .npm root root 2026-08-21 14:25:46 rwx 4.00 K " [ref=e835]:
+                      - cell " .npm":
+                        - generic:
+                          - generic:
+                            - generic [ref=e836] [cursor=pointer]: 
+                            - generic [ref=e837] [cursor=pointer]: .npm
+                      - cell "root" [ref=e838]
+                      - cell "root" [ref=e839]
+                      - cell "2026-08-21 14:25:46" [ref=e840]
+                      - cell "rwx" [ref=e841]
+                      - cell "4.00 K" [ref=e842]
+                      - cell "" [ref=e843]
+                    - row " .pip root root 2026-07-20 17:57:05 rwx 4.00 K " [ref=e845]:
+                      - cell " .pip":
+                        - generic:
+                          - generic:
+                            - generic [ref=e846] [cursor=pointer]: 
+                            - generic [ref=e847] [cursor=pointer]: .pip
+                      - cell "root" [ref=e848]
+                      - cell "root" [ref=e849]
+                      - cell "2026-07-20 17:57:05" [ref=e850]
+                      - cell "rwx" [ref=e851]
+                      - cell "4.00 K" [ref=e852]
+                      - cell "" [ref=e853]
+                    - row " .ssh root root 2026-07-20 17:55:22 rwx 4.00 K " [ref=e855]:
+                      - cell " .ssh":
+                        - generic:
+                          - generic:
+                            - generic [ref=e856] [cursor=pointer]: 
+                            - generic [ref=e857] [cursor=pointer]: .ssh
+                      - cell "root" [ref=e858]
+                      - cell "root" [ref=e859]
+                      - cell "2026-07-20 17:55:22" [ref=e860]
+                      - cell "rwx" [ref=e861]
+                      - cell "4.00 K" [ref=e862]
+                      - cell "" [ref=e863]
+                    - row " .bash_history root root 2026-08-21 14:10:04 rw- 95 B " [ref=e865]:
+                      - cell " .bash_history":
+                        - generic:
+                          - generic:
+                            - generic [ref=e866]: 
+                            - generic [ref=e867]: .bash_history
+                      - cell "root" [ref=e868]
+                      - cell "root" [ref=e869]
+                      - cell "2026-08-21 14:10:04" [ref=e870]
+                      - cell "rw-" [ref=e871]
+                      - cell "95 B" [ref=e872]
+                      - cell "" [ref=e873]
+                    - row " .bash_logout root root 2020-05-18 20:26:32 rw- 18 B " [ref=e875]:
+                      - cell " .bash_logout":
+                        - generic:
+                          - generic:
+                            - generic [ref=e876]: 
+                            - generic [ref=e877]: .bash_logout
+                      - cell "root" [ref=e878]
+                      - cell "root" [ref=e879]
+                      - cell "2020-05-18 20:26:32" [ref=e880]
+                      - cell "rw-" [ref=e881]
+                      - cell "18 B" [ref=e882]
+                      - cell "" [ref=e883]
+                    - row " .bash_profile root root 2020-05-18 20:26:32 rw- 176 B " [ref=e885]:
+                      - cell " .bash_profile":
+                        - generic:
+                          - generic:
+                            - generic [ref=e886]: 
+                            - generic [ref=e887]: .bash_profile
+                      - cell "root" [ref=e888]
+                      - cell "root" [ref=e889]
+                      - cell "2020-05-18 20:26:32" [ref=e890]
+                      - cell "rw-" [ref=e891]
+                      - cell "176 B" [ref=e892]
+                      - cell "" [ref=e893]
+                    - row " .bashrc root root 2020-05-18 20:26:32 rw- 176 B " [ref=e895]:
+                      - cell " .bashrc":
+                        - generic:
+                          - generic:
+                            - generic [ref=e896]: 
+                            - generic [ref=e897]: .bashrc
+                      - cell "root" [ref=e898]
+                      - cell "root" [ref=e899]
+                      - cell "2020-05-18 20:26:32" [ref=e900]
+                      - cell "rw-" [ref=e901]
+                      - cell "176 B" [ref=e902]
+                      - cell "" [ref=e903]
+                    - row " .cshrc root root 2020-05-18 20:26:32 rw- 100 B " [ref=e905]:
+                      - cell " .cshrc":
+                        - generic:
+                          - generic:
+                            - generic [ref=e906]: 
+                            - generic [ref=e907]: .cshrc
+                      - cell "root" [ref=e908]
+                      - cell "root" [ref=e909]
+                      - cell "2020-05-18 20:26:32" [ref=e910]
+                      - cell "rw-" [ref=e911]
+                      - cell "100 B" [ref=e912]
+                      - cell "" [ref=e913]
+                    - row " .pydistutils.cfg root root 2026-07-20 17:57:05 rw- 72 B " [ref=e915]:
+                      - cell " .pydistutils.cfg":
+                        - generic:
+                          - generic:
+                            - generic [ref=e916]: 
+                            - generic [ref=e917]: .pydistutils.cfg
+                      - cell "root" [ref=e918]
+                      - cell "root" [ref=e919]
+                      - cell "2026-07-20 17:57:05" [ref=e920]
+                      - cell "rw-" [ref=e921]
+                      - cell "72 B" [ref=e922]
+                      - cell "" [ref=e923]
+                    - row " .tcshrc root root 2020-05-18 20:26:32 rw- 129 B " [ref=e925]:
+                      - cell " .tcshrc":
+                        - generic:
+                          - generic:
+                            - generic [ref=e926]: 
+                            - generic [ref=e927]: .tcshrc
+                      - cell "root" [ref=e928]
+                      - cell "root" [ref=e929]
+                      - cell "2020-05-18 20:26:32" [ref=e930]
+                      - cell "rw-" [ref=e931]
+                      - cell "129 B" [ref=e932]
+                      - cell "" [ref=e933]
+                    - row " christkoonce-next.env root root 2026-08-21 14:43:36 rw- 608 B " [ref=e1807]:
+                      - cell " christkoonce-next.env":
+                        - generic:
+                          - generic:
+                            - generic [ref=e1808]: 
+                            - generic [ref=e1809]: christkoonce-next.env
+                      - cell "root" [ref=e1810]
+                      - cell "root" [ref=e1811]
+                      - cell "2026-08-21 14:43:36" [ref=e1812]
+                      - cell "rw-" [ref=e1813]
+                      - cell "608 B" [ref=e1814]
+                      - cell "" [ref=e1815]
+                    - row " christkoonce-standalone-20260821140835.tar.gz root root 2026-08-21 14:29:08 rw- 14.52 M " [ref=e1026]:
+                      - cell " christkoonce-standalone-20260821140835.tar.gz":
+                        - generic:
+                          - generic:
+                            - generic [ref=e1027]: 
+                            - generic [ref=e1028]: christkoonce-standalone-20260821140835.tar.gz
+                      - cell "root" [ref=e1029]
+                      - cell "root" [ref=e1030]
+                      - cell "2026-08-21 14:29:08" [ref=e1031]
+                      - cell "rw-" [ref=e1032]
+                      - cell "14.52 M" [ref=e1033]
+                      - cell "" [ref=e1034]
+                    - row " christkoonce-standalone-20260821144847.tar.gz root root 2026-08-21 14:52:13 rw- 14.52 M " [ref=e2550]:
+                      - cell " christkoonce-standalone-20260821144847.tar.gz":
+                        - generic:
+                          - generic:
+                            - generic [ref=e2551]: 
+                            - generic [ref=e2552]: christkoonce-standalone-20260821144847.tar.gz
+                      - cell "root" [ref=e2553]
+                      - cell "root" [ref=e2554]
+                      - cell "2026-08-21 14:52:13" [ref=e2555]
+                      - cell "rw-" [ref=e2556]
+                      - cell "14.52 M" [ref=e2557]
+                      - cell "" [ref=e2558]
+                    - row " deploy-christkoonce.sh root root 2026-08-21 14:44:36 rw- 3.71 K " [ref=e1872]:
+                      - cell " deploy-christkoonce.sh":
+                        - generic:
+                          - generic:
+                            - generic [ref=e1873]: 
+                            - generic [ref=e1874]: deploy-christkoonce.sh
+                      - cell "root" [ref=e1875]
+                      - cell "root" [ref=e1876]
+                      - cell "2026-08-21 14:44:36" [ref=e1877]
+                      - cell "rw-" [ref=e1878]
+                      - cell "3.71 K" [ref=e1879]
+                      - cell "" [ref=e1880]
+        - generic [ref=e944]:
+          - generic [ref=e945]:
+            - generic [ref=e946]: 文件任务中心
+            - generic [ref=e949]:
+              - generic [ref=e950]: 
+              - generic [ref=e2028]: 
+          - generic [ref=e953]:
+            - tablist [ref=e954]:
+              - generic [ref=e956]:
+                - tab "上传任务" [selected] [ref=e958] [cursor=pointer]
+                - tab "下载任务" [ref=e960] [cursor=pointer]
+            - tabpanel "上传任务" [ref=e964]:
+              - table [ref=e972]:
+                - rowgroup [ref=e979]:
+                  - row [ref=e1037]:
+                    - cell "" [ref=e1038]
+                    - cell "christkoonce-standalone-20260821140835.tar.gz" [ref=e984]
+                    - cell "14.5 M" [ref=e985]
+                    - cell [ref=e987]:
+                      - progressbar [ref=e990]:
+                        - img "check-circle" [ref=e1040]
+                    - cell "删除" [ref=e1043]
+                  - row [ref=e1818]:
+                    - cell "" [ref=e1819]
+                    - cell "christkoonce-next.env" [ref=e1777]
+                    - cell "608 B" [ref=e1778]
+                    - cell [ref=e1780]:
+                      - progressbar [ref=e1822]:
+                        - img "check-circle" [ref=e1827]
+                    - cell "删除" [ref=e1830]
+                  - row [ref=e1883]:
+                    - cell "" [ref=e1884]
+                    - cell "deploy-christkoonce.sh" [ref=e1845]
+                    - cell "3.7 K" [ref=e1846]
+                    - cell [ref=e1848]:
+                      - progressbar [ref=e1887]:
+                        - img "check-circle" [ref=e1892]
+                    - cell "删除" [ref=e1895]
+                  - row [ref=e2029]:
+                    - cell "" [ref=e2030]
+                    - cell "christkoonce-standalone-20260821144847.tar.gz" [ref=e2017]
+                    - cell "14.5 M" [ref=e2018]
+                    - cell [ref=e2020]:
+                      - progressbar [ref=e2023]:
+                        - img "check-circle" [ref=e2033]
+                    - cell "删除" [ref=e2036]
+    - generic "没有通知" [ref=e231]: 
+  - generic:  
+  - generic [ref=e233]: XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX''''''''''''''''''''''''''''''''
+  - iframe [ref=e234]:
+    
+  - generic [ref=e2560]: 正在检查文件上传是否可用

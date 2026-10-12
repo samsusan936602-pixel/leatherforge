@@ -1,0 +1,299 @@
+- generic [ref=e1]:
+  - link "跳转至主内容" [ref=e2] [cursor=pointer]:
+    - /url: "#theia-app-shell"
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - generic [ref=e7]:
+            - generic:
+              - generic "logo"
+            - generic [ref=e8] [cursor=pointer]: 
+          - tablist [ref=e13] [cursor=pointer]:
+            - listitem [ref=e14]:
+              - generic [ref=e15]: 
+            - listitem [ref=e17]:
+              - generic [ref=e18]: 
+            - listitem [ref=e20]:
+              - generic [ref=e21]: 
+            - listitem [ref=e23]:
+              - generic [ref=e24]: 
+          - generic [ref=e27]:
+            - generic "切换主题" [ref=e29] [cursor=pointer]: 
+            - generic [ref=e30]: 
+            - generic [ref=e32]: 
+          - generic: 
+        - generic [ref=e34]:
+          - generic "文件管理" [ref=e235]
+          - generic [ref=e40]:
+            - text:                   
+            - tabpanel " 文件管理" [ref=e236]:
+              - generic [ref=e240]:
+                - generic [ref=e242]:
+                  - generic [ref=e243]: 
+                  - generic [ref=e245]:
+                    - generic [ref=e246]:
+                      - generic [ref=e247]: root@
+                      - text: i-0xi29wx20p8zij9zug5q
+                    - generic [ref=e248]:
+                      - text: orenvamercantile.comandchristkoonce.comandnelgunnar.com
+                      - generic [ref=e249]: (ssh)
+                - generic [ref=e263]:
+                  - generic [ref=e264]: 
+                  - generic [ref=e265]: 
+                  - generic [ref=e266]: boot
+                - generic [ref=e269]:
+                  - generic [ref=e270]: 
+                  - generic [ref=e271]: 
+                  - generic [ref=e272]: dev
+                - generic [ref=e275]:
+                  - generic [ref=e276]: 
+                  - generic [ref=e277]: 
+                  - generic [ref=e278]: etc
+                - generic [ref=e281]:
+                  - generic [ref=e282]: 
+                  - generic [ref=e283]: 
+                  - generic [ref=e284]: home
+                - generic [ref=e287]:
+                  - generic [ref=e288]: 
+                  - generic [ref=e289]: 
+                  - generic [ref=e290]: lost+found
+                - generic [ref=e293]:
+                  - generic [ref=e294]: 
+                  - generic [ref=e295]: 
+                  - generic [ref=e296]: media
+                - generic [ref=e299]:
+                  - generic [ref=e300]: 
+                  - generic [ref=e301]: 
+                  - generic [ref=e302]: mnt
+                - generic [ref=e305]:
+                  - generic [ref=e306]: 
+                  - generic [ref=e307]: 
+                  - generic [ref=e308]: opt
+                - generic [ref=e311]:
+                  - generic [ref=e312]: 
+                  - generic [ref=e313]: 
+                  - generic [ref=e314]: proc
+                - generic [ref=e317]:
+                  - generic [ref=e318]: 
+                  - generic [ref=e319]: 
+                  - generic [ref=e320]: root
+                - generic [ref=e323]:
+                  - generic [ref=e324]: 
+                  - generic [ref=e325]: 
+                  - generic [ref=e326]: .npm
+                - generic [ref=e329]:
+                  - generic [ref=e330]: 
+                  - generic [ref=e331]: 
+                  - generic [ref=e332]: .pip
+                - generic [ref=e335]:
+                  - generic [ref=e336]: 
+                  - generic [ref=e337]: 
+                  - generic [ref=e338]: .ssh
+                - generic [ref=e341]:
+                  - generic [ref=e343]: 
+                  - generic [ref=e344]: .bash_history
+                - generic [ref=e347]:
+                  - generic [ref=e349]: 
+                  - generic [ref=e350]: .bash_logout
+                - generic [ref=e353]:
+                  - generic [ref=e355]: 
+                  - generic [ref=e356]: .bash_profile
+                - generic [ref=e359]:
+                  - generic [ref=e360]: 
+                  - generic [ref=e363]: .bashrc
+                - generic [ref=e366]:
+                  - generic [ref=e367]: 
+                  - generic [ref=e370]: .cshrc
+                - generic [ref=e373]:
+                  - generic [ref=e374]: 
+                  - generic [ref=e377]: .pydistutils.cfg
+                - generic [ref=e380]:
+                  - generic [ref=e381]: 
+                  - generic [ref=e384]: .tcshrc
+                - generic [ref=e387]:
+                  - generic [ref=e388]: 
+                  - generic [ref=e391]: christkoonce-next.env
+                - generic [ref=e694]:
+                  - generic [ref=e696]: 
+                  - generic [ref=e697]: christkoonce-standalone-20260821140835.tar.gz
+                  - generic [ref=e1786]: 大文件
+                - generic [ref=e700]:
+                  - generic [ref=e702]: 
+                  - generic [ref=e703]: christkoonce-standalone-20260821144847.tar.gz
+                  - generic [ref=e2044]: 大文件
+                - generic [ref=e706]:
+                  - generic [ref=e708]: 
+                  - generic [ref=e709]: deploy-christkoonce.sh
+                - generic [ref=e712]:
+                  - generic [ref=e713]: 
+                  - generic [ref=e714]: 
+                  - generic [ref=e715]: run
+                - generic [ref=e718]:
+                  - generic [ref=e719]: 
+                  - generic [ref=e720]: 
+                  - generic [ref=e721]: srv
+                - generic [ref=e724]:
+                  - generic [ref=e1006]: 
+                  - generic [ref=e725]: 
+                  - generic [ref=e728]: sys
+                - generic [ref=e731]:
+                  - generic [ref=e1787]: 
+                  - generic [ref=e732]: 
+                  - generic [ref=e735]: tmp
+                - generic [ref=e738]:
+                  - generic [ref=e1852]: 
+                  - generic [ref=e739]: 
+                  - generic [ref=e742]: usr
+                - generic [ref=e745]:
+                  - generic [ref=e2047]: 
+                  - generic [ref=e746]: 
+                  - generic [ref=e749]: var
+                - generic [ref=e752]:
+                  - generic [ref=e753]: 
+                  - generic [ref=e756]: .autorelabel
+                - generic [ref=e1012]:
+                  - generic [ref=e1013]: 
+                  - generic [ref=e1016]: bin
+                - generic [ref=e1793]:
+                  - generic [ref=e1794]: 
+                  - generic [ref=e1797]: lib
+                - generic [ref=e1858]:
+                  - generic [ref=e1859]: 
+                  - generic [ref=e1862]: lib64
+                - generic [ref=e2053]:
+                  - generic [ref=e2054]: 
+                  - generic [ref=e2057]: sbin
+                - generic [ref=e2059]:
+                  - generic [ref=e2060]: 
+                  - generic [ref=e2062]:
+                    - generic [ref=e2063]:
+                      - generic [ref=e2064]: root@
+                      - text: i-0xi8wsm1jkb1zrj1pd2d
+                    - generic [ref=e2065]:
+                      - text: adronlaveno.comandbilenatrading.comandperevamercantile.com
+                      - generic [ref=e2066]: (ssh)
+      - generic [ref=e95]:
+        - generic [ref=e96]:
+          - generic [ref=e98]:
+            - tablist [ref=e100] [cursor=pointer]:
+              - listitem "root@orenvamercantile.comandchristkoonce.comandnelgunnar.com" [ref=e101]:
+                - generic [ref=e102]:
+                  - generic [ref=e103]: 
+                  - generic [ref=e104]: root@orenvamercantile.comandchristkoonce.comandnelgunnar.com
+                - generic "关闭" [ref=e105]: 
+              - listitem "root (5azyztaq5j)" [ref=e631]:
+                - generic [ref=e632]:
+                  - generic [ref=e633]: 
+                  - generic [ref=e634]: root@ i-0xi29wx20p8zij9zug5q:root
+                - generic "关闭" [ref=e635]
+            - generic [ref=e106]:
+              - generic [ref=e107] [cursor=pointer]: 返回旧版
+              - generic "拆分终端" [ref=e2068] [cursor=pointer]: 
+              - 'generic "创建新的终端 (Ctrl+`)" [ref=e2070] [cursor=pointer]': 
+          - tabpanel [ref=e114]:
+            - text:       
+            - generic [ref=e115]:
+              - generic [ref=e116]:
+                - generic [ref=e118]:
+                  - generic [ref=e119]:
+                    - generic [ref=e120]: 
+                    - generic [ref=e124]: 
+                    - generic [ref=e129]: 
+                    - generic [ref=e403]:
+                      - generic [ref=e404] [cursor=pointer]:
+                        - radio " Shell" [checked]
+                        - generic [ref=e407]:
+                          - generic [ref=e408]: 
+                          - text: Shell
+                      - generic [ref=e409] [cursor=pointer]:
+                        - radio " Agent Ctrl+Shift+I"
+                        - generic [ref=e411]:
+                          - generic [ref=e412]:
+                            - generic [ref=e413]: 
+                            - text: Agent
+                          - generic [ref=e414]: Ctrl+Shift+I
+                    - generic [ref=e150]: 
+                    - generic [ref=e157] [cursor=pointer]:
+                      - text: <=4G内存的实例，开启内存优化
+                      - generic [ref=e158]: 
+                  - generic [ref=e162]:
+                    - generic [ref=e163] [cursor=pointer]: 
+                    - generic [ref=e164]: 673 ms
+                - generic [ref=e165]:
+                  - textbox "Terminal input" [active] [ref=e170]
+                  - generic: 
+              - text:  
+          - text:                                 
+        - generic [ref=e944]:
+          - generic [ref=e945]:
+            - generic [ref=e946]: 文件任务中心
+            - generic [ref=e949]:
+              - generic [ref=e950]: 
+              - generic [ref=e2028]: 
+          - generic [ref=e953]:
+            - tablist [ref=e954]:
+              - generic [ref=e956]:
+                - tab "上传任务" [selected] [ref=e958] [cursor=pointer]
+                - tab "下载任务" [ref=e960] [cursor=pointer]
+            - tabpanel "上传任务" [ref=e964]:
+              - table [ref=e972]:
+                - rowgroup [ref=e979]:
+                  - row [ref=e1037]:
+                    - cell "" [ref=e1038]
+                    - cell "christkoonce-standalone-20260821140835.tar.gz" [ref=e984]
+                    - cell "14.5 M" [ref=e985]
+                    - cell [ref=e987]:
+                      - progressbar [ref=e990]:
+                        - img "check-circle" [ref=e1040]
+                    - cell "删除" [ref=e1043]
+                  - row [ref=e1818]:
+                    - cell "" [ref=e1819]
+                    - cell "christkoonce-next.env" [ref=e1777]
+                    - cell "608 B" [ref=e1778]
+                    - cell [ref=e1780]:
+                      - progressbar [ref=e1822]:
+                        - img "check-circle" [ref=e1827]
+                    - cell "删除" [ref=e1830]
+                  - row [ref=e1883]:
+                    - cell "" [ref=e1884]
+                    - cell "deploy-christkoonce.sh" [ref=e1845]
+                    - cell "3.7 K" [ref=e1846]
+                    - cell [ref=e1848]:
+                      - progressbar [ref=e1887]:
+                        - img "check-circle" [ref=e1892]
+                    - cell "删除" [ref=e1895]
+                  - row [ref=e2029]:
+                    - cell "" [ref=e2030]
+                    - cell "christkoonce-standalone-20260821144847.tar.gz" [ref=e2017]
+                    - cell "14.5 M" [ref=e2018]
+                    - cell [ref=e2020]:
+                      - progressbar [ref=e2023]:
+                        - img "check-circle" [ref=e2033]
+                    - cell "删除" [ref=e2036]
+    - generic [ref=e210]:
+      - generic [ref=e211]:
+        - generic "$(ignore-default-codicons workbench-icon workbench-icon-a-QuickCommand)快捷命令," [ref=e2071]:
+          - generic [ref=e2072]: 
+          - generic [ref=e2073]: 快捷命令
+        - generic "已连接," [ref=e2074]: 已连接
+        - generic "5uilonbv73, 终端会话Token ：5uilonbv73" [ref=e2076]: 5uilonbv73
+      - generic [ref=e222]:
+        - 'generic "32,35 , 当前光标位置: 32, 35" [ref=e2078]': 32,35
+        - generic "32 Rows, 终端行数：32" [ref=e2080]: 32 Rows
+        - generic "75 Cols, 终端列数：75" [ref=e2082]: 75 Cols
+        - generic "$(language)en_US.UTF-8, [object HTMLDivElement]" [ref=e2084]: en_US.UTF-8
+        - generic "没有通知" [ref=e231]: 
+  - generic:  
+  - generic [ref=e233]: <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<33333333333333333333333333333333
+  - iframe [ref=e234]:
+    
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - tooltip "1. 通过Workbench上传到实例的文件体积不能大于1200MB. 2. 如您需要上传文件夹或多个文件时，可压缩为单个压缩包后上传，完成后在服务器解压即可。 3. 文件上传功能需要您安装curl命令工具并同意使用Workbench提供的OSS作为临时中转存储。":
+            - generic:
+              - generic: 1. 通过Workbench上传到实例的文件体积不能大于1200MB.
+              - generic: 2. 如您需要上传文件夹或多个文件时，可压缩为单个压缩包后上传，完成后在服务器解压即可。
+              - generic: 3. 文件上传功能需要您安装curl命令工具并同意使用Workbench提供的OSS作为临时中转存储。

@@ -1,0 +1,358 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - generic [ref=f3e4]:
+      - link "LF LeatherForge" [ref=f3e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f3e6]: LF
+        - generic [ref=f3e8]: LeatherForge
+      - navigation [ref=f3e9]:
+        - link "Home" [ref=f3e11] [cursor=pointer]:
+          - /url: /
+        - link "Shop" [ref=f3e13] [cursor=pointer]:
+          - /url: /shop/
+        - link "Learn" [ref=f3e15] [cursor=pointer]:
+          - /url: /learn/
+        - link "Community" [ref=f3e17] [cursor=pointer]:
+          - /url: /community/
+        - link "About" [ref=f3e19] [cursor=pointer]:
+          - /url: /about/
+      - generic [ref=f3e20]:
+        - button "Search" [ref=f3e21] [cursor=pointer]
+        - link "Account" [ref=f3e25] [cursor=pointer]:
+          - /url: /account/
+        - button "Cart" [ref=f3e29] [cursor=pointer]
+  - main [ref=f3e33]:
+    - generic [ref=f3e34]:
+      - img "Leatherworker punching a brown leather strap on a workshop cutting mat" [ref=f3e35]
+      - generic [ref=f3e50]:
+        - paragraph [ref=f3e51]: Tools For Makers
+        - heading "Create Handmade Leather Goods" [level=1] [ref=f3e52]: Create HandmadeLeather Goods
+        - paragraph [ref=f3e53]: Professional Tools, Kits & AccessoriesFor Leather Craft Enthusiasts
+        - generic [ref=f3e54]:
+          - link "Start Crafting" [ref=f3e55] [cursor=pointer]:
+            - /url: /shop/
+          - link "Learn More" [ref=f3e58] [cursor=pointer]:
+            - /url: /learn/
+      - generic [ref=f3e59]: Scroll
+    - generic [ref=f3e66]:
+      - generic [ref=f3e67]:
+        - paragraph [ref=f3e68]: Explore
+        - heading "Find Your Crafting Path" [level=2] [ref=f3e69]
+      - generic [ref=f3e70]:
+        - link "Leathercraft starter tools and materials arranged on a workshop table Starter Kits Everything you need to begin your leathercraft journey Shop Now →" [ref=f3e72] [cursor=pointer]:
+          - /url: /shop/starter-kits/
+          - generic [ref=f3e73]:
+            - img "Leathercraft starter tools and materials arranged on a workshop table" [ref=f3e74]
+            - generic [ref=f3e76]:
+              - heading "Starter Kits" [level=3] [ref=f3e77]
+              - paragraph [ref=f3e78]: Everything you need to begin your leathercraft journey
+              - generic [ref=f3e79]:
+                - text: Shop Now
+                - generic [ref=f3e80]: →
+        - link "Leather knives, awls, thread, and hand tools on a cutting mat Precision Tools Professional-grade cutting, punching & stitching tools Shop Now →" [ref=f3e83] [cursor=pointer]:
+          - /url: /shop/tools/
+          - generic [ref=f3e84]:
+            - img "Leather knives, awls, thread, and hand tools on a cutting mat" [ref=f3e85]
+            - generic [ref=f3e87]:
+              - heading "Precision Tools" [level=3] [ref=f3e88]
+              - paragraph [ref=f3e89]: Professional-grade cutting, punching & stitching tools
+              - generic [ref=f3e90]:
+                - text: Shop Now
+                - generic [ref=f3e91]: →
+        - link "Organized leathercraft workbench with tools and leather pieces Workspace Build your ultimate leather crafting workstation Shop Now →" [ref=f3e94] [cursor=pointer]:
+          - /url: /shop/workspace/
+          - generic [ref=f3e95]:
+            - img "Organized leathercraft workbench with tools and leather pieces" [ref=f3e96]
+            - generic [ref=f3e98]:
+              - heading "Workspace" [level=3] [ref=f3e99]
+              - paragraph [ref=f3e100]: Build your ultimate leather crafting workstation
+              - generic [ref=f3e101]:
+                - text: Shop Now
+                - generic [ref=f3e102]: →
+        - link "Organized leather workshop with shelves, patterns, and materials Storage Keep your tools organized with premium tool rolls & organizers Shop Now →" [ref=f3e105] [cursor=pointer]:
+          - /url: /shop/storage/
+          - generic [ref=f3e106]:
+            - img "Organized leather workshop with shelves, patterns, and materials" [ref=f3e107]
+            - generic [ref=f3e109]:
+              - heading "Storage" [level=3] [ref=f3e110]
+              - paragraph [ref=f3e111]: Keep your tools organized with premium tool rolls & organizers
+              - generic [ref=f3e112]:
+                - text: Shop Now
+                - generic [ref=f3e113]: →
+    - generic [ref=f3e117]:
+      - generic [ref=f3e118]:
+        - paragraph [ref=f3e119]: Featured Collection
+        - heading "Tools for Every Maker" [level=2] [ref=f3e120]
+        - paragraph [ref=f3e121]: Explore a practical selection of leathercraft tools, kits, and workshop essentials.
+      - generic [ref=f3e122]:
+        - generic [ref=f3e124]:
+          - link [ref=f3e125] [cursor=pointer]:
+            - /url: /product/tlkkue-leather-tooling-kit-leather-craft-1001/
+            - img "TLKKUE Leather Tooling Kit Leather Craft Tools Leatherworking Kit with Custom Handbag Cutting Mats Engraving Punching Se" [ref=f3e126]
+          - generic [ref=f3e127]:
+            - paragraph [ref=f3e128]: Beginner Kits
+            - link [ref=f3e129] [cursor=pointer]:
+              - /url: /product/tlkkue-leather-tooling-kit-leather-craft-1001/
+              - heading "TLKKUE Leather Tooling Kit Leather Craft Tools Leatherworking Kit with Custom Handbag Cutting Mats Engraving Punching Se" [level=3] [ref=f3e130]
+            - generic [ref=f3e131]:
+              - generic [ref=f3e132]: $609.68
+              - button "Add to cart" [ref=f3e133] [cursor=pointer]
+        - generic [ref=f3e138]:
+          - link [ref=f3e139] [cursor=pointer]:
+            - /url: /product/tlkkue-leather-working-tools-leather-cra-1002/
+            - img "TLKKUE Leather Working Tools Leather Craft Tools for Carving Stamping Sewing Punching Cutting with Custom Storage Bag Pr" [ref=f3e140]
+          - generic [ref=f3e141]:
+            - paragraph [ref=f3e142]: Beginner Kits
+            - link [ref=f3e143] [cursor=pointer]:
+              - /url: /product/tlkkue-leather-working-tools-leather-cra-1002/
+              - heading "TLKKUE Leather Working Tools Leather Craft Tools for Carving Stamping Sewing Punching Cutting with Custom Storage Bag Pr" [level=3] [ref=f3e144]
+            - generic [ref=f3e145]:
+              - generic [ref=f3e146]: $334.62
+              - button "Add to cart" [ref=f3e147] [cursor=pointer]
+        - generic [ref=f3e152]:
+          - link [ref=f3e153] [cursor=pointer]:
+            - /url: /product/butuze-leather-working-tools-practical-l-1003/
+            - img "BUTUZE Leather Working Tools, Practical Leather Craft Kit with Waxed Thread Groover Awl Stitching Punch Hole for Leather" [ref=f3e154]
+          - generic [ref=f3e155]:
+            - paragraph [ref=f3e156]: Beginner Kits
+            - link [ref=f3e157] [cursor=pointer]:
+              - /url: /product/butuze-leather-working-tools-practical-l-1003/
+              - heading "BUTUZE Leather Working Tools, Practical Leather Craft Kit with Waxed Thread Groover Awl Stitching Punch Hole for Leather" [level=3] [ref=f3e158]
+            - generic [ref=f3e159]:
+              - generic [ref=f3e160]: $175.95
+              - button "Add to cart" [ref=f3e161] [cursor=pointer]
+        - generic [ref=f3e166]:
+          - link [ref=f3e167] [cursor=pointer]:
+            - /url: /product/sakerneo-leather-working-tools-kit-max-v-1004/
+            - img "SAKERNEO Leather Working Tools kit Max Version with Custom Handbag Cutting Mats Engraving Punching Sewing Stamping Sandi" [ref=f3e168]
+          - generic [ref=f3e169]:
+            - paragraph [ref=f3e170]: Beginner Kits
+            - link [ref=f3e171] [cursor=pointer]:
+              - /url: /product/sakerneo-leather-working-tools-kit-max-v-1004/
+              - heading "SAKERNEO Leather Working Tools kit Max Version with Custom Handbag Cutting Mats Engraving Punching Sewing Stamping Sandi" [level=3] [ref=f3e172]
+            - generic [ref=f3e173]:
+              - generic [ref=f3e174]: $873.91
+              - button "Add to cart" [ref=f3e175] [cursor=pointer]
+        - generic [ref=f3e180]:
+          - link [ref=f3e181] [cursor=pointer]:
+            - /url: /product/artskills-leather-working-kit-leather-cr-1005/
+            - img "ArtSkills Leather Working Kit - Leather Crafting Kit for Teens and Adults | 80 Piece Premium Leather Kit, Arts & Crafts" [ref=f3e182]
+          - generic [ref=f3e183]:
+            - paragraph [ref=f3e184]: Beginner Kits
+            - link [ref=f3e185] [cursor=pointer]:
+              - /url: /product/artskills-leather-working-kit-leather-cr-1005/
+              - heading "ArtSkills Leather Working Kit - Leather Crafting Kit for Teens and Adults | 80 Piece Premium Leather Kit, Arts & Crafts" [level=3] [ref=f3e186]
+            - generic [ref=f3e187]:
+              - generic [ref=f3e188]: $230.28
+              - button "Add to cart" [ref=f3e189] [cursor=pointer]
+        - generic [ref=f3e194]:
+          - link [ref=f3e195] [cursor=pointer]:
+            - /url: /product/tlkkue-leather-working-tool-leatherworki-1006/
+            - img "TLKKUE Leather Working Tool Leatherworking Tool Kit with Custom Storage Bag for Carving Punching Sewing Stamping, Essent" [ref=f3e196]
+          - generic [ref=f3e197]:
+            - paragraph [ref=f3e198]: Beginner Kits
+            - link [ref=f3e199] [cursor=pointer]:
+              - /url: /product/tlkkue-leather-working-tool-leatherworki-1006/
+              - heading "TLKKUE Leather Working Tool Leatherworking Tool Kit with Custom Storage Bag for Carving Punching Sewing Stamping, Essent" [level=3] [ref=f3e200]
+            - generic [ref=f3e201]:
+              - generic [ref=f3e202]: $541.87
+              - button "Add to cart" [ref=f3e203] [cursor=pointer]
+        - generic [ref=f3e208]:
+          - link [ref=f3e209] [cursor=pointer]:
+            - /url: /product/silver-creek-realeather-leather-journal--1007/
+            - img "Silver Creek Realeather Leather Journal Kit, 4.5\"x6\", Natural (C4182-00)" [ref=f3e210]
+          - generic [ref=f3e211]:
+            - paragraph [ref=f3e212]: Beginner Kits
+            - link [ref=f3e213] [cursor=pointer]:
+              - /url: /product/silver-creek-realeather-leather-journal--1007/
+              - heading "Silver Creek Realeather Leather Journal Kit, 4.5\"x6\", Natural (C4182-00)" [level=3] [ref=f3e214]
+            - generic [ref=f3e215]:
+              - generic [ref=f3e216]: $137.47
+              - button "Add to cart" [ref=f3e217] [cursor=pointer]
+        - generic [ref=f3e222]:
+          - link [ref=f3e223] [cursor=pointer]:
+            - /url: /product/realeather-basic-billfold-leathercraft-k-1009/
+            - img "Realeather Basic Billfold Leathercraft Kit" [ref=f3e224]
+          - generic [ref=f3e225]:
+            - paragraph [ref=f3e226]: Beginner Kits
+            - link [ref=f3e227] [cursor=pointer]:
+              - /url: /product/realeather-basic-billfold-leathercraft-k-1009/
+              - heading "Realeather Basic Billfold Leathercraft Kit" [level=3] [ref=f3e228]
+            - generic [ref=f3e229]:
+              - generic [ref=f3e230]: $146.81
+              - button "Add to cart" [ref=f3e231] [cursor=pointer]
+      - link "View All Products" [ref=f3e236] [cursor=pointer]:
+        - /url: /shop/
+    - generic [ref=f3e239]:
+      - generic [ref=f3e240]:
+        - paragraph [ref=f3e241]: The Process
+        - heading "From Raw Leather to Masterpiece" [level=2] [ref=f3e242]
+      - generic [ref=f3e243]:
+        - generic [ref=f3e245]:
+          - img "Hands cutting brown leather precisely along a ruler" [ref=f3e247]
+          - generic [ref=f3e248]: "01"
+          - heading "Cut" [level=3] [ref=f3e249]
+          - paragraph [ref=f3e250]: Precision cut your leather with professional knives and mats
+        - generic [ref=f3e251]:
+          - img "Hands punching stitching holes into a leather strap" [ref=f3e253]
+          - generic [ref=f3e254]: "02"
+          - heading "Punch" [level=3] [ref=f3e255]
+          - paragraph [ref=f3e256]: Create perfect stitching holes with pricking irons and punches
+        - generic [ref=f3e257]:
+          - img "Artisan hand-stitching leather with needle and thread" [ref=f3e259]
+          - generic [ref=f3e260]: "03"
+          - heading "Stitch" [level=3] [ref=f3e261]
+          - paragraph [ref=f3e262]: Hand-stitch with quality thread, needles, and stitching ponies
+        - generic [ref=f3e263]:
+          - img "Finished leather wallet beside precision craft tools" [ref=f3e265]
+          - generic [ref=f3e266]: "04"
+          - heading "Finish" [level=3] [ref=f3e267]
+          - paragraph [ref=f3e268]: Bevel and burnish edges for a polished, professional look
+        - generic [ref=f3e269]:
+          - img "Handcrafted leather wallets displayed on a cutting mat" [ref=f3e271]
+          - generic [ref=f3e272]: "05"
+          - heading "Create" [level=3] [ref=f3e273]
+          - paragraph [ref=f3e274]: Complete your handmade leather masterpiece
+    - generic [ref=f3e276]:
+      - generic [ref=f3e277]:
+        - paragraph [ref=f3e278]: Community
+        - heading "Maker Gallery" [level=2] [ref=f3e279]
+        - paragraph [ref=f3e280]: Leathercraft details, workspaces, and finished pieces selected to inspire your next project.
+      - generic [ref=f3e281]:
+        - generic [ref=f3e282]:
+          - img "Collection of handcrafted brown leather wallets" [ref=f3e283]
+          - paragraph [ref=f3e286]: Wallet construction
+        - generic [ref=f3e287]:
+          - img "Leather wallet and craft tools on a green cutting mat" [ref=f3e288]
+          - paragraph [ref=f3e291]: Workbench details
+        - generic [ref=f3e292]:
+          - img "Hands presenting a decorated handmade leather wallet" [ref=f3e293]
+          - paragraph [ref=f3e296]: Hand-finished leather
+        - generic [ref=f3e297]:
+          - img "Hand holding a rugged brown leather wallet outdoors" [ref=f3e298]
+          - paragraph [ref=f3e301]: Everyday carry
+        - generic [ref=f3e302]:
+          - img "Close view of a stitched red leather card holder" [ref=f3e303]
+          - paragraph [ref=f3e306]: Card holder details
+        - generic [ref=f3e307]:
+          - img "Leather tools and materials prepared for a workshop project" [ref=f3e308]
+          - paragraph [ref=f3e311]: Tool selection
+        - generic [ref=f3e312]:
+          - img "Refined leathercraft workspace with rolls, tools, and finished goods" [ref=f3e313]
+          - paragraph [ref=f3e316]: Workshop organization
+        - generic [ref=f3e317]:
+          - img "Leather pieces and tools spread across a working studio desk" [ref=f3e318]
+          - paragraph [ref=f3e321]: Precision handwork
+      - link "Explore Maker Inspiration" [ref=f3e323] [cursor=pointer]:
+        - /url: /community/
+  - contentinfo [ref=f3e324]:
+    - generic [ref=f3e328]:
+      - heading "Join the Maker Community" [level=3] [ref=f3e329]
+      - paragraph [ref=f3e330]: Get crafting tips, new tool alerts, and exclusive maker offers.
+      - generic [ref=f3e331]:
+        - generic [ref=f3e332]:
+          - generic [ref=f3e333]: Email address
+          - textbox "Email address" [ref=f3e334]:
+            - /placeholder: your@email.com
+          - button "Subscribe" [ref=f3e335] [cursor=pointer]
+        - paragraph [ref=f3e336]: Subscription confirmed for maker@example.com
+    - generic [ref=f3e337]:
+      - generic [ref=f3e338]:
+        - generic [ref=f3e339]:
+          - generic [ref=f3e340]:
+            - generic [ref=f3e341]: LF
+            - generic [ref=f3e343]: LeatherForge
+          - paragraph [ref=f3e344]: Professional tools, kits & accessories for leather craft enthusiasts. Craft with your hands.
+        - generic [ref=f3e345]:
+          - heading "Shop" [level=4] [ref=f3e346]
+          - list [ref=f3e347]:
+            - listitem [ref=f3e348]:
+              - link "Tools" [ref=f3e349] [cursor=pointer]:
+                - /url: /shop/tools/
+            - listitem [ref=f3e350]:
+              - link "Starter Kits" [ref=f3e351] [cursor=pointer]:
+                - /url: /shop/starter-kits/
+            - listitem [ref=f3e352]:
+              - link "Storage" [ref=f3e353] [cursor=pointer]:
+                - /url: /shop/storage/
+            - listitem [ref=f3e354]:
+              - link "Accessories" [ref=f3e355] [cursor=pointer]:
+                - /url: /shop/accessories/
+            - listitem [ref=f3e356]:
+              - link "Workspace" [ref=f3e357] [cursor=pointer]:
+                - /url: /shop/workspace/
+        - generic [ref=f3e358]:
+          - heading "Learn" [level=4] [ref=f3e359]
+          - list [ref=f3e360]:
+            - listitem [ref=f3e361]:
+              - link "Beginner Guide" [ref=f3e362] [cursor=pointer]:
+                - /url: /learn/
+            - listitem [ref=f3e363]:
+              - link "Tutorials" [ref=f3e364] [cursor=pointer]:
+                - /url: /learn/
+            - listitem [ref=f3e365]:
+              - link "Projects" [ref=f3e366] [cursor=pointer]:
+                - /url: /learn/
+            - listitem [ref=f3e367]:
+              - link "Maker Gallery" [ref=f3e368] [cursor=pointer]:
+                - /url: /community/
+        - generic [ref=f3e369]:
+          - heading "Support" [level=4] [ref=f3e370]
+          - list [ref=f3e371]:
+            - listitem [ref=f3e372]:
+              - link "FAQ" [ref=f3e373] [cursor=pointer]:
+                - /url: /faq/
+            - listitem [ref=f3e374]:
+              - link "About Us" [ref=f3e375] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=f3e376]:
+              - link "Contact Support" [ref=f3e377] [cursor=pointer]:
+                - /url: mailto:support@leatherforge.com
+        - generic [ref=f3e378]:
+          - heading "Legal" [level=4] [ref=f3e379]
+          - list [ref=f3e380]:
+            - listitem [ref=f3e381]:
+              - link "Privacy Policy" [ref=f3e382] [cursor=pointer]:
+                - /url: /policies/privacy/
+            - listitem [ref=f3e383]:
+              - link "Cookie Policy" [ref=f3e384] [cursor=pointer]:
+                - /url: /policies/cookie/
+            - listitem [ref=f3e385]:
+              - link "Terms of Service" [ref=f3e386] [cursor=pointer]:
+                - /url: /policies/terms/
+            - listitem [ref=f3e387]:
+              - link "Return Policy" [ref=f3e388] [cursor=pointer]:
+                - /url: /policies/returns/
+            - listitem [ref=f3e389]:
+              - link "Shipping Info" [ref=f3e390] [cursor=pointer]:
+                - /url: /policies/shipping/
+            - listitem [ref=f3e391]:
+              - link "Warranty" [ref=f3e392] [cursor=pointer]:
+                - /url: /policies/warranty/
+      - generic [ref=f3e394]:
+        - paragraph [ref=f3e395]: © 2026 LeatherForge LLC. Colorado, USA. All rights reserved.
+        - generic [ref=f3e396]:
+          - link "Privacy" [ref=f3e397] [cursor=pointer]:
+            - /url: /policies/privacy/
+          - link "Cookies" [ref=f3e398] [cursor=pointer]:
+            - /url: /policies/cookie/
+          - link "Terms" [ref=f3e399] [cursor=pointer]:
+            - /url: /policies/terms/
+          - link "Returns" [ref=f3e400] [cursor=pointer]:
+            - /url: /policies/returns/
+          - link "Shipping" [ref=f3e401] [cursor=pointer]:
+            - /url: /policies/shipping/
+          - link "Warranty" [ref=f3e402] [cursor=pointer]:
+            - /url: /policies/warranty/
+          - link "FAQ" [ref=f3e403] [cursor=pointer]:
+            - /url: /faq/
+  - alert [ref=f3e404]
+  - generic [ref=f3e406]:
+    - paragraph [ref=f3e407]:
+      - text: We use cookies to improve your experience. By continuing to browse, you agree to our
+      - link "Privacy Policy" [ref=f3e408] [cursor=pointer]:
+        - /url: /policies/privacy/
+      - text: .
+    - generic [ref=f3e409]:
+      - button "Decline" [ref=f3e410] [cursor=pointer]
+      - button "Accept" [ref=f3e411] [cursor=pointer]

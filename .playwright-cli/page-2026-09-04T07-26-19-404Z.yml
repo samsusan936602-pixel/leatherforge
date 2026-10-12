@@ -1,0 +1,44 @@
+- generic [ref=e1]:
+  - navigation [ref=e23]:
+    - generic [ref=e24]:
+      - link "logo":
+        - /url: //www.alibabacloud.com
+        - img "logo" [ref=e25] [cursor=pointer]
+      - generic [ref=e26]:
+        - link "注册" [ref=e27] [cursor=pointer]:
+          - /url: https://account.alibabacloud.com/register/intl_register.htm?oauth_callback=https%3A%2F%2Fecs-workbench.alibabacloud.com%2F%3FinstanceId%3Di-0xi29wx20p8zij9zug5q%26regionId%3Dus-east-1%26instanceType%3Decs%26from%3Decs%26language%3Dzh-CN%26resourceGroupId%3D
+        - generic [ref=e28] [cursor=pointer]: 简体中文
+  - generic [ref=e2]:
+    - link [ref=e34] [cursor=pointer]:
+      - /url: https://account.alibabacloud.com/register/intl_register.htm?oauth_callback=https%3A%2F%2Fwww.alibabacloud.com%2Ftc%3F_p_lc%3D1
+      - img "阿里云新用户？" [ref=e35]
+    - generic [ref=e3]:
+      - generic [ref=e36]:
+        - generic [ref=e37]: < 返回 u2f 二次验证
+        - generic: 账号安全验证中...
+      - generic [ref=e7]:
+        - text: 没有账号?
+        - link "立即注册" [ref=e8] [cursor=pointer]:
+          - /url: https://account.alibabacloud.com/register/intl_register.htm?oauth_callback=https%3A%2F%2Fecs-workbench.alibabacloud.com%2F%3FinstanceId%3Di-0xi29wx20p8zij9zug5q%26regionId%3Dus-east-1%26instanceType%3Decs%26from%3Decs%26language%3Dzh-CN%26resourceGroupId%3D
+        - link "忘记密码" [ref=e9] [cursor=pointer]:
+          - /url: https://account.alibabacloud.com/reset_password/reset_password.htm?fromSite=6&lang=zh_CN&returnUrl=https%3A%2F%2Faccount.alibabacloud.com%2Flogin%2Flogin.htm%3Foauth_callback%3Dhttps%253A%252F%252Fecs-workbench.alibabacloud.com%252F%253FinstanceId%253Di-0xi29wx20p8zij9zug5q%2526regionId%253Dus-east-1%2526instanceType%253Decs%2526from%253Decs%2526language%253Dzh-CN%2526resourceGroupId%253D
+        - text: 或者
+        - link "登录遇到困难" [ref=e10] [cursor=pointer]:
+          - /url: https://account.alibabacloud.com/account_appeal_intl/appealIntl.html
+    - generic [ref=e11]:
+      - generic [ref=e12]: © 2009-2026 Alibaba Cloud 版权所有
+      - generic [ref=e13]:
+        - link "隐私政策" [ref=e14] [cursor=pointer]:
+          - /url: https://www.alibabacloud.com/help/doc-detail/42425.htm
+        - link "网站使用条款" [ref=e15] [cursor=pointer]:
+          - /url: https://www.alibabacloud.com/help/doc-detail/42417.htm
+        - link "会员服务协议" [ref=e16] [cursor=pointer]:
+          - /url: https://www.alibabacloud.com/help/doc-detail/42427.htm
+        - link "产品条款" [ref=e17] [cursor=pointer]:
+          - /url: https://www.alibabacloud.com/help/doc-detail/42416.htm
+  - generic:
+    - link [ref=e40] [cursor=pointer]:
+      - /url: javascript:;
+      - img "alicare" [ref=e41]
+    - link [ref=e42] [cursor=pointer]:
+      - /url: https://www.alibabacloud.com/ai-assistant?displayMode=widget

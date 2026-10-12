@@ -1,0 +1,1311 @@
+- generic [ref=f22e1]:
+  - link "跳转至主内容" [ref=f22e2] [cursor=pointer]:
+    - /url: "#app"
+  - generic:
+    - generic:
+      - dialog "展开产品面板":
+        - navigation "产品与服务" [ref=f22e3]:
+          - generic [ref=f22e4]:
+            - generic "我的资源" [ref=f22e5] [cursor=pointer]:
+              - generic [ref=f22e6]:
+                - generic [ref=f22e7]: 
+                - generic [ref=f22e9]: 我的资源
+            - generic "我的收藏" [ref=f22e10] [cursor=pointer]:
+              - generic [ref=f22e11]:
+                - generic [ref=f22e12]: 
+                - generic [ref=f22e14]: 我的收藏
+            - generic "产品与服务" [ref=f22e15] [cursor=pointer]:
+              - generic [ref=f22e16]:
+                - generic [ref=f22e17]: 
+                - generic [ref=f22e19]: 产品与服务
+            - generic [ref=f22e21]:
+              - button "全部" [ref=f22e22] [cursor=pointer]
+              - button "人工智能与机器学习" [ref=f22e23] [cursor=pointer]
+              - button "计算" [ref=f22e24] [cursor=pointer]
+              - button "容器" [ref=f22e25] [cursor=pointer]
+              - button "存储" [ref=f22e26] [cursor=pointer]
+              - button "网络与CDN" [ref=f22e27] [cursor=pointer]
+              - button "安全" [ref=f22e28] [cursor=pointer]
+              - button "中间件" [ref=f22e29] [cursor=pointer]
+              - button "数据库" [ref=f22e30] [cursor=pointer]
+              - button "大数据计算" [ref=f22e31] [cursor=pointer]
+              - button "媒体服务" [ref=f22e32] [cursor=pointer]
+              - button "企业服务与云通信" [ref=f22e33] [cursor=pointer]
+              - button "域名与网站" [ref=f22e34] [cursor=pointer]
+              - button "终端用户计算" [ref=f22e35] [cursor=pointer]
+              - button "物联网" [ref=f22e36] [cursor=pointer]
+              - button "开发工具" [ref=f22e37] [cursor=pointer]
+              - button "迁移与运维管理" [ref=f22e38] [cursor=pointer]
+              - button "云市场" [ref=f22e39] [cursor=pointer]
+        - main "我的资源" [ref=f22e40]:
+          - text: 
+          - generic [ref=f22e41]:
+            - generic [ref=f22e42]: 产品与服务
+            - textbox "请输入关键词" [ref=f22e45]
+            - generic [ref=f22e46]:
+              - generic [ref=f22e47]:
+                - generic [ref=f22e48]: 人工智能与机器学习
+                - generic [ref=f22e49]:
+                  - generic [ref=f22e50]:
+                    - generic [ref=f22e51]: 人工智能平台
+                    - link "人工智能平台 PAI 加入收藏" [ref=f22e52] [cursor=pointer]:
+                      - /url: //pai.console.alibabacloud.com
+                      - generic "人工智能平台 PAI" [ref=f22e53]
+                      - button "加入收藏" [ref=f22e54]:
+                        - generic [ref=f22e55]: 
+                    - link "智能计算灵骏 加入收藏" [ref=f22e56] [cursor=pointer]:
+                      - /url: //lingjun.console.alibabacloud.com
+                      - generic "智能计算灵骏" [ref=f22e57]
+                      - button "加入收藏" [ref=f22e58]:
+                        - generic [ref=f22e59]: 
+                  - generic [ref=f22e60]:
+                    - generic [ref=f22e61]: 模型平台与服务
+                    - link "千问AI平台 加入收藏" [ref=f22e62] [cursor=pointer]:
+                      - /url: https://home.qwencloud.com/
+                      - generic "千问AI平台" [ref=f22e63]
+                      - button "加入收藏" [ref=f22e64]:
+                        - generic [ref=f22e65]: 
+                    - link "向量检索服务 DashVector 公测中 加入收藏" [ref=f22e66] [cursor=pointer]:
+                      - /url: //dashvector.console.alibabacloud.com
+                      - generic "向量检索服务 DashVector" [ref=f22e67]
+                      - generic [ref=f22e68]: 公测中
+                      - button "加入收藏" [ref=f22e71]:
+                        - generic [ref=f22e72]: 
+                    - link "大模型服务平台百炼 加入收藏" [ref=f22e73] [cursor=pointer]:
+                      - /url: //modelstudio.console.alibabacloud.com
+                      - generic "大模型服务平台百炼" [ref=f22e74]
+                      - button "加入收藏" [ref=f22e75]:
+                        - generic [ref=f22e76]: 
+                  - generic [ref=f22e77]:
+                    - generic [ref=f22e78]: 智能搜索与推荐
+                    - link "智能开放搜索 OpenSearch 公测中 加入收藏" [ref=f22e79] [cursor=pointer]:
+                      - /url: //opensearch.console.alibabacloud.com
+                      - generic "智能开放搜索 OpenSearch" [ref=f22e80]
+                      - generic [ref=f22e81]: 公测中
+                      - button "加入收藏" [ref=f22e84]:
+                        - generic [ref=f22e85]: 
+                    - link "智能推荐 AIRec 加入收藏" [ref=f22e86] [cursor=pointer]:
+                      - /url: //airec.console.alibabacloud.com
+                      - generic "智能推荐 AIRec" [ref=f22e87]
+                      - button "加入收藏" [ref=f22e88]:
+                        - generic [ref=f22e89]: 
+                  - generic [ref=f22e90]:
+                    - generic [ref=f22e91]: 视觉智能
+                    - link "图像搜索 加入收藏" [ref=f22e92] [cursor=pointer]:
+                      - /url: //imagesearch.console.alibabacloud.com
+                      - generic "图像搜索" [ref=f22e93]
+                      - button "加入收藏" [ref=f22e94]:
+                        - generic [ref=f22e95]: 
+                  - generic [ref=f22e96]:
+                    - generic [ref=f22e97]: 自然语言处理
+                    - link "机器翻译 加入收藏" [ref=f22e98] [cursor=pointer]:
+                      - /url: //mt.console.alibabacloud.com
+                      - generic "机器翻译" [ref=f22e99]
+                      - button "加入收藏" [ref=f22e100]:
+                        - generic [ref=f22e101]: 
+                  - generic [ref=f22e102]:
+                    - generic [ref=f22e103]: 智能语音交互
+                    - link "智能语音交互 加入收藏" [ref=f22e104] [cursor=pointer]:
+                      - /url: //nls.console.alibabacloud.com
+                      - generic "智能语音交互" [ref=f22e105]
+                      - button "加入收藏" [ref=f22e106]:
+                        - generic [ref=f22e107]: 
+                  - generic [ref=f22e108]:
+                    - generic [ref=f22e109]: 决策智能
+                    - link "优化求解器 公测中 加入收藏" [ref=f22e110] [cursor=pointer]:
+                      - /url: //opt.console.alibabacloud.com
+                      - generic "优化求解器" [ref=f22e111]
+                      - generic [ref=f22e112]: 公测中
+                      - button "加入收藏" [ref=f22e115]:
+                        - generic [ref=f22e116]: 
+                  - generic [ref=f22e117]:
+                    - generic [ref=f22e118]: AI应用
+                    - link "AI 翻译数字员工 加入收藏" [ref=f22e119] [cursor=pointer]:
+                      - /url: //console.alibabacloud.com/rtb
+                      - generic "AI 翻译数字员工" [ref=f22e120]
+                      - button "加入收藏" [ref=f22e121]:
+                        - generic [ref=f22e122]: 
+              - generic [ref=f22e123]:
+                - generic [ref=f22e124]: 计算
+                - generic [ref=f22e125]:
+                  - generic [ref=f22e126]:
+                    - generic [ref=f22e127]: 云服务器
+                    - link "云服务器 ECS 加入收藏" [ref=f22e128] [cursor=pointer]:
+                      - /url: //ecs.console.alibabacloud.com
+                      - generic "云服务器 ECS" [ref=f22e129]
+                      - button "加入收藏" [ref=f22e130]:
+                        - generic [ref=f22e131]: 
+                    - link "轻量应用服务器 加入收藏" [ref=f22e132] [cursor=pointer]:
+                      - /url: //swas.console.alibabacloud.com
+                      - generic "轻量应用服务器" [ref=f22e133]
+                      - button "加入收藏" [ref=f22e134]:
+                        - generic [ref=f22e135]: 
+                    - link "弹性伸缩 加入收藏" [ref=f22e136] [cursor=pointer]:
+                      - /url: //ess.console.alibabacloud.com
+                      - generic "弹性伸缩" [ref=f22e137]
+                      - button "加入收藏" [ref=f22e138]:
+                        - generic [ref=f22e139]: 
+                    - link "弹性容器实例 ECI 公测中 加入收藏" [ref=f22e140] [cursor=pointer]:
+                      - /url: //eci.console.alibabacloud.com
+                      - generic "弹性容器实例 ECI" [ref=f22e141]
+                      - generic [ref=f22e142]: 公测中
+                      - button "加入收藏" [ref=f22e145]:
+                        - generic [ref=f22e146]: 
+                    - link "计算巢服务 加入收藏" [ref=f22e147] [cursor=pointer]:
+                      - /url: //computenest.console.alibabacloud.com
+                      - generic "计算巢服务" [ref=f22e148]
+                      - button "加入收藏" [ref=f22e149]:
+                        - generic [ref=f22e150]: 
+                  - generic [ref=f22e151]:
+                    - generic [ref=f22e152]: 高性能计算
+                    - link "弹性高性能计算 加入收藏" [ref=f22e153] [cursor=pointer]:
+                      - /url: //ehpcnext.console.alibabacloud.com
+                      - generic "弹性高性能计算" [ref=f22e154]
+                      - button "加入收藏" [ref=f22e155]:
+                        - generic [ref=f22e156]: 
+                    - link "批量计算 加入收藏" [ref=f22e157] [cursor=pointer]:
+                      - /url: //batchcompute.console.alibabacloud.com
+                      - generic "批量计算" [ref=f22e158]
+                      - button "加入收藏" [ref=f22e159]:
+                        - generic [ref=f22e160]: 
+                  - generic [ref=f22e161]:
+                    - generic [ref=f22e162]: Serverless
+                    - link "函数计算 FC 加入收藏" [ref=f22e163] [cursor=pointer]:
+                      - /url: //fc.console.alibabacloud.com
+                      - generic "函数计算 FC" [ref=f22e164]
+                      - button "加入收藏" [ref=f22e165]:
+                        - generic [ref=f22e166]: 
+                    - link "云工作流 CloudFlow 公测中 加入收藏" [ref=f22e167] [cursor=pointer]:
+                      - /url: //fnf.console.alibabacloud.com
+                      - generic "云工作流 CloudFlow" [ref=f22e168]
+                      - generic [ref=f22e169]: 公测中
+                      - button "加入收藏" [ref=f22e172]:
+                        - generic [ref=f22e173]: 
+                    - link "Serverless 应用引擎 SAE 加入收藏" [ref=f22e174] [cursor=pointer]:
+                      - /url: //sae.console.alibabacloud.com
+                      - generic "Serverless 应用引擎 SAE" [ref=f22e175]
+                      - button "加入收藏" [ref=f22e176]:
+                        - generic [ref=f22e177]: 
+                  - generic [ref=f22e178]:
+                    - generic [ref=f22e179]: 无影
+                    - link "无影 Agent 开发套件 AgentBay 公测中 加入收藏" [ref=f22e180] [cursor=pointer]:
+                      - /url: //agentbay.console.alibabacloud.com
+                      - generic "无影 Agent 开发套件 AgentBay" [ref=f22e181]
+                      - generic [ref=f22e182]: 公测中
+                      - button "加入收藏" [ref=f22e185]:
+                        - generic [ref=f22e186]: 
+                  - generic [ref=f22e187]:
+                    - generic [ref=f22e188]: 边缘计算
+                    - link "边缘节点服务 ENS 加入收藏" [ref=f22e189] [cursor=pointer]:
+                      - /url: //ens.console.alibabacloud.com
+                      - generic "边缘节点服务 ENS" [ref=f22e190]
+                      - button "加入收藏" [ref=f22e191]:
+                        - generic [ref=f22e192]: 
+                    - link "边缘网络加速 ENA 公测中 加入收藏" [ref=f22e193] [cursor=pointer]:
+                      - /url: //ena.console.alibabacloud.com
+                      - generic "边缘网络加速 ENA" [ref=f22e194]
+                      - generic [ref=f22e195]: 公测中
+                      - button "加入收藏" [ref=f22e198]:
+                        - generic [ref=f22e199]: 
+              - generic [ref=f22e200]:
+                - generic [ref=f22e201]: 容器
+                - generic [ref=f22e203]:
+                  - generic [ref=f22e204]: 容器服务
+                  - link "容器镜像服务 加入收藏" [ref=f22e205] [cursor=pointer]:
+                    - /url: //cr.console.alibabacloud.com
+                    - generic "容器镜像服务" [ref=f22e206]
+                    - button "加入收藏" [ref=f22e207]:
+                      - generic [ref=f22e208]: 
+                  - link "容器服务 Kubernetes 版 ACK 加入收藏" [ref=f22e209] [cursor=pointer]:
+                    - /url: //cs.console.alibabacloud.com
+                    - generic "容器服务 Kubernetes 版 ACK" [ref=f22e210]
+                    - button "加入收藏" [ref=f22e211]:
+                      - generic [ref=f22e212]: 
+                  - link "服务网格 ASM 加入收藏" [ref=f22e213] [cursor=pointer]:
+                    - /url: //servicemesh.console.alibabacloud.com
+                    - generic "服务网格 ASM" [ref=f22e214]
+                    - button "加入收藏" [ref=f22e215]:
+                      - generic [ref=f22e216]: 
+                  - link "分布式云容器平台 ACK One 加入收藏" [ref=f22e217] [cursor=pointer]:
+                    - /url: //adcp.console.alibabacloud.com
+                    - generic "分布式云容器平台 ACK One" [ref=f22e218]
+                    - button "加入收藏" [ref=f22e219]:
+                      - generic [ref=f22e220]: 
+                  - link "容器计算服务 ACS 加入收藏" [ref=f22e221] [cursor=pointer]:
+                    - /url: //acs.console.alibabacloud.com
+                    - generic "容器计算服务 ACS" [ref=f22e222]
+                    - button "加入收藏" [ref=f22e223]:
+                      - generic [ref=f22e224]: 
+              - generic [ref=f22e225]:
+                - generic [ref=f22e226]: 存储
+                - generic [ref=f22e227]:
+                  - generic [ref=f22e228]:
+                    - generic [ref=f22e229]: 基础存储服务
+                    - link "对象存储 OSS 加入收藏" [ref=f22e230] [cursor=pointer]:
+                      - /url: //oss.console.alibabacloud.com
+                      - generic "对象存储 OSS" [ref=f22e231]
+                      - button "加入收藏" [ref=f22e232]:
+                        - generic [ref=f22e233]: 
+                    - link "文件存储 NAS 加入收藏" [ref=f22e234] [cursor=pointer]:
+                      - /url: //nas.console.alibabacloud.com
+                      - generic "文件存储 NAS" [ref=f22e235]
+                      - button "加入收藏" [ref=f22e236]:
+                        - generic [ref=f22e237]: 
+                    - link "表格存储 加入收藏" [ref=f22e238] [cursor=pointer]:
+                      - /url: //ots.console.alibabacloud.com
+                      - generic "表格存储" [ref=f22e239]
+                      - button "加入收藏" [ref=f22e240]:
+                        - generic [ref=f22e241]: 
+                    - link "块存储 EBS 加入收藏" [ref=f22e242] [cursor=pointer]:
+                      - /url: //ebs.console.alibabacloud.com
+                      - generic "块存储 EBS" [ref=f22e243]
+                      - button "加入收藏" [ref=f22e244]:
+                        - generic [ref=f22e245]: 
+                    - link "KVCacheStore 加入收藏" [ref=f22e246] [cursor=pointer]:
+                      - /url: //kvcachestore.console.alibabacloud.com
+                      - generic "KVCacheStore" [ref=f22e247]
+                      - button "加入收藏" [ref=f22e248]:
+                        - generic [ref=f22e249]: 
+                  - generic [ref=f22e250]:
+                    - generic [ref=f22e251]: 存储数据服务
+                    - link "智能媒体管理 公测中 加入收藏" [ref=f22e252] [cursor=pointer]:
+                      - /url: //imm.console.alibabacloud.com
+                      - generic "智能媒体管理" [ref=f22e253]
+                      - generic [ref=f22e254]: 公测中
+                      - button "加入收藏" [ref=f22e257]:
+                        - generic [ref=f22e258]: 
+                    - link "网盘与相册服务 PDS 加入收藏" [ref=f22e259] [cursor=pointer]:
+                      - /url: //pds.console.alibabacloud.com
+                      - generic "网盘与相册服务 PDS" [ref=f22e260]
+                      - button "加入收藏" [ref=f22e261]:
+                        - generic [ref=f22e262]: 
+                    - link "日志服务 SLS 加入收藏" [ref=f22e263] [cursor=pointer]:
+                      - /url: //sls.console.alibabacloud.com
+                      - generic "日志服务 SLS" [ref=f22e264]
+                      - button "加入收藏" [ref=f22e265]:
+                        - generic [ref=f22e266]: 
+                    - link "云备份 Cloud Backup 加入收藏" [ref=f22e267] [cursor=pointer]:
+                      - /url: //hbr.console.alibabacloud.com
+                      - generic "云备份 Cloud Backup" [ref=f22e268]
+                      - button "加入收藏" [ref=f22e269]:
+                        - generic [ref=f22e270]: 
+                    - link "数据灾备中心 BDRC 加入收藏" [ref=f22e271] [cursor=pointer]:
+                      - /url: //bdrc.console.alibabacloud.com
+                      - generic "数据灾备中心 BDRC" [ref=f22e272]
+                      - button "加入收藏" [ref=f22e273]:
+                        - generic [ref=f22e274]: 
+                  - generic [ref=f22e275]:
+                    - generic [ref=f22e276]: 数据迁移与工具
+                    - link "云存储网关 加入收藏" [ref=f22e277] [cursor=pointer]:
+                      - /url: //sgwnew.console.alibabacloud.com
+                      - generic "云存储网关" [ref=f22e278]
+                      - button "加入收藏" [ref=f22e279]:
+                        - generic [ref=f22e280]: 
+                    - link "闪电立方 Data Transport 加入收藏" [ref=f22e281] [cursor=pointer]:
+                      - /url: //mgw.console.alibabacloud.com
+                      - generic "闪电立方 Data Transport" [ref=f22e282]
+                      - button "加入收藏" [ref=f22e283]:
+                        - generic [ref=f22e284]: 
+              - generic [ref=f22e285]:
+                - generic [ref=f22e286]: 网络与CDN
+                - generic [ref=f22e287]:
+                  - generic [ref=f22e288]:
+                    - generic [ref=f22e289]: 云上网络
+                    - link "专有网络VPC 加入收藏" [ref=f22e290] [cursor=pointer]:
+                      - /url: //vpc.console.alibabacloud.com
+                      - generic "专有网络VPC" [ref=f22e291]
+                      - button "加入收藏" [ref=f22e292]:
+                        - generic [ref=f22e293]: 
+                    - link "负载均衡 加入收藏" [ref=f22e294] [cursor=pointer]:
+                      - /url: //slb.console.alibabacloud.com
+                      - generic "负载均衡" [ref=f22e295]
+                      - button "加入收藏" [ref=f22e296]:
+                        - generic [ref=f22e297]: 
+                    - link "NAT网关 加入收藏" [ref=f22e298] [cursor=pointer]:
+                      - /url: //vpc.console.alibabacloud.com/nat
+                      - generic "NAT网关" [ref=f22e299]
+                      - button "加入收藏" [ref=f22e300]:
+                        - generic [ref=f22e301]: 
+                    - link "弹性公网IP 加入收藏" [ref=f22e302] [cursor=pointer]:
+                      - /url: //vpc.console.alibabacloud.com/eip
+                      - generic "弹性公网IP" [ref=f22e303]
+                      - button "加入收藏" [ref=f22e304]:
+                        - generic [ref=f22e305]: 
+                    - link "云数据传输 加入收藏" [ref=f22e306] [cursor=pointer]:
+                      - /url: //cdt.console.alibabacloud.com
+                      - generic "云数据传输" [ref=f22e307]
+                      - button "加入收藏" [ref=f22e308]:
+                        - generic [ref=f22e309]: 
+                    - link "共享带宽 加入收藏" [ref=f22e310] [cursor=pointer]:
+                      - /url: //vpc.console.alibabacloud.com/cbwp
+                      - generic "共享带宽" [ref=f22e311]
+                      - button "加入收藏" [ref=f22e312]:
+                        - generic [ref=f22e313]: 
+                    - link "私网连接 公测中 加入收藏" [ref=f22e314] [cursor=pointer]:
+                      - /url: //vpc.console.alibabacloud.com/endpoint
+                      - generic "私网连接" [ref=f22e315]
+                      - generic [ref=f22e316]: 公测中
+                      - button "加入收藏" [ref=f22e319]:
+                        - generic [ref=f22e320]: 
+                    - link "云解析 PrivateZone 公测中 加入收藏" [ref=f22e321] [cursor=pointer]:
+                      - /url: //dnsnext.console.alibabacloud.com/privateDNS
+                      - generic "云解析 PrivateZone" [ref=f22e322]
+                      - generic [ref=f22e323]: 公测中
+                      - button "加入收藏" [ref=f22e326]:
+                        - generic [ref=f22e327]: 
+                    - link "共享流量包 加入收藏" [ref=f22e328] [cursor=pointer]:
+                      - /url: //vpc.console.alibabacloud.com/stp
+                      - generic "共享流量包" [ref=f22e329]
+                      - button "加入收藏" [ref=f22e330]:
+                        - generic [ref=f22e331]: 
+                    - link "网络智能服务 公测中 加入收藏" [ref=f22e332] [cursor=pointer]:
+                      - /url: //nis.console.alibabacloud.com
+                      - generic "网络智能服务" [ref=f22e333]
+                      - generic [ref=f22e334]: 公测中
+                      - button "加入收藏" [ref=f22e337]:
+                        - generic [ref=f22e338]: 
+                    - link "IP地址管理 加入收藏" [ref=f22e339] [cursor=pointer]:
+                      - /url: //ipam.console.alibabacloud.com
+                      - generic "IP地址管理" [ref=f22e340]
+                      - button "加入收藏" [ref=f22e341]:
+                        - generic [ref=f22e342]: 
+                  - generic [ref=f22e343]:
+                    - generic [ref=f22e344]: 跨地域网络
+                    - link "云企业网 加入收藏" [ref=f22e345] [cursor=pointer]:
+                      - /url: //cen.console.alibabacloud.com
+                      - generic "云企业网" [ref=f22e346]
+                      - button "加入收藏" [ref=f22e347]:
+                        - generic [ref=f22e348]: 
+                    - link "全球加速 加入收藏" [ref=f22e349] [cursor=pointer]:
+                      - /url: //ga.console.alibabacloud.com
+                      - generic "全球加速" [ref=f22e350]
+                      - button "加入收藏" [ref=f22e351]:
+                        - generic [ref=f22e352]: 
+                  - generic [ref=f22e353]:
+                    - generic [ref=f22e354]: 混合云网络
+                    - link "VPN网关 加入收藏" [ref=f22e355] [cursor=pointer]:
+                      - /url: //vpc.console.alibabacloud.com/vpn
+                      - generic "VPN网关" [ref=f22e356]
+                      - button "加入收藏" [ref=f22e357]:
+                        - generic [ref=f22e358]: 
+                    - link "智能接入网关 加入收藏" [ref=f22e359] [cursor=pointer]:
+                      - /url: //smartag.console.alibabacloud.com
+                      - generic "智能接入网关" [ref=f22e360]
+                      - button "加入收藏" [ref=f22e361]:
+                        - generic [ref=f22e362]: 
+                    - link "高速通道 加入收藏" [ref=f22e363] [cursor=pointer]:
+                      - /url: //expressconnect.console.alibabacloud.com
+                      - generic "高速通道" [ref=f22e364]
+                      - button "加入收藏" [ref=f22e365]:
+                        - generic [ref=f22e366]: 
+                  - generic [ref=f22e367]:
+                    - generic [ref=f22e368]: CDN
+                    - link "边缘安全加速 ESA 加入收藏" [ref=f22e369] [cursor=pointer]:
+                      - /url: //esa.console.alibabacloud.com
+                      - generic "边缘安全加速 ESA" [ref=f22e370]
+                      - button "加入收藏" [ref=f22e371]:
+                        - generic [ref=f22e372]: 
+                    - link "CDN 加入收藏" [ref=f22e373] [cursor=pointer]:
+                      - /url: //cdn.console.alibabacloud.com
+                      - generic "CDN" [ref=f22e374]
+                      - button "加入收藏" [ref=f22e375]:
+                        - generic [ref=f22e376]: 
+              - generic [ref=f22e377]:
+                - generic [ref=f22e378]: 安全
+                - generic [ref=f22e379]:
+                  - generic [ref=f22e380]:
+                    - generic [ref=f22e381]: 云安全
+                    - link "DDoS 防护 加入收藏" [ref=f22e382] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/?p=ddos
+                      - generic "DDoS 防护" [ref=f22e383]
+                      - button "加入收藏" [ref=f22e384]:
+                        - generic [ref=f22e385]: 
+                    - link "DDoS 高防 加入收藏" [ref=f22e386] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/?p=ddoscoo
+                      - generic "DDoS 高防" [ref=f22e387]
+                      - button "加入收藏" [ref=f22e388]:
+                        - generic [ref=f22e389]: 
+                    - link "Web应用防火墙 WAF 加入收藏" [ref=f22e390] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/?p=wafnext
+                      - generic "Web应用防火墙 WAF" [ref=f22e391]
+                      - button "加入收藏" [ref=f22e392]:
+                        - generic [ref=f22e393]: 
+                    - link "云安全中心 加入收藏" [ref=f22e394] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/?p=sas
+                      - generic "云安全中心" [ref=f22e395]
+                      - button "加入收藏" [ref=f22e396]:
+                        - generic [ref=f22e397]: 
+                    - link "办公安全平台 SASE 公测中 加入收藏" [ref=f22e398] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/?p=csas
+                      - generic "办公安全平台 SASE" [ref=f22e399]
+                      - generic [ref=f22e400]: 公测中
+                      - button "加入收藏" [ref=f22e403]:
+                        - generic [ref=f22e404]: 
+                    - link "云防火墙 加入收藏" [ref=f22e405] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/cfw
+                      - generic "云防火墙" [ref=f22e406]
+                      - button "加入收藏" [ref=f22e407]:
+                        - generic [ref=f22e408]: 
+                    - link "运维安全中心（堡垒机） 加入收藏" [ref=f22e409] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/?p=bastion
+                      - generic "运维安全中心（堡垒机）" [ref=f22e410]
+                      - button "加入收藏" [ref=f22e411]:
+                        - generic [ref=f22e412]: 
+                  - generic [ref=f22e413]:
+                    - generic [ref=f22e414]: 数据安全
+                    - link "数据安全中心（含数据库审计） 公测中 加入收藏" [ref=f22e415] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/?p=sddp
+                      - generic "数据安全中心（含数据库审计）" [ref=f22e416]
+                      - generic [ref=f22e417]: 公测中
+                      - button "加入收藏" [ref=f22e420]:
+                        - generic [ref=f22e421]: 
+                    - link "加密服务 公测中 加入收藏" [ref=f22e422] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/?p=hsm
+                      - generic "加密服务" [ref=f22e423]
+                      - generic [ref=f22e424]: 公测中
+                      - button "加入收藏" [ref=f22e427]:
+                        - generic [ref=f22e428]: 
+                    - link "密钥管理服务 加入收藏" [ref=f22e429] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/?p=kms
+                      - generic "密钥管理服务" [ref=f22e430]
+                      - button "加入收藏" [ref=f22e431]:
+                        - generic [ref=f22e432]: 
+                    - link "数字证书管理服务（原SSL证书） 加入收藏" [ref=f22e433] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/?p=cas
+                      - generic "数字证书管理服务（原SSL证书）" [ref=f22e434]
+                      - button "加入收藏" [ref=f22e435]:
+                        - generic [ref=f22e436]: 
+                  - generic [ref=f22e437]:
+                    - generic [ref=f22e438]: 身份安全
+                    - link "应用身份服务 (IDaaS) 加入收藏" [ref=f22e439] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/?p=idaas
+                      - generic "应用身份服务 (IDaaS)" [ref=f22e440]
+                      - button "加入收藏" [ref=f22e441]:
+                        - generic [ref=f22e442]: 
+                  - generic [ref=f22e443]:
+                    - generic [ref=f22e444]: 业务安全
+                    - link "内容安全 加入收藏" [ref=f22e445] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/?p=cts
+                      - generic "内容安全" [ref=f22e446]
+                      - button "加入收藏" [ref=f22e447]:
+                        - generic [ref=f22e448]: 
+                    - link "风险识别 加入收藏" [ref=f22e449] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/?p=saf
+                      - generic "风险识别" [ref=f22e450]
+                      - button "加入收藏" [ref=f22e451]:
+                        - generic [ref=f22e452]: 
+                    - link "实人认证 加入收藏" [ref=f22e453] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/?p=verification
+                      - generic "实人认证" [ref=f22e454]
+                      - button "加入收藏" [ref=f22e455]:
+                        - generic [ref=f22e456]: 
+                    - link "验证码 加入收藏" [ref=f22e457] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/?p=captcha
+                      - generic "验证码" [ref=f22e458]
+                      - button "加入收藏" [ref=f22e459]:
+                        - generic [ref=f22e460]: 
+                    - link "区块链服务 加入收藏" [ref=f22e461] [cursor=pointer]:
+                      - /url: //baas.console.alibabacloud.com
+                      - generic "区块链服务" [ref=f22e462]
+                      - button "加入收藏" [ref=f22e463]:
+                        - generic [ref=f22e464]: 
+                  - generic [ref=f22e465]:
+                    - generic [ref=f22e466]: 安全服务
+                    - link "安全管家服务 加入收藏" [ref=f22e467] [cursor=pointer]:
+                      - /url: //yundun.console.alibabacloud.com/?p=mss
+                      - generic "安全管家服务" [ref=f22e468]
+                      - button "加入收藏" [ref=f22e469]:
+                        - generic [ref=f22e470]: 
+              - generic [ref=f22e471]:
+                - generic [ref=f22e472]: 中间件
+                - generic [ref=f22e473]:
+                  - generic [ref=f22e474]:
+                    - generic [ref=f22e475]: 微服务工具与平台
+                    - link "微服务引擎 MSE 加入收藏" [ref=f22e476] [cursor=pointer]:
+                      - /url: //mse.console.alibabacloud.com
+                      - generic "微服务引擎 MSE" [ref=f22e477]
+                      - button "加入收藏" [ref=f22e478]:
+                        - generic [ref=f22e479]: 
+                    - link "分布式任务调度 SchedulerX 加入收藏" [ref=f22e480] [cursor=pointer]:
+                      - /url: //mse.console.alibabacloud.com/#/schedulerx-version/
+                      - generic "分布式任务调度 SchedulerX" [ref=f22e481]
+                      - button "加入收藏" [ref=f22e482]:
+                        - generic [ref=f22e483]: 
+                    - link "企业级分布式应用服务 EDAS 加入收藏" [ref=f22e484] [cursor=pointer]:
+                      - /url: //edas.console.alibabacloud.com
+                      - generic "企业级分布式应用服务 EDAS" [ref=f22e485]
+                      - button "加入收藏" [ref=f22e486]:
+                        - generic [ref=f22e487]: 
+                  - generic [ref=f22e488]:
+                    - generic [ref=f22e489]: 云消息队列
+                    - link "云消息队列 RocketMQ 版 加入收藏" [ref=f22e490] [cursor=pointer]:
+                      - /url: //ons.console.alibabacloud.com
+                      - generic "云消息队列 RocketMQ 版" [ref=f22e491]
+                      - button "加入收藏" [ref=f22e492]:
+                        - generic [ref=f22e493]: 
+                    - link "云消息队列 Kafka 版 加入收藏" [ref=f22e494] [cursor=pointer]:
+                      - /url: //kafka.console.alibabacloud.com
+                      - generic "云消息队列 Kafka 版" [ref=f22e495]
+                      - button "加入收藏" [ref=f22e496]:
+                        - generic [ref=f22e497]: 
+                    - link "云消息队列 RabbitMQ 版 加入收藏" [ref=f22e498] [cursor=pointer]:
+                      - /url: //rabbitmq.console.alibabacloud.com
+                      - generic "云消息队列 RabbitMQ 版" [ref=f22e499]
+                      - button "加入收藏" [ref=f22e500]:
+                        - generic [ref=f22e501]: 
+                    - link "云消息队列 MQTT 版 加入收藏" [ref=f22e502] [cursor=pointer]:
+                      - /url: //mqtt.console.alibabacloud.com
+                      - generic "云消息队列 MQTT 版" [ref=f22e503]
+                      - button "加入收藏" [ref=f22e504]:
+                        - generic [ref=f22e505]: 
+                    - link "轻量消息队列（原 MNS） 加入收藏" [ref=f22e506] [cursor=pointer]:
+                      - /url: //mns.console.alibabacloud.com
+                      - generic "轻量消息队列（原 MNS）" [ref=f22e507]
+                      - button "加入收藏" [ref=f22e508]:
+                        - generic [ref=f22e509]: 
+                  - generic [ref=f22e510]:
+                    - generic [ref=f22e511]: 应用集成
+                    - link "API 网关 加入收藏" [ref=f22e512] [cursor=pointer]:
+                      - /url: //apigateway.console.alibabacloud.com
+                      - generic "API 网关" [ref=f22e513]
+                      - button "加入收藏" [ref=f22e514]:
+                        - generic [ref=f22e515]: 
+                    - link "事件总线 EventBridge 公测中 加入收藏" [ref=f22e516] [cursor=pointer]:
+                      - /url: //eventbridge.console.alibabacloud.com
+                      - generic "事件总线 EventBridge" [ref=f22e517]
+                      - generic [ref=f22e518]: 公测中
+                      - button "加入收藏" [ref=f22e521]:
+                        - generic [ref=f22e522]: 
+                    - link "云原生API网关 加入收藏" [ref=f22e523] [cursor=pointer]:
+                      - /url: //apig.console.alibabacloud.com
+                      - generic "云原生API网关" [ref=f22e524]
+                      - button "加入收藏" [ref=f22e525]:
+                        - generic [ref=f22e526]: 
+                    - link "AI网关 加入收藏" [ref=f22e527] [cursor=pointer]:
+                      - /url: //apig.console.alibabacloud.com/#/ai-gateway-overview
+                      - generic "AI网关" [ref=f22e528]
+                      - button "加入收藏" [ref=f22e529]:
+                        - generic [ref=f22e530]: 
+                  - generic [ref=f22e531]:
+                    - generic [ref=f22e532]: 云原生可观测
+                    - link "性能测试 加入收藏" [ref=f22e533] [cursor=pointer]:
+                      - /url: //ptsnext.console.alibabacloud.com
+                      - generic "性能测试" [ref=f22e534]
+                      - button "加入收藏" [ref=f22e535]:
+                        - generic [ref=f22e536]: 
+                    - link "应用实时监控服务 ARMS 加入收藏" [ref=f22e537] [cursor=pointer]:
+                      - /url: //armsnext.console.alibabacloud.com
+                      - generic "应用实时监控服务 ARMS" [ref=f22e538]
+                      - button "加入收藏" [ref=f22e539]:
+                        - generic [ref=f22e540]: 
+                    - link "可观测链路 OpenTelemetry 版 加入收藏" [ref=f22e541] [cursor=pointer]:
+                      - /url: //trace.console.alibabacloud.com
+                      - generic "可观测链路 OpenTelemetry 版" [ref=f22e542]
+                      - button "加入收藏" [ref=f22e543]:
+                        - generic [ref=f22e544]: 
+                    - link "可观测监控 Prometheus 版 加入收藏" [ref=f22e545] [cursor=pointer]:
+                      - /url: //cloudmonitor.console.alibabacloud.com/prom/instances
+                      - generic "可观测监控 Prometheus 版" [ref=f22e546]
+                      - button "加入收藏" [ref=f22e547]:
+                        - generic [ref=f22e548]: 
+                    - link "可观测可视化 Grafana 版 加入收藏" [ref=f22e549] [cursor=pointer]:
+                      - /url: //armsnext.console.alibabacloud.com/grafana
+                      - generic "可观测可视化 Grafana 版" [ref=f22e550]
+                      - button "加入收藏" [ref=f22e551]:
+                        - generic [ref=f22e552]: 
+                    - link "Agent 观测与优化 AgentLoop 加入收藏" [ref=f22e553] [cursor=pointer]:
+                      - /url: //agentloop.console.alibabacloud.com
+                      - generic "Agent 观测与优化 AgentLoop" [ref=f22e554]
+                      - button "加入收藏" [ref=f22e555]:
+                        - generic [ref=f22e556]: 
+              - generic [ref=f22e557]:
+                - generic [ref=f22e558]: 数据库
+                - generic [ref=f22e559]:
+                  - generic [ref=f22e560]:
+                    - generic [ref=f22e561]: 关系型数据库
+                    - link "云原生数据库 PolarDB 加入收藏" [ref=f22e562] [cursor=pointer]:
+                      - /url: //polardb.console.alibabacloud.com
+                      - generic "云原生数据库 PolarDB" [ref=f22e563]
+                      - button "加入收藏" [ref=f22e564]:
+                        - generic [ref=f22e565]: 
+                    - link "云原生分布式数据库 PolarDB-X 加入收藏" [ref=f22e566] [cursor=pointer]:
+                      - /url: //polardb-x.console.alibabacloud.com
+                      - generic "云原生分布式数据库 PolarDB-X" [ref=f22e567]
+                      - button "加入收藏" [ref=f22e568]:
+                        - generic [ref=f22e569]: 
+                    - link "云数据库 RDS 加入收藏" [ref=f22e570] [cursor=pointer]:
+                      - /url: //rds.console.alibabacloud.com
+                      - generic "云数据库 RDS" [ref=f22e571]
+                      - button "加入收藏" [ref=f22e572]:
+                        - generic [ref=f22e573]: 
+                    - link "云数据库 OceanBase 版 加入收藏" [ref=f22e574] [cursor=pointer]:
+                      - /url: //oceanbase.console.alibabacloud.com
+                      - generic "云数据库 OceanBase 版" [ref=f22e575]
+                      - button "加入收藏" [ref=f22e576]:
+                        - generic [ref=f22e577]: 
+                    - link "阿里云数据库（瑶池） 加入收藏" [ref=f22e578] [cursor=pointer]:
+                      - /url: //apsaradb.console.alibabacloud.com/overview/resource
+                      - generic "阿里云数据库（瑶池）" [ref=f22e579]
+                      - button "加入收藏" [ref=f22e580]:
+                        - generic [ref=f22e581]: 
+                  - generic [ref=f22e582]:
+                    - generic [ref=f22e583]: AI 原生数据库
+                    - link "AI 原生数据库服务 公测中 加入收藏" [ref=f22e584] [cursor=pointer]:
+                      - /url: //aidbs.console.alibabacloud.com
+                      - generic "AI 原生数据库服务" [ref=f22e585]
+                      - generic [ref=f22e586]: 公测中
+                      - button "加入收藏" [ref=f22e589]:
+                        - generic [ref=f22e590]: 
+                  - generic [ref=f22e591]:
+                    - generic [ref=f22e592]: NoSQL 数据库
+                    - link "云数据库 Tair（兼容 Redis） 加入收藏" [ref=f22e593] [cursor=pointer]:
+                      - /url: //kvstore.console.alibabacloud.com
+                      - generic "云数据库 Tair（兼容 Redis）" [ref=f22e594]
+                      - button "加入收藏" [ref=f22e595]:
+                        - generic [ref=f22e596]: 
+                    - link "云原生多模数据库 Lindorm 加入收藏" [ref=f22e597] [cursor=pointer]:
+                      - /url: //lindorm.console.alibabacloud.com
+                      - generic "云原生多模数据库 Lindorm" [ref=f22e598]
+                      - button "加入收藏" [ref=f22e599]:
+                        - generic [ref=f22e600]: 
+                    - link "云数据库 MongoDB 版 加入收藏" [ref=f22e601] [cursor=pointer]:
+                      - /url: //mongodb.console.alibabacloud.com
+                      - generic "云数据库 MongoDB 版" [ref=f22e602]
+                      - button "加入收藏" [ref=f22e603]:
+                        - generic [ref=f22e604]: 
+                    - link "云数据库HBase版 加入收藏" [ref=f22e605] [cursor=pointer]:
+                      - /url: //hbase.console.alibabacloud.com
+                      - generic "云数据库HBase版" [ref=f22e606]
+                      - button "加入收藏" [ref=f22e607]:
+                        - generic [ref=f22e608]: 
+                    - link "时序时空数据库TSDB 加入收藏" [ref=f22e609] [cursor=pointer]:
+                      - /url: //tsdb.console.alibabacloud.com
+                      - generic "时序时空数据库TSDB" [ref=f22e610]
+                      - button "加入收藏" [ref=f22e611]:
+                        - generic [ref=f22e612]: 
+                    - link "云数据库 Memcache 版 加入收藏" [ref=f22e613] [cursor=pointer]:
+                      - /url: //kvstore.console.alibabacloud.com/?instanceType=Memcache
+                      - generic "云数据库 Memcache 版" [ref=f22e614]
+                      - button "加入收藏" [ref=f22e615]:
+                        - generic [ref=f22e616]: 
+                  - generic [ref=f22e617]:
+                    - generic [ref=f22e618]: 数据库平台与服务
+                    - link "云数据库专属集群 加入收藏" [ref=f22e619] [cursor=pointer]:
+                      - /url: //cddc.console.alibabacloud.com
+                      - generic "云数据库专属集群" [ref=f22e620]
+                      - button "加入收藏" [ref=f22e621]:
+                        - generic [ref=f22e622]: 
+                  - generic [ref=f22e623]:
+                    - generic [ref=f22e624]: 数据仓库
+                    - link "云原生数据仓库AnalyticDB MySQL版 加入收藏" [ref=f22e625] [cursor=pointer]:
+                      - /url: //adb.console.alibabacloud.com
+                      - generic "云原生数据仓库AnalyticDB MySQL版" [ref=f22e626]
+                      - button "加入收藏" [ref=f22e627]:
+                        - generic [ref=f22e628]: 
+                    - link "云原生数据仓库 AnalyticDB PostgreSQL版 加入收藏" [ref=f22e629] [cursor=pointer]:
+                      - /url: //gpdb.console.alibabacloud.com
+                      - generic "云原生数据仓库 AnalyticDB PostgreSQL版" [ref=f22e630]
+                      - button "加入收藏" [ref=f22e631]:
+                        - generic [ref=f22e632]: 
+                    - link "云数据库 ClickHouse 加入收藏" [ref=f22e633] [cursor=pointer]:
+                      - /url: //clickhouse.console.alibabacloud.com
+                      - generic "云数据库 ClickHouse" [ref=f22e634]
+                      - button "加入收藏" [ref=f22e635]:
+                        - generic [ref=f22e636]: 
+                    - link "云数据库 SelectDB 版 公测中 加入收藏" [ref=f22e637] [cursor=pointer]:
+                      - /url: //selectdb.console.alibabacloud.com
+                      - generic "云数据库 SelectDB 版" [ref=f22e638]
+                      - generic [ref=f22e639]: 公测中
+                      - button "加入收藏" [ref=f22e642]:
+                        - generic [ref=f22e643]: 
+                  - generic [ref=f22e644]:
+                    - generic [ref=f22e645]: 数据库管理工具
+                    - link "数据传输服务 DTS 加入收藏" [ref=f22e646] [cursor=pointer]:
+                      - /url: //dts.alibabacloud.com
+                      - generic "数据传输服务 DTS" [ref=f22e647]
+                      - button "加入收藏" [ref=f22e648]:
+                        - generic [ref=f22e649]: 
+                    - link "数据管理 DMS 加入收藏" [ref=f22e650] [cursor=pointer]:
+                      - /url: //dms.alibabacloud.com
+                      - generic "数据管理 DMS" [ref=f22e651]
+                      - button "加入收藏" [ref=f22e652]:
+                        - generic [ref=f22e653]: 
+                    - link "数据库备份 加入收藏" [ref=f22e654] [cursor=pointer]:
+                      - /url: //dbs-ap-southeast-1.console.alibabacloud.com
+                      - generic "数据库备份" [ref=f22e655]
+                      - button "加入收藏" [ref=f22e656]:
+                        - generic [ref=f22e657]: 
+                    - link "数据库自治服务 DAS 加入收藏" [ref=f22e658] [cursor=pointer]:
+                      - /url: //hdm.console.alibabacloud.com
+                      - generic "数据库自治服务 DAS" [ref=f22e659]
+                      - button "加入收藏" [ref=f22e660]:
+                        - generic [ref=f22e661]: 
+              - generic [ref=f22e662]:
+                - generic [ref=f22e663]: 大数据计算
+                - generic [ref=f22e664]:
+                  - generic [ref=f22e665]:
+                    - generic [ref=f22e666]: 数据计算与分析
+                    - link "云原生大数据计算服务 MaxCompute 加入收藏" [ref=f22e667] [cursor=pointer]:
+                      - /url: //maxcompute.console.alibabacloud.com
+                      - generic "云原生大数据计算服务 MaxCompute" [ref=f22e668]
+                      - button "加入收藏" [ref=f22e669]:
+                        - generic [ref=f22e670]: 
+                    - link "实时数仓 Hologres 加入收藏" [ref=f22e671] [cursor=pointer]:
+                      - /url: //hologram.console.alibabacloud.com
+                      - generic "实时数仓 Hologres" [ref=f22e672]
+                      - button "加入收藏" [ref=f22e673]:
+                        - generic [ref=f22e674]: 
+                    - link "检索分析服务 Elasticsearch 版 加入收藏" [ref=f22e675] [cursor=pointer]:
+                      - /url: //elasticsearch.console.alibabacloud.com
+                      - generic "检索分析服务 Elasticsearch 版" [ref=f22e676]
+                      - button "加入收藏" [ref=f22e677]:
+                        - generic [ref=f22e678]: 
+                    - link "实时计算 Flink 版 加入收藏" [ref=f22e679] [cursor=pointer]:
+                      - /url: //realtime-compute.console.alibabacloud.com
+                      - generic "实时计算 Flink 版" [ref=f22e680]
+                      - button "加入收藏" [ref=f22e681]:
+                        - generic [ref=f22e682]: 
+                    - link "向量检索服务 Milvus 版 公测中 加入收藏" [ref=f22e683] [cursor=pointer]:
+                      - /url: //milvus.console.alibabacloud.com
+                      - generic "向量检索服务 Milvus 版" [ref=f22e684]
+                      - generic [ref=f22e685]: 公测中
+                      - button "加入收藏" [ref=f22e688]:
+                        - generic [ref=f22e689]: 
+                  - generic [ref=f22e690]:
+                    - generic [ref=f22e691]: 数据湖
+                    - link "开源大数据平台 E-MapReduce 加入收藏" [ref=f22e692] [cursor=pointer]:
+                      - /url: //emr.console.alibabacloud.com
+                      - generic "开源大数据平台 E-MapReduce" [ref=f22e693]
+                      - button "加入收藏" [ref=f22e694]:
+                        - generic [ref=f22e695]: 
+                    - link "数据湖构建 Data Lake Formation 加入收藏" [ref=f22e696] [cursor=pointer]:
+                      - /url: //dlf-next.console.alibabacloud.com
+                      - generic "数据湖构建 Data Lake Formation" [ref=f22e697]
+                      - button "加入收藏" [ref=f22e698]:
+                        - generic [ref=f22e699]: 
+                  - generic [ref=f22e700]:
+                    - generic [ref=f22e701]: 数据应用与可视化
+                    - link "智能商业分析 Quick BI 加入收藏" [ref=f22e702] [cursor=pointer]:
+                      - /url: //bi-ap-southeast-1.alibabacloud.com/console-entry.htm
+                      - generic "智能商业分析 Quick BI" [ref=f22e703]
+                      - button "加入收藏" [ref=f22e704]:
+                        - generic [ref=f22e705]: 
+                    - link "DataV 数据可视化 加入收藏" [ref=f22e706] [cursor=pointer]:
+                      - /url: //datav.alibabacloud.com
+                      - generic "DataV 数据可视化" [ref=f22e707]
+                      - button "加入收藏" [ref=f22e708]:
+                        - generic [ref=f22e709]: 
+                    - link "全域采集与增长分析 Quick Tracking 公测中 加入收藏" [ref=f22e710] [cursor=pointer]:
+                      - /url: //quicktracking.console.alibabacloud.com
+                      - generic "全域采集与增长分析 Quick Tracking" [ref=f22e711]
+                      - generic [ref=f22e712]: 公测中
+                      - button "加入收藏" [ref=f22e715]:
+                        - generic [ref=f22e716]: 
+                  - generic [ref=f22e717]:
+                    - generic [ref=f22e718]: 数据开发与管理
+                    - link "大数据开发治理平台 DataWorks 加入收藏" [ref=f22e719] [cursor=pointer]:
+                      - /url: //dataworks.console.alibabacloud.com
+                      - generic "大数据开发治理平台 DataWorks" [ref=f22e720]
+                      - button "加入收藏" [ref=f22e721]:
+                        - generic [ref=f22e722]: 
+                    - link "数据总线 DataHub 公测中 加入收藏" [ref=f22e723] [cursor=pointer]:
+                      - /url: //dhs.console.alibabacloud.com
+                      - generic "数据总线 DataHub" [ref=f22e724]
+                      - generic [ref=f22e725]: 公测中
+                      - button "加入收藏" [ref=f22e728]:
+                        - generic [ref=f22e729]: 
+              - generic [ref=f22e730]:
+                - generic [ref=f22e731]: 媒体服务
+                - generic [ref=f22e732]:
+                  - generic [ref=f22e733]:
+                    - generic [ref=f22e734]: 视频服务
+                    - link "视频点播 加入收藏" [ref=f22e735] [cursor=pointer]:
+                      - /url: //vod.console.alibabacloud.com
+                      - generic "视频点播" [ref=f22e736]
+                      - button "加入收藏" [ref=f22e737]:
+                        - generic [ref=f22e738]: 
+                    - link "视频直播 加入收藏" [ref=f22e739] [cursor=pointer]:
+                      - /url: //live.console.alibabacloud.com
+                      - generic "视频直播" [ref=f22e740]
+                      - button "加入收藏" [ref=f22e741]:
+                        - generic [ref=f22e742]: 
+                  - generic [ref=f22e743]:
+                    - generic [ref=f22e744]: 媒体处理与内容生产
+                    - link "媒体处理 加入收藏" [ref=f22e745] [cursor=pointer]:
+                      - /url: //mps.console.alibabacloud.com
+                      - generic "媒体处理" [ref=f22e746]
+                      - button "加入收藏" [ref=f22e747]:
+                        - generic [ref=f22e748]: 
+                    - link "智能媒体服务 公测中 加入收藏" [ref=f22e749] [cursor=pointer]:
+                      - /url: //ims.console.alibabacloud.com
+                      - generic "智能媒体服务" [ref=f22e750]
+                      - generic [ref=f22e751]: 公测中
+                      - button "加入收藏" [ref=f22e754]:
+                        - generic [ref=f22e755]: 
+              - generic [ref=f22e756]:
+                - generic [ref=f22e757]: 企业服务与云通信
+                - generic [ref=f22e758]:
+                  - generic [ref=f22e759]:
+                    - generic [ref=f22e760]: 企业云服务
+                    - link "移动研发平台 EMAS 公测中 加入收藏" [ref=f22e761] [cursor=pointer]:
+                      - /url: //emas.console.alibabacloud.com
+                      - generic "移动研发平台 EMAS" [ref=f22e762]
+                      - generic [ref=f22e763]: 公测中
+                      - button "加入收藏" [ref=f22e766]:
+                        - generic [ref=f22e767]: 
+                    - link "云行情 加入收藏" [ref=f22e768] [cursor=pointer]:
+                      - /url: //assetservice.console.alibabacloud.com/commodity
+                      - generic "云行情" [ref=f22e769]
+                      - button "加入收藏" [ref=f22e770]:
+                        - generic [ref=f22e771]: 
+                    - link "Salesforce on Alibaba Cloud 公测中 加入收藏" [ref=f22e772] [cursor=pointer]:
+                      - /url: //salesforce.console.alibabacloud.com
+                      - generic "Salesforce on Alibaba Cloud" [ref=f22e773]
+                      - generic [ref=f22e774]: 公测中
+                      - button "加入收藏" [ref=f22e777]:
+                        - generic [ref=f22e778]: 
+                    - link "可信金融引擎 加入收藏" [ref=f22e779] [cursor=pointer]:
+                      - /url: //tfe.console.alibabacloud.com
+                      - generic "可信金融引擎" [ref=f22e780]
+                      - button "加入收藏" [ref=f22e781]:
+                        - generic [ref=f22e782]: 
+                  - generic [ref=f22e783]:
+                    - generic [ref=f22e784]: 企业基础服务
+                    - link "ICP 备案 加入收藏" [ref=f22e785] [cursor=pointer]:
+                      - /url: //bsn.console.alibabacloud.com
+                      - generic "ICP 备案" [ref=f22e786]
+                      - button "加入收藏" [ref=f22e787]:
+                        - generic [ref=f22e788]: 
+                  - generic [ref=f22e789]:
+                    - generic [ref=f22e790]: 企业办公协同
+                    - link "阿里邮箱 加入收藏" [ref=f22e791] [cursor=pointer]:
+                      - /url: //alimail.console.alibabacloud.com
+                      - generic "阿里邮箱" [ref=f22e792]
+                      - button "加入收藏" [ref=f22e793]:
+                        - generic [ref=f22e794]: 
+                    - link "邮件推送 加入收藏" [ref=f22e795] [cursor=pointer]:
+                      - /url: //dm.console.alibabacloud.com
+                      - generic "邮件推送" [ref=f22e796]
+                      - button "加入收藏" [ref=f22e797]:
+                        - generic [ref=f22e798]: 
+                    - link "宜搭 公测中 加入收藏" [ref=f22e799] [cursor=pointer]:
+                      - /url: //yida.console.alibabacloud.com
+                      - generic "宜搭" [ref=f22e800]
+                      - generic [ref=f22e801]: 公测中
+                      - button "加入收藏" [ref=f22e804]:
+                        - generic [ref=f22e805]: 
+                    - link "DingTalk 加入收藏" [ref=f22e806] [cursor=pointer]:
+                      - /url: //dingtalk.console.alibabacloud.com
+                      - generic "DingTalk" [ref=f22e807]
+                      - button "加入收藏" [ref=f22e808]:
+                        - generic [ref=f22e809]: 
+                  - generic [ref=f22e810]:
+                    - generic [ref=f22e811]: 云通信
+                    - link "语音服务 加入收藏" [ref=f22e812] [cursor=pointer]:
+                      - /url: //vms.console.alibabacloud.com
+                      - generic "语音服务" [ref=f22e813]
+                      - button "加入收藏" [ref=f22e814]:
+                        - generic [ref=f22e815]: 
+                    - link "短信服务 公测中 加入收藏" [ref=f22e816] [cursor=pointer]:
+                      - /url: //sms.console.alibabacloud.com
+                      - generic "短信服务" [ref=f22e817]
+                      - generic [ref=f22e818]: 公测中
+                      - button "加入收藏" [ref=f22e821]:
+                        - generic [ref=f22e822]: 
+                    - link "Chat App 消息服务 加入收藏" [ref=f22e823] [cursor=pointer]:
+                      - /url: //chatapp.console.alibabacloud.com
+                      - generic "Chat App 消息服务" [ref=f22e824]
+                      - button "加入收藏" [ref=f22e825]:
+                        - generic [ref=f22e826]: 
+              - generic [ref=f22e827]:
+                - generic [ref=f22e828]: 域名与网站
+                - generic [ref=f22e830]:
+                  - generic [ref=f22e831]: 域名与备案服务
+                  - link "域名与网站 加入收藏" [ref=f22e832] [cursor=pointer]:
+                    - /url: //dc.console.alibabacloud.com
+                    - generic "域名与网站" [ref=f22e833]
+                    - button "加入收藏" [ref=f22e834]:
+                      - generic [ref=f22e835]: 
+                  - link "云解析DNS 加入收藏" [ref=f22e836] [cursor=pointer]:
+                    - /url: //dnsnext.console.alibabacloud.com
+                    - generic "云解析DNS" [ref=f22e837]
+                    - button "加入收藏" [ref=f22e838]:
+                      - generic [ref=f22e839]: 
+              - generic [ref=f22e840]:
+                - generic [ref=f22e841]: 终端用户计算
+                - generic [ref=f22e843]:
+                  - generic [ref=f22e844]: 无影
+                  - link "无影云电脑企业版 加入收藏" [ref=f22e845] [cursor=pointer]:
+                    - /url: //eds.console.alibabacloud.com
+                    - generic "无影云电脑企业版" [ref=f22e846]
+                    - button "加入收藏" [ref=f22e847]:
+                      - generic [ref=f22e848]: 
+                  - link "无影云手机 公测中 加入收藏" [ref=f22e849] [cursor=pointer]:
+                    - /url: //acp.console.alibabacloud.com
+                    - generic "无影云手机" [ref=f22e850]
+                    - generic [ref=f22e851]: 公测中
+                    - button "加入收藏" [ref=f22e854]:
+                      - generic [ref=f22e855]: 
+                  - link "无影云应用 加入收藏" [ref=f22e856] [cursor=pointer]:
+                    - /url: //appstreaming.console.alibabacloud.com
+                    - generic "无影云应用" [ref=f22e857]
+                    - button "加入收藏" [ref=f22e858]:
+                      - generic [ref=f22e859]: 
+              - generic [ref=f22e860]:
+                - generic [ref=f22e861]: 物联网
+                - generic [ref=f22e863]:
+                  - generic [ref=f22e864]: 物联网云服务
+                  - link "物联网平台 加入收藏" [ref=f22e865] [cursor=pointer]:
+                    - /url: //iot.console.alibabacloud.com
+                    - generic "物联网平台" [ref=f22e866]
+                    - button "加入收藏" [ref=f22e867]:
+                      - generic [ref=f22e868]: 
+              - generic [ref=f22e869]:
+                - generic [ref=f22e870]: 开发工具
+                - generic [ref=f22e871]:
+                  - generic [ref=f22e872]:
+                    - generic [ref=f22e873]: API 与工具
+                    - link "资源编排 加入收藏" [ref=f22e874] [cursor=pointer]:
+                      - /url: //ros.console.alibabacloud.com
+                      - generic "资源编排" [ref=f22e875]
+                      - button "加入收藏" [ref=f22e876]:
+                        - generic [ref=f22e877]: 
+                    - link "移动开发平台 mPaaS 加入收藏" [ref=f22e878] [cursor=pointer]:
+                      - /url: //mpaas.console.alibabacloud.com
+                      - generic "移动开发平台 mPaaS" [ref=f22e879]
+                      - button "加入收藏" [ref=f22e880]:
+                        - generic [ref=f22e881]: 
+                    - link "超级 App 业务应用平台 加入收藏" [ref=f22e882] [cursor=pointer]:
+                      - /url: //superapp.console.alibabacloud.com
+                      - generic "超级 App 业务应用平台" [ref=f22e883]
+                      - button "加入收藏" [ref=f22e884]:
+                        - generic [ref=f22e885]: 
+                  - generic [ref=f22e886]:
+                    - generic [ref=f22e887]: 云效DevOps
+                    - link "云效 加入收藏" [ref=f22e888] [cursor=pointer]:
+                      - /url: //devops.console.alibabacloud.com
+                      - generic "云效" [ref=f22e889]
+                      - button "加入收藏" [ref=f22e890]:
+                        - generic [ref=f22e891]: 
+              - generic [ref=f22e892]:
+                - generic [ref=f22e893]: 迁移与运维管理
+                - generic [ref=f22e894]:
+                  - generic [ref=f22e895]:
+                    - generic [ref=f22e896]: 运维与监控
+                    - link "云监控 加入收藏" [ref=f22e897] [cursor=pointer]:
+                      - /url: //cloudmonitor.console.alibabacloud.com
+                      - generic "云监控" [ref=f22e898]
+                      - button "加入收藏" [ref=f22e899]:
+                        - generic [ref=f22e900]: 
+                    - link "智能顾问 公测中 加入收藏" [ref=f22e901] [cursor=pointer]:
+                      - /url: //advisor.console.alibabacloud.com
+                      - generic "智能顾问" [ref=f22e902]
+                      - generic [ref=f22e903]: 公测中
+                      - button "加入收藏" [ref=f22e906]:
+                        - generic [ref=f22e907]: 
+                    - link "系统运维管理 OOS 加入收藏" [ref=f22e908] [cursor=pointer]:
+                      - /url: //oos.console.alibabacloud.com
+                      - generic "系统运维管理 OOS" [ref=f22e909]
+                      - button "加入收藏" [ref=f22e910]:
+                        - generic [ref=f22e911]: 
+                    - link "全域智能运维平台 STAROps 公测中 加入收藏" [ref=f22e912] [cursor=pointer]:
+                      - /url: //starops.console.alibabacloud.com
+                      - generic "全域智能运维平台 STAROps" [ref=f22e913]
+                      - generic [ref=f22e914]: 公测中
+                      - button "加入收藏" [ref=f22e917]:
+                        - generic [ref=f22e918]: 
+                  - generic [ref=f22e919]:
+                    - generic [ref=f22e920]: 云管理
+                    - link "访问控制 RAM 加入收藏" [ref=f22e921] [cursor=pointer]:
+                      - /url: //ram.console.alibabacloud.com
+                      - generic "访问控制 RAM" [ref=f22e922]
+                      - button "加入收藏" [ref=f22e923]:
+                        - generic [ref=f22e924]: 
+                    - link "操作审计 加入收藏" [ref=f22e925] [cursor=pointer]:
+                      - /url: //actiontrail.console.alibabacloud.com
+                      - generic "操作审计" [ref=f22e926]
+                      - button "加入收藏" [ref=f22e927]:
+                        - generic [ref=f22e928]: 
+                    - link "资源管理 加入收藏" [ref=f22e929] [cursor=pointer]:
+                      - /url: //resourcemanager.console.alibabacloud.com
+                      - generic "资源管理" [ref=f22e930]
+                      - button "加入收藏" [ref=f22e931]:
+                        - generic [ref=f22e932]: 
+                    - link "配置审计 公测中 加入收藏" [ref=f22e933] [cursor=pointer]:
+                      - /url: //config.console.alibabacloud.com
+                      - generic "配置审计" [ref=f22e934]
+                      - generic [ref=f22e935]: 公测中
+                      - button "加入收藏" [ref=f22e938]:
+                        - generic [ref=f22e939]: 
+                    - link "配额中心 加入收藏" [ref=f22e940] [cursor=pointer]:
+                      - /url: //quotas.console.alibabacloud.com
+                      - generic "配额中心" [ref=f22e941]
+                      - button "加入收藏" [ref=f22e942]:
+                        - generic [ref=f22e943]: 
+                    - link "云速搭 加入收藏" [ref=f22e944] [cursor=pointer]:
+                      - /url: //bpstudio.console.alibabacloud.com
+                      - generic "云速搭" [ref=f22e945]
+                      - button "加入收藏" [ref=f22e946]:
+                        - generic [ref=f22e947]: 
+                    - link "云 SSO 加入收藏" [ref=f22e948] [cursor=pointer]:
+                      - /url: //cloudsso.console.alibabacloud.com
+                      - generic "云 SSO" [ref=f22e949]
+                      - button "加入收藏" [ref=f22e950]:
+                        - generic [ref=f22e951]: 
+                    - link "云治理中心 加入收藏" [ref=f22e952] [cursor=pointer]:
+                      - /url: //governance.console.alibabacloud.com
+                      - generic "云治理中心" [ref=f22e953]
+                      - button "加入收藏" [ref=f22e954]:
+                        - generic [ref=f22e955]: 
+                    - link "服务目录 加入收藏" [ref=f22e956] [cursor=pointer]:
+                      - /url: //servicecatalog.console.alibabacloud.com
+                      - generic "服务目录" [ref=f22e957]
+                      - button "加入收藏" [ref=f22e958]:
+                        - generic [ref=f22e959]: 
+                  - generic [ref=f22e960]:
+                    - generic [ref=f22e961]: 备份与迁移
+                    - link "服务器迁移中心 加入收藏" [ref=f22e962] [cursor=pointer]:
+                      - /url: //smc.console.alibabacloud.com
+                      - generic "服务器迁移中心" [ref=f22e963]
+                      - button "加入收藏" [ref=f22e964]:
+                        - generic [ref=f22e965]: 
+                    - link "云迁移中心 加入收藏" [ref=f22e966] [cursor=pointer]:
+                      - /url: //apds.console.alibabacloud.com/ap-southeast-1/cmh
+                      - generic "云迁移中心" [ref=f22e967]
+                      - button "加入收藏" [ref=f22e968]:
+                        - generic [ref=f22e969]: 
+              - generic [ref=f22e970]:
+                - generic [ref=f22e971]: 云市场
+                - link "云市场 加入收藏" [ref=f22e972] [cursor=pointer]:
+                  - /url: //market.console.alibabacloud.com
+                  - generic "云市场" [ref=f22e973]
+                  - button "加入收藏" [ref=f22e974]:
+                    - generic [ref=f22e975]: 
+          - button "收起产品面板" [ref=f22e977] [cursor=pointer]:
+            - generic [ref=f22e978]: 
+        - button "收起产品面板" [ref=f22e979]
+      - text:       
+      - generic [ref=f22e980]:
+        - button "展开产品面板" [ref=f22e982]:
+          - button [ref=f22e983] [cursor=pointer]
+        - link "前往官网" [ref=f22e987] [cursor=pointer]:
+          - /url: //www.alibabacloud.com
+        - generic [ref=f22e996]:
+          - link "前往控制台首页" [ref=f22e997] [cursor=pointer]:
+            - /url: //home.console.alibabacloud.com
+            - generic [ref=f22e998]: 
+          - button [ref=f22e1003]:
+            - button "账号全部资源" [disabled] [ref=f22e1004]:
+              - generic [ref=f22e1005]:
+                - generic [ref=f22e1006]: 
+                - text: 
+          - button [ref=f22e1011]:
+            - button "美国（弗吉尼亚）" [disabled] [ref=f22e1012]:
+              - generic [ref=f22e1013]:
+                - generic [ref=f22e1014]: 
+                - text: 
+        - generic [ref=f22e1016]:
+          - button [ref=f22e1019]:
+            - textbox "搜索..." [ref=f22e1030]
+          - navigation [ref=f22e1031]:
+            - button [ref=f22e1034]:
+              - link "费用" [ref=f22e1035] [cursor=pointer]:
+                - /url: //usercenter2-intl.console.alibabacloud.com
+            - button [ref=f22e1038]:
+              - link "备案" [ref=f22e1039] [cursor=pointer]:
+                - /url: //www.alibabacloud.com/icp
+            - button [ref=f22e1042]:
+              - button "企业" [ref=f22e1043] [cursor=pointer]
+            - button [ref=f22e1046]:
+              - link "支持" [ref=f22e1047] [cursor=pointer]:
+                - /url: //www.alibabacloud.com/help
+            - button [ref=f22e1050]:
+              - link "工单" [ref=f22e1051] [cursor=pointer]:
+                - /url: //smartservice.console.alibabacloud.com/service/list
+            - button "" [ref=f22e1055] [cursor=pointer]
+            - button [ref=f22e1060]:
+              - link "" [ref=f22e1061] [cursor=pointer]:
+                - /url: //notifications-intl.console.alibabacloud.com/#/innerMsg/unread/0
+            - link "" [ref=f22e1068] [cursor=pointer]:
+              - /url: //www.alibabacloud.com/help/product/25365.html
+            - link [ref=f22e1074] [cursor=pointer]:
+              - /url: //www.alibabacloud.com/ai-assistant/?options=%7B%22displayMode%22%3A%22side%22%7D&_p_lc=1
+            - button [ref=f22e1083]:
+              - button "" [ref=f22e1084] [cursor=pointer]
+            - text:        
+            - generic [ref=f22e1091] [cursor=pointer]:
+              - generic [ref=f22e1092]:
+                - generic "7mml*****@fjmjy.com" [ref=f22e1093]
+                - generic [ref=f22e1094]: 主账号
+              - img "avatar" [ref=f22e1095]
+      - complementary [ref=f22e1096]:
+        - generic [ref=f22e1097]:
+          - generic [ref=f22e1098]:
+            - button "快速查询 ECS 资源、文档、API 等信息，一键唤起云资源管理操作。" [ref=f22e1099] [cursor=pointer]
+            - superscript: "1"
+          - button "异步任务" [ref=f22e1104] [cursor=pointer]:
+            - img "task-line" [ref=f22e1106]
+          - button "帮助文档" [ref=f22e1120] [cursor=pointer]
+        - generic [ref=f22e1123]:
+          - separator [ref=f22e1124]
+          - button "偏好设置" [ref=f22e1126] [cursor=pointer]:
+            - generic [ref=f22e1127]: 
+          - button "提交您的宝贵建议" [ref=f22e1129] [cursor=pointer]:
+            - generic [ref=f22e1130]: 
+        - button "隐藏侧边栏" [ref=f22e1134] [cursor=pointer]:
+          - generic [ref=f22e1135]: 
+  - generic [ref=f22e1137]:
+    - generic [ref=f22e1140]:
+      - heading "云服务器 ECS search" [level=2] [ref=f22e1142]:
+        - generic [ref=f22e1144]:
+          - generic [ref=f22e1145]: 云服务器 ECS
+          - button "search" [ref=f22e1147] [cursor=pointer]:
+            - img [ref=f22e1148]: ⌕
+      - list [ref=f22e1150]:
+        - link [ref=f22e1151] [cursor=pointer]:
+          - /url: /home
+          - menuitem "概览" [ref=f22e1152]
+        - link [ref=f22e1156] [cursor=pointer]:
+          - /url: /events/scheduledMaintenanceEvent/server
+          - menuitem "事件" [ref=f22e1157]
+        - link [ref=f22e1163] [cursor=pointer]:
+          - /url: /tags
+          - menuitem "标签" [ref=f22e1164]
+        - link [ref=f22e1168] [cursor=pointer]:
+          - /url: /troubleshooting
+          - menuitem "诊断" [ref=f22e1169]
+          - separator [ref=f22e1173]
+        - link:
+          - /url: /agent
+        - generic [ref=f22e1174]:
+          - menuitem "我的常用" [ref=f22e1175] [cursor=pointer]:
+            - img [ref=f22e1179]: ⋮
+          - separator [ref=f22e1180]
+        - generic [ref=f22e1181]:
+          - text: ↗
+          - menuitem "实例与镜像" [ref=f22e1182] [cursor=pointer]:
+            - img [ref=f22e1185]: ⋮
+          - list [ref=f22e1186]:
+            - link [ref=f22e1187] [cursor=pointer]:
+              - /url: /server/region
+              - menuitem "实例" [ref=f22e1188]
+            - link [ref=f22e1192] [cursor=pointer]:
+              - /url: /image/region
+              - menuitem "镜像" [ref=f22e1193]
+          - separator [ref=f22e1197]
+        - generic [ref=f22e1198]:
+          - menuitem "网络与安全" [ref=f22e1199] [cursor=pointer]:
+            - img [ref=f22e1202]: ⋮
+          - list [ref=f22e1203]:
+            - link [ref=f22e1204] [cursor=pointer]:
+              - /url: /securityGroup/region
+              - menuitem "安全组" [ref=f22e1205]
+            - link [ref=f22e1209] [cursor=pointer]:
+              - /url: /networkInterfaces/region
+              - menuitem "弹性网卡" [ref=f22e1210]
+            - link [ref=f22e1214] [cursor=pointer]:
+              - /url: /keyPair/region
+              - menuitem "密钥对" [ref=f22e1215]
+          - separator [ref=f22e1219]
+        - generic [ref=f22e1220]:
+          - text: ↗
+          - menuitem "存储与快照" [ref=f22e1221] [cursor=pointer]:
+            - img [ref=f22e1224]: ⋮
+          - list [ref=f22e1225]:
+            - link [ref=f22e1226] [cursor=pointer]:
+              - /url: /disk
+              - menuitem "块存储" [ref=f22e1227]
+            - link [ref=f22e1231] [cursor=pointer]:
+              - /url: /snapshot
+              - menuitem "快照" [ref=f22e1232]
+            - link [ref=f22e1236] [cursor=pointer]:
+              - /url: /fileBackup
+              - menuitem "文件备份" [ref=f22e1237]
+          - separator [ref=f22e1241]
+        - generic [ref=f22e1242]:
+          - text: ↗
+          - menuitem "部署与弹性" [ref=f22e1243] [cursor=pointer]:
+            - img [ref=f22e1246]: ⋮
+          - list [ref=f22e1247]:
+            - link "弹性伸缩" [ref=f22e1248] [cursor=pointer]:
+              - /url: https://ess.console.alibabacloud.com
+              - menuitem "弹性伸缩" [ref=f22e1249]:
+                - generic [ref=f22e1250]:
+                  - generic [ref=f22e1251]: 弹性伸缩
+                  - img "external-link" [ref=f22e1254]: ↗
+            - link [ref=f22e1255] [cursor=pointer]:
+              - /url: /savingPlan
+              - menuitem "节省计划" [ref=f22e1256]
+            - link:
+              - /url: /spotAdvisor
+          - separator [ref=f22e1260]
+        - generic [ref=f22e1261]:
+          - menuitem "运维与监控" [ref=f22e1262] [cursor=pointer]:
+            - img [ref=f22e1265]: ⋮
+          - list [ref=f22e1266]:
+            - link [ref=f22e1267] [cursor=pointer]:
+              - /url: /cloud-assistant
+              - menuitem "云助手" [ref=f22e1268]
+            - link [ref=f22e1272] [cursor=pointer]:
+              - /url: /app
+              - menuitem "应用管理" [ref=f22e1273]
+            - link "系统运维管理 OOS" [ref=f22e1277] [cursor=pointer]:
+              - /url: https://oos.console.alibabacloud.com
+              - menuitem "系统运维管理 OOS" [ref=f22e1278]:
+                - generic [ref=f22e1279]:
+                  - generic [ref=f22e1280]: 系统运维管理 OOS
+                  - img "external-link" [ref=f22e1283]: ↗
+            - link [ref=f22e1284] [cursor=pointer]:
+              - /url: /troubleshooting
+              - menuitem "诊断" [ref=f22e1285]
+          - separator [ref=f22e1289]
+        - link:
+          - /url: /product/recommend
+      - button [ref=f22e1294] [cursor=pointer]:
+        - img "comment-dots" [ref=f22e1297]: 
+    - img "angle-left" [ref=f22e1300] [cursor=pointer]: 〈
+    - generic [ref=f22e1302]:
+      - navigation [ref=f22e1305]:
+        - list [ref=f22e1306]:
+          - listitem [ref=f22e1307]:
+            - link "云服务器 ECS" [ref=f22e1309] [cursor=pointer]:
+              - /url: /
+            - text: /
+          - listitem [ref=f22e1310]:
+            - link "实例" [ref=f22e1312] [cursor=pointer]:
+              - /url: /server
+      - generic [ref=f22e1314]:
+        - img "arrow-left" [ref=f22e1316] [cursor=pointer]: ←
+        - heading "-" [level=3] [ref=f22e1317]
+      - tablist [ref=f22e1328]:
+        - generic [ref=f22e1330]:
+          - tab "实例详情" [ref=f22e1332] [cursor=pointer]
+          - tab "监控" [ref=f22e1334] [cursor=pointer]
+          - tab "安全组" [ref=f22e1336] [cursor=pointer]
+          - tab "块存储" [ref=f22e1338] [cursor=pointer]
+          - tab "备份" [ref=f22e1340] [cursor=pointer]
+          - tab "弹性网卡" [ref=f22e1342] [cursor=pointer]
+          - tab "远程命令 / 文件" [ref=f22e1344] [cursor=pointer]
+          - tab "操作记录" [ref=f22e1346] [cursor=pointer]
+          - tab "健康诊断" [ref=f22e1348] [cursor=pointer]
+          - tab "安全防护" [ref=f22e1350] [cursor=pointer]
+        - button [ref=f22e1355] [cursor=pointer]
+  - iframe [ref=f22e1359]:
+    
+  - iframe [ref=f22e1360]:
+    
+  - iframe [ref=f22e1361]:
+    
+  - iframe [ref=f22e1362]:
+    
+  - generic [ref=f22e1364]:
+    - dialog:
+      - generic [ref=f22e1365]:
+        - generic [ref=f22e1368]:
+          - generic [ref=f22e1369]:
+            - img "remove-circle-fill" [ref=f22e1370]: 
+            - text: 错误
+          - generic [ref=f22e1371]: 当前指定的实例不存在，即将返回实例列表。
+        - button "关闭" [ref=f22e1374] [cursor=pointer]
+  - iframe [ref=f22e1376]:
+    

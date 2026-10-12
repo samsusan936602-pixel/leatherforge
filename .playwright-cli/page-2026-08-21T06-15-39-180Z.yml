@@ -1,0 +1,357 @@
+- generic [active] [ref=f29e1]:
+  - link "跳转至主内容" [ref=f29e2] [cursor=pointer]:
+    - /url: "#app"
+  - generic [ref=f29e17]:
+    - generic [ref=f29e20]:
+      - heading "云服务器 ECS search" [level=2] [ref=f29e22]:
+        - generic [ref=f29e24]:
+          - generic [ref=f29e25]: 云服务器 ECS
+          - button "search" [ref=f29e27] [cursor=pointer]:
+            - img [ref=f29e28]: ⌕
+      - list [ref=f29e30]:
+        - link [ref=f29e31] [cursor=pointer]:
+          - /url: /home
+          - menuitem "概览" [ref=f29e32]
+        - link [ref=f29e36] [cursor=pointer]:
+          - /url: /events/scheduledMaintenanceEvent/server
+          - menuitem "事件" [ref=f29e37]
+        - link [ref=f29e43] [cursor=pointer]:
+          - /url: /tags
+          - menuitem "标签" [ref=f29e44]
+        - link [ref=f29e48] [cursor=pointer]:
+          - /url: /troubleshooting
+          - menuitem "诊断" [ref=f29e49]
+          - separator [ref=f29e53]
+        - link:
+          - /url: /agent
+        - generic [ref=f29e54]:
+          - menuitem "我的常用" [ref=f29e55] [cursor=pointer]:
+            - img [ref=f29e59]: ⋮
+          - separator [ref=f29e60]
+        - generic [ref=f29e61]:
+          - text: ↗
+          - menuitem "实例与镜像" [ref=f29e62] [cursor=pointer]:
+            - img [ref=f29e65]: ⋮
+          - list [ref=f29e66]:
+            - link [ref=f29e67] [cursor=pointer]:
+              - /url: /server/region
+              - menuitem "实例" [ref=f29e68]
+            - link [ref=f29e72] [cursor=pointer]:
+              - /url: /image/region
+              - menuitem "镜像" [ref=f29e73]
+          - separator [ref=f29e77]
+        - generic [ref=f29e78]:
+          - menuitem "网络与安全" [ref=f29e79] [cursor=pointer]:
+            - img [ref=f29e82]: ⋮
+          - list [ref=f29e83]:
+            - link [ref=f29e84] [cursor=pointer]:
+              - /url: /securityGroup/region
+              - menuitem "安全组" [ref=f29e85]
+            - link [ref=f29e89] [cursor=pointer]:
+              - /url: /networkInterfaces/region
+              - menuitem "弹性网卡" [ref=f29e90]
+            - link [ref=f29e94] [cursor=pointer]:
+              - /url: /keyPair/region
+              - menuitem "密钥对" [ref=f29e95]
+          - separator [ref=f29e99]
+        - generic [ref=f29e100]:
+          - text: ↗
+          - menuitem "存储与快照" [ref=f29e101] [cursor=pointer]:
+            - img [ref=f29e104]: ⋮
+          - list [ref=f29e105]:
+            - link [ref=f29e106] [cursor=pointer]:
+              - /url: /disk
+              - menuitem "块存储" [ref=f29e107]
+            - link [ref=f29e111] [cursor=pointer]:
+              - /url: /snapshot
+              - menuitem "快照" [ref=f29e112]
+            - link [ref=f29e116] [cursor=pointer]:
+              - /url: /fileBackup
+              - menuitem "文件备份" [ref=f29e117]
+          - separator [ref=f29e121]
+        - generic [ref=f29e122]:
+          - text: ↗
+          - menuitem "部署与弹性" [ref=f29e123] [cursor=pointer]:
+            - img [ref=f29e126]: ⋮
+          - list [ref=f29e127]:
+            - link "弹性伸缩" [ref=f29e128] [cursor=pointer]:
+              - /url: https://ess.console.alibabacloud.com
+              - menuitem "弹性伸缩" [ref=f29e129]:
+                - generic [ref=f29e130]:
+                  - generic [ref=f29e131]: 弹性伸缩
+                  - img "external-link" [ref=f29e134]: ↗
+            - link [ref=f29e135] [cursor=pointer]:
+              - /url: /savingPlan
+              - menuitem "节省计划" [ref=f29e136]
+            - link:
+              - /url: /spotAdvisor
+          - separator [ref=f29e140]
+        - generic [ref=f29e141]:
+          - menuitem "运维与监控" [ref=f29e142] [cursor=pointer]:
+            - img [ref=f29e145]: ⋮
+          - list [ref=f29e146]:
+            - link [ref=f29e147] [cursor=pointer]:
+              - /url: /cloud-assistant
+              - menuitem "云助手" [ref=f29e148]
+            - link [ref=f29e152] [cursor=pointer]:
+              - /url: /app
+              - menuitem "应用管理" [ref=f29e153]
+            - link "系统运维管理 OOS" [ref=f29e157] [cursor=pointer]:
+              - /url: https://oos.console.alibabacloud.com
+              - menuitem "系统运维管理 OOS" [ref=f29e158]:
+                - generic [ref=f29e159]:
+                  - generic [ref=f29e160]: 系统运维管理 OOS
+                  - img "external-link" [ref=f29e163]: ↗
+            - link [ref=f29e164] [cursor=pointer]:
+              - /url: /troubleshooting
+              - menuitem "诊断" [ref=f29e165]
+          - separator [ref=f29e169]
+        - link:
+          - /url: /product/recommend
+      - button [ref=f29e174] [cursor=pointer]:
+        - img "comment-dots" [ref=f29e177]: 
+    - img "angle-left" [ref=f29e180] [cursor=pointer]: 〈
+    - generic [ref=f29e182]:
+      - generic [ref=f29e183]:
+        - navigation [ref=f29e185]:
+          - list [ref=f29e186]:
+            - listitem [ref=f29e187]:
+              - link "云服务器 ECS" [ref=f29e189] [cursor=pointer]:
+                - /url: /
+              - text: /
+            - listitem [ref=f29e190]: 实例
+        - generic [ref=f29e191]: 设置全局标签
+      - heading "实例" [level=3] [ref=f29e199]
+      - generic [ref=f29e201]:
+        - generic [ref=f29e203]:
+          - generic [ref=f29e207]:
+            - button [ref=f29e208] [cursor=pointer]:
+              - link "创建实例" [ref=f29e209]:
+                - /url: https://ecs-buy.alibabacloud.com/wizard#/prepay/us-east-1?orderSource=buyWizard-console-list
+            - button "更多操作" [ref=f29e210] [cursor=pointer]:
+              - img "ellipsis" [ref=f29e211]
+          - generic [ref=f29e215]:
+            - button "高级搜索" [ref=f29e217] [cursor=pointer]
+            - button [ref=f29e220] [cursor=pointer]:
+              - img "layer-group" [ref=f29e221]: 
+            - button "自定义实例列表" [ref=f29e223] [cursor=pointer]:
+              - img "cog" [ref=f29e224]: ⚙
+            - button "导出实例列表" [ref=f29e226] [cursor=pointer]:
+              - img "download" [ref=f29e227]: ⬇
+            - button "刷新" [ref=f29e229] [cursor=pointer]:
+              - img "redo" [ref=f29e230]: ↻
+        - generic [ref=f29e232]:
+          - generic "实例列表" [ref=f29e239]:
+            - generic [ref=f29e240]:
+              - table [ref=f29e242]:
+                - rowgroup [ref=f29e258]:
+                  - row [ref=f29e259]:
+                    - columnheader "select-all" [ref=f29e260]:
+                      - checkbox "select-all" [ref=f29e264] [cursor=pointer]
+                    - columnheader "实例 ID / 名称 实例 ID / 名称" [ref=f29e266]:
+                      - generic [ref=f29e267]:
+                        - generic [ref=f29e268]: 实例 ID / 名称
+                        - button [ref=f29e269] [cursor=pointer]:
+                          - button "实例 ID / 名称" [ref=f29e270]: ⌕
+                    - columnheader "状态 filter" [ref=f29e271]:
+                      - generic [ref=f29e272]:
+                        - generic [ref=f29e273]: 状态
+                        - button [ref=f29e274] [cursor=pointer]:
+                          - img "filter" [ref=f29e275]
+                    - columnheader "标签" [ref=f29e278]
+                    - columnheader "操作系统" [ref=f29e279]
+                    - columnheader "监控" [ref=f29e280]
+                    - columnheader "可用区 filter" [ref=f29e281]:
+                      - generic [ref=f29e282]:
+                        - generic [ref=f29e283]: 可用区
+                        - button [ref=f29e284] [cursor=pointer]:
+                          - img "filter" [ref=f29e285]
+                    - columnheader "配置" [ref=f29e288]
+                    - columnheader "IP 地址" [ref=f29e289]
+                    - columnheader "付费方式 filter" [ref=f29e290]:
+                      - generic [ref=f29e291]:
+                        - generic [ref=f29e292]: 付费方式
+                        - button [ref=f29e293] [cursor=pointer]:
+                          - img "filter" [ref=f29e294]
+                    - columnheader "网络类型 filter" [ref=f29e297]:
+                      - generic [ref=f29e298]:
+                        - generic [ref=f29e299]: 网络类型
+                        - button [ref=f29e300] [cursor=pointer]:
+                          - img "filter" [ref=f29e301]
+                    - columnheader "专有网络" [ref=f29e304]
+                    - columnheader "操作" [ref=f29e305]
+                    - columnheader [ref=f29e306]
+              - table [ref=f29e308]:
+                - rowgroup [ref=f29e323]:
+                  - row [ref=f29e324]:
+                    - cell "select-row" [ref=f29e325]:
+                      - checkbox "select-row" [ref=f29e329] [cursor=pointer]
+                    - cell "i-0xi29wx20p8zij9zug5q orenvamercantile.comandchristkoonce.comandnelgunnar.com" [ref=f29e331]:
+                      - generic [ref=f29e332]:
+                        - link "i-0xi29wx20p8zij9zug5q" [ref=f29e335] [cursor=pointer]:
+                          - /url: /server/i-0xi29wx20p8zij9zug5q/detail?regionId=us-east-1
+                        - generic [ref=f29e336]: orenvamercantile.comandchristkoonce.comandnelgunnar.com ⧉
+                    - cell "check-circle-fill 运行中" [ref=f29e339]:
+                      - generic [ref=f29e344]:
+                        - img "check-circle-fill" [ref=f29e346]: 
+                        - generic [ref=f29e347]: 运行中
+                    - cell [ref=f29e348]
+                    - cell [ref=f29e349]:
+                      - img "alibaba-cloud-linux-colorized" [ref=f29e354]: 
+                    - cell [ref=f29e355]:
+                      - button "chart-line" [ref=f29e359] [cursor=pointer]: 
+                    - cell "美国（弗吉尼亚） A" [ref=f29e360]:
+                      - generic [ref=f29e361]:
+                        - generic [ref=f29e362]: 美国（弗吉尼亚）
+                        - generic [ref=f29e363]: A
+                    - cell "-" [ref=f29e364]
+                    - cell "8.221.104.147公网 172.23.138.101私网" [ref=f29e366]:
+                      - generic [ref=f29e367]: 8.221.104.147公网
+                      - generic [ref=f29e369]: 172.23.138.101私网
+                    - cell "按量付费 2026年8月21日 13:53:00 创建" [ref=f29e371]:
+                      - generic [ref=f29e372]: 按量付费
+                      - generic [ref=f29e376]:
+                        - generic [ref=f29e377]: 2026年8月21日 13:53:00
+                        - generic [ref=f29e378]: 创建
+                    - cell "专有网络" [ref=f29e379]
+                    - cell [ref=f29e381]:
+                      - link "vpc-0xi1yak7i4yzam3v1u0v5" [ref=f29e383] [cursor=pointer]:
+                        - /url: https://vpc.console.alibabacloud.com/vpc/us-east-1/vpcs/vpc-0xi1yak7i4yzam3v1u0v5
+                      - link "vsw-0xid9vmepuabw1dkwjh6k" [ref=f29e385] [cursor=pointer]:
+                        - /url: https://vpc.console.alibabacloud.com/vpc/us-east-1/switches/vsw-0xid9vmepuabw1dkwjh6k
+                    - cell [ref=f29e386]
+                  - row [ref=f29e387]:
+                    - cell "select-row" [ref=f29e388]:
+                      - checkbox "select-row" [ref=f29e392] [cursor=pointer]
+                    - cell "i-0xi8wsm1jkb1zrj1pd2d adronlaveno.comandbilenatrading.comandperevamercantile.com" [ref=f29e394]:
+                      - generic [ref=f29e395]:
+                        - link "i-0xi8wsm1jkb1zrj1pd2d" [ref=f29e398] [cursor=pointer]:
+                          - /url: /server/i-0xi8wsm1jkb1zrj1pd2d/detail?regionId=us-east-1
+                        - generic [ref=f29e399]: adronlaveno.comandbilenatrading.comandperevamercantile.com ⧉
+                    - cell "check-circle-fill 运行中" [ref=f29e402]:
+                      - generic [ref=f29e407]:
+                        - img "check-circle-fill" [ref=f29e409]: 
+                        - generic [ref=f29e410]: 运行中
+                    - cell [ref=f29e411]
+                    - cell [ref=f29e412]:
+                      - img "alibaba-cloud-linux-colorized" [ref=f29e417]: 
+                    - cell [ref=f29e418]:
+                      - button "chart-line" [ref=f29e422] [cursor=pointer]: 
+                    - cell "美国（弗吉尼亚） B" [ref=f29e423]:
+                      - generic [ref=f29e424]:
+                        - generic [ref=f29e425]: 美国（弗吉尼亚）
+                        - generic [ref=f29e426]: B
+                    - cell "-" [ref=f29e427]
+                    - cell "47.85.63.46公网 172.16.158.248私网" [ref=f29e429]:
+                      - generic [ref=f29e430]: 47.85.63.46公网
+                      - generic [ref=f29e432]: 172.16.158.248私网
+                    - cell "按量付费 2026年8月17日 20:29:00 创建" [ref=f29e434]:
+                      - generic [ref=f29e435]: 按量付费
+                      - generic [ref=f29e439]:
+                        - generic [ref=f29e440]: 2026年8月17日 20:29:00
+                        - generic [ref=f29e441]: 创建
+                    - cell "专有网络" [ref=f29e442]
+                    - cell [ref=f29e444]:
+                      - link "vpc-0xi1yak7i4yzam3v1u0v5" [ref=f29e446] [cursor=pointer]:
+                        - /url: https://vpc.console.alibabacloud.com/vpc/us-east-1/vpcs/vpc-0xi1yak7i4yzam3v1u0v5
+                      - link "vsw-0xik6dyoh5vr8zi0kh89j" [ref=f29e448] [cursor=pointer]:
+                        - /url: https://vpc.console.alibabacloud.com/vpc/us-east-1/switches/vsw-0xik6dyoh5vr8zi0kh89j
+                    - cell [ref=f29e449]
+                  - row [ref=f29e450]:
+                    - cell "select-row" [ref=f29e451]:
+                      - checkbox "select-row" [ref=f29e455] [cursor=pointer]
+                    - cell "i-0xibu9x40erufnlm1cpt veltisnova.comanddustinvelora.comandcarvontrade.com" [ref=f29e457]:
+                      - generic [ref=f29e458]:
+                        - link "i-0xibu9x40erufnlm1cpt" [ref=f29e461] [cursor=pointer]:
+                          - /url: /server/i-0xibu9x40erufnlm1cpt/detail?regionId=us-east-1
+                        - generic [ref=f29e462]: veltisnova.comanddustinvelora.comandcarvontrade.com ⧉
+                    - cell "check-circle-fill 运行中" [ref=f29e465]:
+                      - generic [ref=f29e470]:
+                        - img "check-circle-fill" [ref=f29e472]: 
+                        - generic [ref=f29e473]: 运行中
+                    - cell [ref=f29e474]
+                    - cell [ref=f29e475]:
+                      - img "alibaba-cloud-linux-colorized" [ref=f29e480]: 
+                    - cell [ref=f29e481]:
+                      - button "chart-line" [ref=f29e485] [cursor=pointer]: 
+                    - cell "美国（弗吉尼亚） A" [ref=f29e486]:
+                      - generic [ref=f29e487]:
+                        - generic [ref=f29e488]: 美国（弗吉尼亚）
+                        - generic [ref=f29e489]: A
+                    - cell "-" [ref=f29e490]
+                    - cell "47.90.168.51公网 172.23.138.100私网" [ref=f29e492]:
+                      - generic [ref=f29e493]: 47.90.168.51公网
+                      - generic [ref=f29e495]: 172.23.138.100私网
+                    - cell "按量付费 2026年8月17日 20:09:00 创建" [ref=f29e497]:
+                      - generic [ref=f29e498]: 按量付费
+                      - generic [ref=f29e502]:
+                        - generic [ref=f29e503]: 2026年8月17日 20:09:00
+                        - generic [ref=f29e504]: 创建
+                    - cell "专有网络" [ref=f29e505]
+                    - cell [ref=f29e507]:
+                      - link "vpc-0xi1yak7i4yzam3v1u0v5" [ref=f29e509] [cursor=pointer]:
+                        - /url: https://vpc.console.alibabacloud.com/vpc/us-east-1/vpcs/vpc-0xi1yak7i4yzam3v1u0v5
+                      - link "vsw-0xid9vmepuabw1dkwjh6k" [ref=f29e511] [cursor=pointer]:
+                        - /url: https://vpc.console.alibabacloud.com/vpc/us-east-1/switches/vsw-0xid9vmepuabw1dkwjh6k
+                    - cell [ref=f29e512]
+                  - row [ref=f29e513]:
+                    - cell "select-row" [ref=f29e514]:
+                      - checkbox "select-row" [ref=f29e518] [cursor=pointer]
+                    - cell "i-0xi7siidq3rz0an6s4nt advenorace.comandadvaninchone.comandchroqbnosbeqcvnd.comandgeranoprime.com" [ref=f29e520]:
+                      - generic [ref=f29e521]:
+                        - link "i-0xi7siidq3rz0an6s4nt" [ref=f29e524] [cursor=pointer]:
+                          - /url: /server/i-0xi7siidq3rz0an6s4nt/detail?regionId=us-east-1
+                        - generic [ref=f29e525]: advenorace.comandadvaninchone.comandchroqbnosbeqcvnd.comandgeranoprime.com ⧉
+                    - cell "check-circle-fill 运行中" [ref=f29e528]:
+                      - generic [ref=f29e533]:
+                        - img "check-circle-fill" [ref=f29e535]: 
+                        - generic [ref=f29e536]: 运行中
+                    - cell [ref=f29e537]
+                    - cell [ref=f29e538]:
+                      - img "alibaba-cloud-linux-colorized" [ref=f29e543]: 
+                    - cell [ref=f29e544]:
+                      - button "chart-line" [ref=f29e548] [cursor=pointer]: 
+                    - cell "美国（弗吉尼亚） B" [ref=f29e549]:
+                      - generic [ref=f29e550]:
+                        - generic [ref=f29e551]: 美国（弗吉尼亚）
+                        - generic [ref=f29e552]: B
+                    - cell "-" [ref=f29e553]
+                    - cell "47.253.148.182公网 172.16.158.247私网" [ref=f29e555]:
+                      - generic [ref=f29e556]: 47.253.148.182公网
+                      - generic [ref=f29e558]: 172.16.158.247私网
+                    - cell "按量付费 2026年8月17日 18:22:00 创建" [ref=f29e560]:
+                      - generic [ref=f29e561]: 按量付费
+                      - generic [ref=f29e565]:
+                        - generic [ref=f29e566]: 2026年8月17日 18:22:00
+                        - generic [ref=f29e567]: 创建
+                    - cell "专有网络" [ref=f29e568]
+                    - cell [ref=f29e570]:
+                      - link "vpc-0xi1yak7i4yzam3v1u0v5" [ref=f29e572] [cursor=pointer]:
+                        - /url: https://vpc.console.alibabacloud.com/vpc/us-east-1/vpcs/vpc-0xi1yak7i4yzam3v1u0v5
+                      - link "vsw-0xik6dyoh5vr8zi0kh89j" [ref=f29e574] [cursor=pointer]:
+                        - /url: https://vpc.console.alibabacloud.com/vpc/us-east-1/switches/vsw-0xik6dyoh5vr8zi0kh89j
+                    - cell [ref=f29e575]
+          - generic [ref=f29e576]:
+            - checkbox "select-all" [ref=f29e585] [cursor=pointer]
+            - list [ref=f29e592]:
+              - listitem [ref=f29e593]: 共 4 条
+              - listitem "上一页" [ref=f29e594]:
+                - button [disabled] [ref=f29e595]:
+                  - img "left" [ref=f29e596]
+              - listitem "1" [ref=f29e599] [cursor=pointer]
+              - listitem "下一页" [ref=f29e601]:
+                - button [disabled] [ref=f29e602]:
+                  - img "right" [ref=f29e603]
+              - listitem [ref=f29e606]:
+                - generic "页码" [ref=f29e607] [cursor=pointer]:
+                  - generic [ref=f29e608]:
+                    - combobox "页码" [ref=f29e610]
+                    - generic "20 条/页" [ref=f29e611]
+  - iframe [ref=f29e612]:
+    
+  - iframe [ref=f29e613]:
+    
+  - iframe [ref=f29e614]:
+    
+  - iframe [ref=f29e615]:
+    

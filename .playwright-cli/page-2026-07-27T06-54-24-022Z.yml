@@ -1,0 +1,210 @@
+- generic [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - link "LF LeatherForge" [ref=f1e5] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f1e6]: LF
+          - generic [ref=f1e8]: LeatherForge
+        - navigation [ref=f1e9]:
+          - link "Home" [ref=f1e11] [cursor=pointer]:
+            - /url: /
+          - link "Shop" [ref=f1e13] [cursor=pointer]:
+            - /url: /shop/
+          - link "Learn" [ref=f1e15] [cursor=pointer]:
+            - /url: /learn/
+          - link "Community" [ref=f1e17] [cursor=pointer]:
+            - /url: /community/
+          - link "About" [ref=f1e19] [cursor=pointer]:
+            - /url: /about/
+        - generic [ref=f1e20]:
+          - button "Search" [ref=f1e21] [cursor=pointer]
+          - link "Account" [ref=f1e25] [cursor=pointer]:
+            - /url: /account/
+          - button "Cart" [ref=f1e29] [cursor=pointer]:
+            - generic [ref=f1e551]: "1"
+      - generic [ref=f1e426]:
+        - textbox "Search for tools, kits, accessories..." [ref=f1e427]
+        - button "Search" [ref=f1e428] [cursor=pointer]
+  - main [ref=f1e33]:
+    - generic [ref=f1e587]:
+      - heading "Checkout" [level=1] [ref=f1e588]
+      - generic [ref=f1e589]:
+        - generic [ref=f1e590]: Shipping
+        - generic [ref=f1e594]: Payment
+        - generic [ref=f1e598]:
+          - generic [ref=f1e599]: "3"
+          - generic [ref=f1e600]: Review
+      - generic [ref=f1e601]:
+        - generic [ref=f1e602]:
+          - generic [ref=f1e648]:
+            - heading "Payment Method" [level=2] [ref=f1e649]
+            - generic "Accepted payment methods" [ref=f1e651]:
+              - generic [ref=f1e652]: Accepted payments
+              - generic [ref=f1e653]:
+                - generic "Visa" [ref=f1e654]:
+                  - img "Visa" [ref=f1e655]
+                - generic "Mastercard" [ref=f1e656]:
+                  - img "Mastercard" [ref=f1e657]
+                - generic "American Express" [ref=f1e658]:
+                  - img "American Express" [ref=f1e659]
+                - generic "Discover" [ref=f1e660]:
+                  - img "Discover" [ref=f1e661]
+                - generic "PayPal" [ref=f1e662]:
+                  - img "PayPal" [ref=f1e663]
+                - generic "Apple Pay" [ref=f1e664]:
+                  - img "Apple Pay" [ref=f1e665]
+                - generic "Google Pay" [ref=f1e666]:
+                  - img "Google Pay" [ref=f1e667]
+            - generic [ref=f1e668]:
+              - button "Credit Card" [ref=f1e669] [cursor=pointer]
+              - button "PayPal" [ref=f1e670] [cursor=pointer]
+              - button "Apple Pay" [ref=f1e671] [cursor=pointer]
+              - button "Google Pay" [ref=f1e672] [cursor=pointer]
+            - generic [ref=f1e673]:
+              - textbox "Name on card" [ref=f1e674]
+              - textbox "Card number" [ref=f1e675]
+              - generic [ref=f1e676]:
+                - textbox "MM/YY" [ref=f1e677]
+                - textbox "CVV" [ref=f1e678]
+            - paragraph [ref=f1e679]: Your payment information is encrypted and secure.
+          - generic [ref=f1e617]:
+            - button "Back" [ref=f1e647] [cursor=pointer]
+            - button "Place Order" [active] [ref=f1e685] [cursor=pointer]
+        - generic [ref=f1e622]:
+          - heading "Order Summary" [level=2] [ref=f1e623]
+          - generic [ref=f1e625]:
+            - img "BUTUZE Leather Working Tools, Practical Leather Craft Kit with Waxed Thread Groover Awl Stitching Punch Hole for Leather" [ref=f1e627]
+            - generic [ref=f1e628]:
+              - paragraph [ref=f1e629]: BUTUZE Leather Working Tools, Practical Leather Craft Kit with Waxed Thread Groover Awl Stitching Punch Hole for Leather
+              - paragraph [ref=f1e630]: "Qty: 1"
+            - paragraph [ref=f1e631]: $175.95
+          - generic [ref=f1e632]:
+            - generic [ref=f1e633]:
+              - generic [ref=f1e634]: Subtotal
+              - generic [ref=f1e635]: $175.95
+            - generic [ref=f1e636]:
+              - generic [ref=f1e637]: Shipping
+              - generic [ref=f1e638]: FREE
+            - generic [ref=f1e639]:
+              - generic [ref=f1e640]: Tax
+              - generic [ref=f1e641]: $5.10
+          - generic [ref=f1e642]:
+            - generic [ref=f1e643]: Total
+            - generic [ref=f1e644]: $181.05
+  - contentinfo [ref=f1e36]:
+    - generic [ref=f1e40]:
+      - heading "Join the Maker Community" [level=3] [ref=f1e41]
+      - paragraph [ref=f1e42]: Get crafting tips, new tool alerts, and exclusive maker offers.
+      - generic [ref=f1e43]:
+        - textbox "your@email.com" [ref=f1e44]
+        - button "Subscribe" [ref=f1e45] [cursor=pointer]
+    - generic [ref=f1e46]:
+      - generic [ref=f1e47]:
+        - generic [ref=f1e48]:
+          - generic [ref=f1e49]:
+            - generic [ref=f1e50]: LF
+            - generic [ref=f1e52]: LeatherForge
+          - paragraph [ref=f1e53]: Professional tools, kits & accessories for leather craft enthusiasts. Craft with your hands.
+        - generic [ref=f1e54]:
+          - heading "Shop" [level=4] [ref=f1e55]
+          - list [ref=f1e56]:
+            - listitem [ref=f1e57]:
+              - link "Tools" [ref=f1e58] [cursor=pointer]:
+                - /url: /shop/tools/
+            - listitem [ref=f1e59]:
+              - link "Starter Kits" [ref=f1e60] [cursor=pointer]:
+                - /url: /shop/starter-kits/
+            - listitem [ref=f1e61]:
+              - link "Storage" [ref=f1e62] [cursor=pointer]:
+                - /url: /shop/storage/
+            - listitem [ref=f1e63]:
+              - link "Accessories" [ref=f1e64] [cursor=pointer]:
+                - /url: /shop/accessories/
+            - listitem [ref=f1e65]:
+              - link "Workspace" [ref=f1e66] [cursor=pointer]:
+                - /url: /shop/workspace/
+        - generic [ref=f1e67]:
+          - heading "Learn" [level=4] [ref=f1e68]
+          - list [ref=f1e69]:
+            - listitem [ref=f1e70]:
+              - link "Beginner Guide" [ref=f1e71] [cursor=pointer]:
+                - /url: /learn/
+            - listitem [ref=f1e72]:
+              - link "Tutorials" [ref=f1e73] [cursor=pointer]:
+                - /url: /learn/
+            - listitem [ref=f1e74]:
+              - link "Projects" [ref=f1e75] [cursor=pointer]:
+                - /url: /learn/
+            - listitem [ref=f1e76]:
+              - link "Maker Gallery" [ref=f1e77] [cursor=pointer]:
+                - /url: /community/
+        - generic [ref=f1e78]:
+          - heading "Support" [level=4] [ref=f1e79]
+          - list [ref=f1e80]:
+            - listitem [ref=f1e81]:
+              - link "FAQ" [ref=f1e82] [cursor=pointer]:
+                - /url: /faq/
+            - listitem [ref=f1e83]:
+              - link "About Us" [ref=f1e84] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=f1e85]:
+              - link "Contact Support" [ref=f1e86] [cursor=pointer]:
+                - /url: mailto:support@leatherforge.com
+        - generic [ref=f1e87]:
+          - heading "Legal" [level=4] [ref=f1e88]
+          - list [ref=f1e89]:
+            - listitem [ref=f1e90]:
+              - link "Privacy Policy" [ref=f1e91] [cursor=pointer]:
+                - /url: /policies/privacy/
+            - listitem [ref=f1e92]:
+              - link "Cookie Policy" [ref=f1e93] [cursor=pointer]:
+                - /url: /policies/cookie/
+            - listitem [ref=f1e94]:
+              - link "Terms of Service" [ref=f1e95] [cursor=pointer]:
+                - /url: /policies/terms/
+            - listitem [ref=f1e96]:
+              - link "Return Policy" [ref=f1e97] [cursor=pointer]:
+                - /url: /policies/returns/
+            - listitem [ref=f1e98]:
+              - link "Shipping Info" [ref=f1e99] [cursor=pointer]:
+                - /url: /policies/shipping/
+            - listitem [ref=f1e100]:
+              - link "Warranty" [ref=f1e101] [cursor=pointer]:
+                - /url: /policies/warranty/
+      - generic [ref=f1e102]:
+        - generic [ref=f1e103]:
+          - paragraph [ref=f1e104]: © 2026 LeatherForge LLC. Colorado, USA. All rights reserved.
+          - generic [ref=f1e105]:
+            - link "Privacy" [ref=f1e106] [cursor=pointer]:
+              - /url: /policies/privacy/
+            - link "Cookies" [ref=f1e107] [cursor=pointer]:
+              - /url: /policies/cookie/
+            - link "Terms" [ref=f1e108] [cursor=pointer]:
+              - /url: /policies/terms/
+            - link "Returns" [ref=f1e109] [cursor=pointer]:
+              - /url: /policies/returns/
+            - link "Shipping" [ref=f1e110] [cursor=pointer]:
+              - /url: /policies/shipping/
+            - link "Warranty" [ref=f1e111] [cursor=pointer]:
+              - /url: /policies/warranty/
+            - link "FAQ" [ref=f1e112] [cursor=pointer]:
+              - /url: /faq/
+        - generic "Accepted payment methods" [ref=f1e113]:
+          - generic [ref=f1e114]: Accepted payments
+          - generic [ref=f1e115]:
+            - generic "Visa" [ref=f1e116]:
+              - img "Visa" [ref=f1e117]
+            - generic "Mastercard" [ref=f1e118]:
+              - img "Mastercard" [ref=f1e119]
+            - generic "American Express" [ref=f1e120]:
+              - img "American Express" [ref=f1e121]
+            - generic "Discover" [ref=f1e122]:
+              - img "Discover" [ref=f1e123]
+            - generic "PayPal" [ref=f1e124]:
+              - img "PayPal" [ref=f1e125]
+            - generic "Apple Pay" [ref=f1e126]:
+              - img "Apple Pay" [ref=f1e127]
+            - generic "Google Pay" [ref=f1e128]:
+              - img "Google Pay" [ref=f1e129]
+  - alert [ref=f1e424]: LeatherForge — Craft With Your Hands | Professional Leather Craft Tools & Kits

@@ -1,0 +1,195 @@
+- generic [active] [ref=f5e1]:
+  - banner [ref=f5e2]:
+    - generic [ref=f5e4]:
+      - link "LF LeatherForge" [ref=f5e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f5e6]: LF
+        - generic [ref=f5e8]: LeatherForge
+      - navigation [ref=f5e9]:
+        - link "Home" [ref=f5e11] [cursor=pointer]:
+          - /url: /
+        - link "Shop" [ref=f5e13] [cursor=pointer]:
+          - /url: /shop/
+        - link "Learn" [ref=f5e15] [cursor=pointer]:
+          - /url: /learn/
+        - link "Community" [ref=f5e17] [cursor=pointer]:
+          - /url: /community/
+        - link "About" [ref=f5e19] [cursor=pointer]:
+          - /url: /about/
+      - generic [ref=f5e20]:
+        - button "Search" [ref=f5e21] [cursor=pointer]
+        - link "Account" [ref=f5e25] [cursor=pointer]:
+          - /url: /account/
+        - button "Cart" [ref=f5e29] [cursor=pointer]
+  - main [ref=f5e33]:
+    - generic [ref=f5e34]:
+      - generic [ref=f5e37]:
+        - heading "Frequently Asked Questions" [level=1] [ref=f5e38]
+        - paragraph [ref=f5e39]: Find quick answers to common questions
+      - generic [ref=f5e40]:
+        - generic [ref=f5e41]:
+          - generic [ref=f5e42]:
+            - heading "How do I track my order?" [level=3] [ref=f5e43]
+            - paragraph [ref=f5e44]: Once your order ships, you'll receive an email with a tracking number. You can also find tracking info in your Account > Orders page. Tracking updates may take 24 hours to appear.
+          - generic [ref=f5e45]:
+            - heading "Can I change or cancel my order after placing it?" [level=3] [ref=f5e46]
+            - paragraph [ref=f5e47]: Orders can be cancelled if requested within 2 hours of placement. Email orders@leatherforge.com immediately. If the order has already shipped, you'll need to follow our return process (7-day window).
+          - generic [ref=f5e48]:
+            - heading "What is your return policy?" [level=3] [ref=f5e49]
+            - paragraph [ref=f5e50]: We offer a 7-day return window from the delivery date. Items must be unused and in original packaging. See our full Return & Refund Policy for details.
+          - generic [ref=f5e51]:
+            - heading "Do you ship internationally?" [level=3] [ref=f5e52]
+            - paragraph [ref=f5e53]: Yes, we ship to Canada, EU/UK, Australia/NZ, and other select destinations. International shipping costs are calculated at checkout. Customs duties are the recipient's responsibility.
+          - generic [ref=f5e54]:
+            - heading "How long does shipping take?" [level=3] [ref=f5e55]
+            - paragraph [ref=f5e56]: Standard shipping takes 3-7 business days within the US. Express (2-3 days) and Overnight (1 day) options are available. International shipping takes 5-21 business days depending on destination.
+          - generic [ref=f5e57]:
+            - heading "Do you offer free shipping?" [level=3] [ref=f5e58]
+            - paragraph [ref=f5e59]: Yes, free Standard shipping is available on all US orders over $150. This applies to the contiguous 48 states.
+          - generic [ref=f5e60]:
+            - heading "Are your tools suitable for beginners?" [level=3] [ref=f5e61]
+            - paragraph [ref=f5e62]: Absolutely! Our Starter Kits are designed specifically for beginners and include everything needed to start. We also have a Learn section with tutorials and guides.
+          - generic [ref=f5e63]:
+            - heading "What payment methods do you accept?" [level=3] [ref=f5e64]
+            - paragraph [ref=f5e65]: We accept Visa, Mastercard, American Express, Discover, PayPal, Apple Pay, Google Pay, and Shop Pay. All payments are processed securely through PCI-DSS compliant processors.
+          - generic [ref=f5e66]:
+            - heading "Is my payment information secure?" [level=3] [ref=f5e67]
+            - paragraph [ref=f5e68]: Yes. We use SSL encryption and PCI-DSS compliant payment processors. We never store your full credit card number on our servers.
+          - generic [ref=f5e69]:
+            - heading "Do you offer warranties on your tools?" [level=3] [ref=f5e70]
+            - paragraph [ref=f5e71]: Yes, most steel tools carry a 1-year warranty against manufacturing defects. See our Warranty Policy for product-specific coverage.
+          - generic [ref=f5e72]:
+            - heading "How should I care for my leather tools?" [level=3] [ref=f5e73]
+            - paragraph [ref=f5e74]: Store in a dry environment, wipe steel tools with light oil after use, hone cutting tools on a strop, and condition leather storage products quarterly. See our Warranty Policy for a full care guide.
+          - generic [ref=f5e75]:
+            - heading "Can I share my creations on your site?" [level=3] [ref=f5e76]
+            - paragraph [ref=f5e77]: Yes! Visit our Community page to share your leather projects in the Maker Gallery. We love seeing what our customers create.
+          - generic [ref=f5e78]:
+            - heading "Do you offer bulk or wholesale pricing?" [level=3] [ref=f5e79]
+            - paragraph [ref=f5e80]: For bulk orders or wholesale inquiries, please contact us at wholesale@leatherforge.com with your business details and product requirements.
+          - generic [ref=f5e81]:
+            - heading "How do I contact customer support?" [level=3] [ref=f5e82]
+            - paragraph [ref=f5e83]: Email support@leatherforge.com or call +1 (303) 555-0123, Monday-Friday 9am-5pm MST. Most inquiries are answered within 1 business day.
+          - generic [ref=f5e84]:
+            - heading "What if my item arrives damaged?" [level=3] [ref=f5e85]
+            - paragraph [ref=f5e86]: Contact returns@leatherforge.com within 48 hours of delivery with photos. We'll send a prepaid return label and arrange a replacement or full refund at no cost to you.
+        - generic [ref=f5e87]:
+          - heading "Still have questions?" [level=2] [ref=f5e88]
+          - paragraph [ref=f5e89]: Our support team is here to help.
+          - link "Contact Support" [ref=f5e90] [cursor=pointer]:
+            - /url: mailto:support@leatherforge.com
+  - contentinfo [ref=f5e91]:
+    - generic [ref=f5e95]:
+      - heading "Join the Maker Community" [level=3] [ref=f5e96]
+      - paragraph [ref=f5e97]: Get crafting tips, new tool alerts, and exclusive maker offers.
+      - generic [ref=f5e98]:
+        - textbox "your@email.com" [ref=f5e99]
+        - button "Subscribe" [ref=f5e100] [cursor=pointer]
+    - generic [ref=f5e101]:
+      - generic [ref=f5e102]:
+        - generic [ref=f5e103]:
+          - generic [ref=f5e104]:
+            - generic [ref=f5e105]: LF
+            - generic [ref=f5e107]: LeatherForge
+          - paragraph [ref=f5e108]: Professional tools, kits & accessories for leather craft enthusiasts. Craft with your hands.
+        - generic [ref=f5e109]:
+          - heading "Shop" [level=4] [ref=f5e110]
+          - list [ref=f5e111]:
+            - listitem [ref=f5e112]:
+              - link "Tools" [ref=f5e113] [cursor=pointer]:
+                - /url: /shop/tools/
+            - listitem [ref=f5e114]:
+              - link "Starter Kits" [ref=f5e115] [cursor=pointer]:
+                - /url: /shop/starter-kits/
+            - listitem [ref=f5e116]:
+              - link "Storage" [ref=f5e117] [cursor=pointer]:
+                - /url: /shop/storage/
+            - listitem [ref=f5e118]:
+              - link "Accessories" [ref=f5e119] [cursor=pointer]:
+                - /url: /shop/accessories/
+            - listitem [ref=f5e120]:
+              - link "Workspace" [ref=f5e121] [cursor=pointer]:
+                - /url: /shop/workspace/
+        - generic [ref=f5e122]:
+          - heading "Learn" [level=4] [ref=f5e123]
+          - list [ref=f5e124]:
+            - listitem [ref=f5e125]:
+              - link "Beginner Guide" [ref=f5e126] [cursor=pointer]:
+                - /url: /learn/
+            - listitem [ref=f5e127]:
+              - link "Tutorials" [ref=f5e128] [cursor=pointer]:
+                - /url: /learn/
+            - listitem [ref=f5e129]:
+              - link "Projects" [ref=f5e130] [cursor=pointer]:
+                - /url: /learn/
+            - listitem [ref=f5e131]:
+              - link "Maker Gallery" [ref=f5e132] [cursor=pointer]:
+                - /url: /community/
+        - generic [ref=f5e133]:
+          - heading "Support" [level=4] [ref=f5e134]
+          - list [ref=f5e135]:
+            - listitem [ref=f5e136]:
+              - link "FAQ" [ref=f5e137] [cursor=pointer]:
+                - /url: /faq/
+            - listitem [ref=f5e138]:
+              - link "About Us" [ref=f5e139] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=f5e140]:
+              - link "Contact Support" [ref=f5e141] [cursor=pointer]:
+                - /url: mailto:support@leatherforge.com
+        - generic [ref=f5e142]:
+          - heading "Legal" [level=4] [ref=f5e143]
+          - list [ref=f5e144]:
+            - listitem [ref=f5e145]:
+              - link "Privacy Policy" [ref=f5e146] [cursor=pointer]:
+                - /url: /policies/privacy/
+            - listitem [ref=f5e147]:
+              - link "Cookie Policy" [ref=f5e148] [cursor=pointer]:
+                - /url: /policies/cookie/
+            - listitem [ref=f5e149]:
+              - link "Terms of Service" [ref=f5e150] [cursor=pointer]:
+                - /url: /policies/terms/
+            - listitem [ref=f5e151]:
+              - link "Return Policy" [ref=f5e152] [cursor=pointer]:
+                - /url: /policies/returns/
+            - listitem [ref=f5e153]:
+              - link "Shipping Info" [ref=f5e154] [cursor=pointer]:
+                - /url: /policies/shipping/
+            - listitem [ref=f5e155]:
+              - link "Warranty" [ref=f5e156] [cursor=pointer]:
+                - /url: /policies/warranty/
+      - generic [ref=f5e157]:
+        - generic [ref=f5e158]:
+          - paragraph [ref=f5e159]: © 2026 LeatherForge LLC. Colorado, USA. All rights reserved.
+          - generic [ref=f5e160]:
+            - link "Privacy" [ref=f5e161] [cursor=pointer]:
+              - /url: /policies/privacy/
+            - link "Cookies" [ref=f5e162] [cursor=pointer]:
+              - /url: /policies/cookie/
+            - link "Terms" [ref=f5e163] [cursor=pointer]:
+              - /url: /policies/terms/
+            - link "Returns" [ref=f5e164] [cursor=pointer]:
+              - /url: /policies/returns/
+            - link "Shipping" [ref=f5e165] [cursor=pointer]:
+              - /url: /policies/shipping/
+            - link "Warranty" [ref=f5e166] [cursor=pointer]:
+              - /url: /policies/warranty/
+            - link "FAQ" [ref=f5e167] [cursor=pointer]:
+              - /url: /faq/
+        - generic "Accepted payment methods" [ref=f5e168]:
+          - generic [ref=f5e169]: Accepted payments
+          - generic [ref=f5e170]:
+            - generic "Visa" [ref=f5e171]:
+              - img "Visa" [ref=f5e172]
+            - generic "Mastercard" [ref=f5e173]:
+              - img "Mastercard" [ref=f5e174]
+            - generic "American Express" [ref=f5e175]:
+              - img "American Express" [ref=f5e176]
+            - generic "Discover" [ref=f5e177]:
+              - img "Discover" [ref=f5e178]
+            - generic "PayPal" [ref=f5e179]:
+              - img "PayPal" [ref=f5e180]
+            - generic "Apple Pay" [ref=f5e181]:
+              - img "Apple Pay" [ref=f5e182]
+            - generic "Google Pay" [ref=f5e183]:
+              - img "Google Pay" [ref=f5e184]

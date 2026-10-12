@@ -1,0 +1,42 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - heading [level=1] [ref=e3]:
+      - link "Superpowers Brainstorming" [ref=e4] [cursor=pointer]:
+        - /url: https://github.com/obra/superpowers
+    - generic [ref=e5]: Connected
+  - generic [ref=e7]:
+    - heading "LeatherForge 应该采用哪种真实摄影方向？" [level=2] [ref=e8]
+    - paragraph [ref=e9]: 范围：主页 + About / Learn / Community 宣传区。点击你偏好的方向；最终会使用内容匹配、许可明确并下载到本地的真实摄影素材。
+    - generic [ref=e10]:
+      - generic [ref=e11] [cursor=pointer]:
+        - img "暖色灯光下的皮革工匠双手与工具" [ref=e13]
+        - generic [ref=e14]:
+          - generic [ref=e15]: A · 推荐
+          - heading "暖调工匠纪实" [level=3] [ref=e16]
+          - paragraph [ref=e17]: 聚焦真实双手、皮革纹理和使用中的工具。琥珀色自然光，与现有棕金品牌色最协调，质感专业但不摆拍。
+      - generic [ref=e18] [cursor=pointer]:
+        - img "整洁工作台上的皮革工具与材料" [ref=e20]
+        - generic [ref=e21]:
+          - generic [ref=e22]: B
+          - heading "明亮现代工坊" [level=3] [ref=e23]
+          - paragraph [ref=e24]: 强调工作台秩序、工具陈列和清晰细节。更像高端电商目录，产品识别度高，但故事感和手工温度稍弱。
+      - generic [ref=e25] [cursor=pointer]:
+        - img "工匠在真实皮革工作室中制作" [ref=e27]
+        - generic [ref=e28]:
+          - generic [ref=e29]: C
+          - heading "人物品牌故事" [level=3] [ref=e30]
+          - paragraph [ref=e31]: 更多呈现工匠、围裙和完整工坊环境。About 与 Community 的叙事力最强，但首页文字排版需要避开人物主体。
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - heading "共同原则" [level=4] [ref=e35]
+        - list [ref=e36]:
+          - listitem [ref=e37]: 不再以 SVG 图标承担宣传主视觉
+          - listitem [ref=e38]: 图片全部下载到 public/images/marketing
+          - listitem [ref=e39]: 统一裁切、转 WebP、提供响应式尺寸
+      - generic [ref=e40]:
+        - heading "仍会保留" [level=4] [ref=e41]
+        - list [ref=e42]:
+          - listitem [ref=e43]: 导航、按钮、评分等功能性小图标
+          - listitem [ref=e44]: 支付品牌 SVG 标志
+          - listitem [ref=e45]: 必要的文字可读性渐变遮罩
+  - generic [ref=e46]: Click an option above, then return to the terminal
